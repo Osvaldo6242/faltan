@@ -7168,7 +7168,7 @@
    "t": {
     "cola": "2026-12-14T01:26:01.579Z"
    },
-   "score": 0.33
+   "score": 0.55
   },
   "/cuantos-dias-faltan-para-el-14-de-diciembre/": {
    "st": "publicada",
@@ -20843,6 +20843,20 @@
    "levelUp": null,
    "end": "2026-12-14T01:51:30.122Z",
    "ms": 7602,
+   "total": 1224,
+   "queue": 936
+  },
+  {
+   "id": "2026-12-14T19:09:29.299Z",
+   "start": "2026-12-14T19:09:29.300Z",
+   "demo": false,
+   "published": 0,
+   "rejected": 0,
+   "review": 0,
+   "queued": 0,
+   "levelUp": null,
+   "end": "2026-12-14T19:09:50.941Z",
+   "ms": 21646,
    "total": 1224,
    "queue": 936
   }
