@@ -83,6 +83,11 @@ jobs:
           git config user.name "fabrica-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout -- site.config.js .github 2>/dev/null || true
+          # Si Claude no anotó su día en el panel, se anota aquí con la primera frase de su resumen.
+          if [ -f factory/rutina-hoy.md ] && git diff --quiet -- factory/log.jsonl; then
+            L=$(grep -v '^#' factory/rutina-hoy.md | grep -m1 . | cut -c1-200)
+            node scripts/fabrica.js registro "Rutina de Claude: ${L:-hecha}" || true
+          fi
           # 1) Revisiones, títulos y notas: directo a la web (la fábrica los publica en el próximo ciclo).
           git add factory/overrides.json factory/state.json factory/log.jsonl 2>/dev/null || true
           git diff --cached --quiet || git commit -m "Claude: revisiones, títulos y notas del día"
