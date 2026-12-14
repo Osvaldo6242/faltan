@@ -1,0 +1,73 @@
+# Claude, una vez al día: lee los datos de Google, revisa lo pendiente, reescribe títulos con pocos clics,
+# mejora las páginas casi en la primera página y propone páginas nuevas (factory/RUTINA.md).
+# Lo seguro (revisiones, títulos, notas) se guarda directo; el código y las fechas llegan como propuesta (PR).
+# Necesita el secreto ANTHROPIC_API_KEY (o CLAUDE_CODE_OAUTH_TOKEN) y la app de Claude en GitHub:
+# en una terminal dentro del repositorio, `claude` y luego /install-github-app.
+name: Claude (rutina diaria)
+on:
+  schedule:
+    - cron: '40 12 * * *'   # 12:40 UTC = 6:40 en Ciudad de México
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+  id-token: write
+
+concurrency:
+  group: fabrica          # nunca a la vez que un ciclo de la fábrica
+  cancel-in-progress: false
+
+jobs:
+  rutina:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GOOGLE_SERVICE_ACCOUNT: ${{ secrets.GOOGLE_SERVICE_ACCOUNT }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Datos de Google y análisis del día
+        run: node scripts/fabrica.js datos && node scripts/fabrica.js analizar
+      - name: Claude hace la rutina
+        uses: anthropics/claude-code-action@v1
+        with:
+          anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          prompt: |
+            Repositorio: ${{ github.repository }}. Hoy es ${{ github.run_started_at }}.
+            Lee CLAUDE.md y factory/RUTINA.md y haz la rutina de hoy, paso a paso.
+            Los datos de Google ya están en factory/informe.md. No uses git.
+          claude_args: |
+            --model claude-sonnet-5-5
+            --max-turns 80
+            --permission-mode default
+            --allowedTools "Read,Edit,Write,Glob,Grep,WebSearch,WebFetch,Bash(node scripts/*),Bash(ls:*),Bash(cat:*),Bash(head:*),Bash(grep:*),Bash(git status:*),Bash(git diff:*)"
+      - name: Guardar el trabajo de Claude
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "fabrica-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -- site.config.js .github 2>/dev/null || true
+          # 1) Revisiones, títulos y notas: directo a la web (la fábrica los publica en el próximo ciclo).
+          git add factory/overrides.json factory/state.json factory/log.jsonl 2>/dev/null || true
+          git diff --cached --quiet || git commit -m "Claude: revisiones, títulos y notas del día"
+          # 2) Código y fechas: propuesta para que la revise el dueño.
+          if [ -n "$(git status --porcelain -- src scripts CLAUDE.md)" ]; then
+            BR="claude/rutina-$(date -u +%Y-%m-%d)"
+            git switch -c "$BR"
+            git add src scripts CLAUDE.md
+            git commit -m "Claude: propuesta del día (revisar antes de unir)"
+            git push -u origin "$BR"
+            [ -f factory/rutina-hoy.md ] || echo "Propuesta de la rutina diaria." > factory/rutina-hoy.md
+            gh pr create --base main --head "$BR" --title "Claude: propuesta del $(date -u +%d/%m)" --body-file factory/rutina-hoy.md || echo "No pude abrir la propuesta: activa 'Allow GitHub Actions to create and approve pull requests' en Settings → Actions."
+            git switch main
+          fi
+          for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 5; done
+          [ -f factory/rutina-hoy.md ] && cat factory/rutina-hoy.md >> "$GITHUB_STEP_SUMMARY" || true

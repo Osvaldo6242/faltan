@@ -1,0 +1,122 @@
+# La fábrica, 24/7 en la nube (gratis en un repositorio público de GitHub).
+# Cada hora: lee Search Console, elige las mejores páginas de la cola, las construye, las comprueba,
+# publica las que pasan (hasta 800 al día), guarda el estado y avisa a Google y a Bing.
+# También publica cada vez que haces push, para que tus cambios salgan enseguida.
+name: Fábrica
+on:
+  schedule:
+    - cron: '17 * * * *'   # cada hora, al minuto 17 (a la hora en punto GitHub va saturado)
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      max:
+        description: 'Máximo de páginas en este ciclo (vacío = lo de site.config.js)'
+        required: false
+
+permissions:
+  contents: write     # guardar el estado de la fábrica
+  pages: write
+  id-token: write
+
+# Un ciclo a la vez (también con la rutina diaria de Claude): nunca se pisan el estado.
+concurrency:
+  group: fabrica
+  cancel-in-progress: false
+
+jobs:
+  ciclo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      GOOGLE_SERVICE_ACCOUNT: ${{ secrets.GOOGLE_SERVICE_ACCOUNT }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Pillow (imágenes para compartir)
+        run: pip install pillow
+      - name: Tipografía del sitio (Archivo, licencia OFL) para las imágenes
+        run: mkdir -p static/fonts && curl -fsSL -o static/fonts/Archivo.ttf "https://github.com/google/fonts/raw/main/ofl/archivo/Archivo%5Bwdth%2Cwght%5D.ttf" || echo "Sin Archivo: se usará DejaVu"
+      - name: Imágenes ya hechas (sólo se dibujan las nuevas)
+        uses: actions/cache@v4
+        with:
+          path: .cache/og
+          key: og-${{ github.run_id }}
+          restore-keys: og-
+      - name: Pruebas de fechas
+        run: node scripts/test.js
+      - name: Ciclo de la fábrica
+        run: |
+          if [ ! -f factory/state.json ]; then node scripts/fabrica.js iniciar; fi
+          if [ "${{ github.event_name }}" = "push" ]; then
+            node scripts/build.js            # push: publica tus cambios sin mover la cola
+            : > factory/nuevas.txt
+          else
+            node scripts/fabrica.js ciclo ${{ inputs.max && format('--max {0}', inputs.max) || '' }}
+          fi
+      - name: Control de calidad (cero errores para publicar)
+        run: node scripts/check.js
+      - name: Imágenes para compartir
+        run: python scripts/og.py
+      - name: Guardar el estado de la fábrica
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "fabrica-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add factory/state.json factory/log.jsonl factory/stats.json factory/nuevas.txt factory/lastmod.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Fábrica: $(node -e "const s=require('./factory/stats.json');const d=Object.keys(s.days).sort().pop();console.log((s.days[d]||{}).publicadas+' publicadas hoy · '+(s.days[d]||{}).total+' en la web')")"
+          for i in 1 2 3; do git pull --rebase -X theirs origin main && git push origin HEAD:main && break; sleep 5; done
+      - name: Panel y análisis (descargables en esta ejecución, no se publican)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: panel
+          path: |
+            panel/index.html
+            factory/informe.md
+            factory/analisis.json
+          if-no-files-found: ignore
+          retention-days: 7
+      - uses: actions/upload-artifact@v4
+        with:
+          name: nuevas
+          path: factory/nuevas.txt
+          retention-days: 2
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  publicar:
+    needs: ciclo
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
+
+  # Con la web ya publicada: IndexNow (Bing, Yandex…) y reenvío del sitemap a Google.
+  avisar:
+    needs: publicar
+    runs-on: ubuntu-latest
+    env:
+      GOOGLE_SERVICE_ACCOUNT: ${{ secrets.GOOGLE_SERVICE_ACCOUNT }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/download-artifact@v4
+        with:
+          name: nuevas
+          path: factory
+      - run: node scripts/indexnow.js --nuevas

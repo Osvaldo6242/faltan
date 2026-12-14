@@ -1,0 +1,39 @@
+# Reels del día: un video vertical por país con la cuenta regresiva de su próximo feriado y de las fechas
+# grandes que se acercan, con su texto y una hora sugerida para publicarlo (agenda.csv).
+# No publica en redes: los videos quedan para descargar en la ejecución (pestaña Actions → Reels → Artifacts).
+name: Reels
+on:
+  schedule:
+    - cron: '0 11 * * *'   # 11:00 UTC = 5:00 en Ciudad de México, antes de la primera hora sugerida
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  reels:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      TZ: America/Mexico_City
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Pillow y ffmpeg
+        run: pip install pillow && sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Tipografía (Archivo, licencia OFL)
+        run: mkdir -p static/fonts && curl -fsSL -o static/fonts/Archivo.ttf "https://github.com/google/fonts/raw/main/ofl/archivo/Archivo%5Bwdth%2Cwght%5D.ttf" || true
+      - name: Textos y agenda
+        run: node scripts/reels.js --sin-video
+      - name: Videos
+        run: python scripts/reels.py reels/out/*/specs.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: reels
+          path: reels/out
+          retention-days: 7
