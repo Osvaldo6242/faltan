@@ -1,0 +1,21 @@
+{
+ "days": {
+  "2026-12-14": {
+   "publicadas": 800,
+   "rechazadas": 0,
+   "revision": 58,
+   "horas": {
+    "01": 800
+   },
+   "total": 1224
+  }
+ },
+ "recordHour": {
+  "n": 800,
+  "at": "2026-12-14 01:00 UTC"
+ },
+ "recordDay": {
+  "n": 800,
+  "date": "2026-12-14"
+ }
+}

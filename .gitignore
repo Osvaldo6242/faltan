@@ -1,0 +1,16 @@
+dist/
+node_modules/
+.DS_Store
+static/fonts/
+.cache/
+factory/secrets/
+factory/staging/
+reels/out/
+factory/demo/
+# Datos privados de la fábrica (tráfico, búsquedas): se regeneran en cada ciclo y no se publican
+factory/data/
+factory/catalog.json
+factory/analisis.json
+factory/informe.md
+factory/rutina-hoy.md
+panel/

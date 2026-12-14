@@ -1,0 +1,21 @@
+{
+  "name": "faltan",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cuentas regresivas, feriados y fechas de países hispanohablantes: sitio estático y fábrica de páginas que se publica y mejora sola.",
+  "scripts": {
+    "build": "node scripts/build.js",
+    "check": "node scripts/check.js",
+    "og": "uv run --with pillow python scripts/og.py",
+    "dev": "node scripts/build.js && node scripts/serve.js",
+    "test": "node scripts/test.js",
+    "fabrica": "node scripts/fabrica.js",
+    "panel": "node scripts/panel.js",
+    "reels": "node scripts/reels.js",
+    "indexnow": "node scripts/indexnow.js",
+    "all": "node scripts/test.js && node scripts/build.js && node scripts/check.js && uv run --with pillow python scripts/og.py"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
