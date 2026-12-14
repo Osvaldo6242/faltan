@@ -1,8 +1,8 @@
 # Claude, una vez al día: lee los datos de Google, revisa lo pendiente, reescribe títulos con pocos clics,
 # mejora las páginas casi en la primera página y propone páginas nuevas (factory/RUTINA.md).
 # Lo seguro (revisiones, títulos, notas) se guarda directo; el código y las fechas llegan como propuesta (PR).
-# Necesita el secreto ANTHROPIC_API_KEY (o CLAUDE_CODE_OAUTH_TOKEN) y la app de Claude en GitHub:
-# en una terminal dentro del repositorio, `claude` y luego /install-github-app.
+# Necesita el secreto CLAUDE_CODE_OAUTH_TOKEN (tu suscripción de Claude, con `claude setup-token`)
+# o ANTHROPIC_API_KEY (clave de pago por uso). No hace falta instalar ninguna app: usa el permiso del propio workflow.
 name: Claude (rutina diaria)
 on:
   schedule:
@@ -12,7 +12,6 @@ on:
 permissions:
   contents: write
   pull-requests: write
-  id-token: write
 
 concurrency:
   group: fabrica          # nunca a la vez que un ciclo de la fábrica
@@ -51,6 +50,7 @@ jobs:
         with:
           anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
           claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          github_token: ${{ github.token }}
           prompt: |
             Repositorio: ${{ github.repository }}. Hoy es ${{ github.run_started_at }}.
             Lee CLAUDE.md y factory/RUTINA.md y haz la rutina de hoy, paso a paso.

@@ -43,10 +43,12 @@ Search Console tarda unos días en tener datos de un sitio nuevo; mientras tanto
 
 ## 3. Claude (la rutina diaria)
 
-1. Consigue una clave en [console.anthropic.com](https://console.anthropic.com/) y guárdala en GitHub como
-   secreto `ANTHROPIC_API_KEY`. Con una suscripción de Claude puedes usar en su lugar `CLAUDE_CODE_OAUTH_TOKEN`
-   (se obtiene con `claude setup-token`).
-2. Instala la app de Claude en el repositorio: abre Claude Code en esta carpeta y escribe `/install-github-app`.
+1. Con una suscripción de Claude (Pro o Max), en una terminal: `claude setup-token`. Autoriza en el navegador y
+   guarda el token que aparece como secreto `CLAUDE_CODE_OAUTH_TOKEN`
+   (`gh secret set CLAUDE_CODE_OAUTH_TOKEN` y pégalo cuando lo pida). No cuesta extra: usa los límites de tu plan.
+   Sin suscripción: crea una clave en [console.anthropic.com](https://console.anthropic.com/), ponle un límite de
+   gasto y guárdala como secreto `ANTHROPIC_API_KEY`.
+2. No hace falta instalar la app de Claude en GitHub: el workflow usa su propio permiso para guardar y proponer cambios.
 3. Prueba: **Actions → Claude (rutina diaria) → Run workflow**. Al terminar verás el resumen del día, los
    títulos cambiados en `factory/overrides.json` y, si propuso algo nuevo, un pull request para que lo revises.
 
