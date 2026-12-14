@@ -97,5 +97,10 @@ jobs:
             gh pr create --base main --head "$BR" --title "Claude: propuesta del $(date -u +%d/%m)" --body-file factory/rutina-hoy.md || echo "No pude abrir la propuesta: activa 'Allow GitHub Actions to create and approve pull requests' en Settings → Actions."
             git switch main
           fi
-          for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 5; done
+          # Lo que no se guarda (informe, estadísticas del análisis) se aparta para poder traer lo último de main.
+          git stash push --include-untracked -q -m sobrantes || true
+          ok=0
+          for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && { ok=1; break; }; sleep 5; done
+          [ "$ok" = 1 ] || { echo "::error::No pude guardar el trabajo de Claude en main."; exit 1; }
+          git stash pop -q 2>/dev/null || true
           [ -f factory/rutina-hoy.md ] && cat factory/rutina-hoy.md >> "$GITHUB_STEP_SUMMARY" || true
