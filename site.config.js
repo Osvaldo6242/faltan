@@ -15,7 +15,7 @@ module.exports = {
 
   // ── Analítica (deja vacío lo que no uses) ──────────────────
   analytics: {
-    ga4: '',         // Google Analytics 4: 'G-XXXXXXXXXX'
+    ga4: 'G-61P5M4ZMEB',  // Google Analytics 4 (flujo web de faltandias.com)
     cloudflare: '',  // Cloudflare Web Analytics (gratis, sin cookies): token del snippet
     plausible: '',   // Plausible: dominio registrado
   },
@@ -58,7 +58,7 @@ module.exports = {
   },
   // Datos para que la fábrica decida (se leen con una cuenta de servicio de Google; ver factory/README.md).
   searchConsole: { property: 'sc-domain:faltandias.com' },   // propiedad de dominio en Search Console
-  ga4Property: '',                   // ID numérico de la propiedad de GA4 (no el G-XXXX), para "Cómo llegan"
+  ga4Property: '569567870',                   // ID numérico de la propiedad de GA4 (no el G-XXXX), para "Cómo llegan"
 
   // ── Ingresos estimados (pantalla "Ingresos" del panel) ────
   revenue: {

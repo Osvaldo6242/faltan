@@ -533,3 +533,31 @@
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 })();
+
+// Aviso de cookies para la UE, el Reino Unido y Suiza (RGPD): sólo si hay medición activa y la persona
+// aún no decidió. Mientras no acepte, Google recibe la visita sin cookies (modo de consentimiento).
+(function () {
+  if (typeof window.gtag !== 'function') return;
+  let tz = '';
+  let saved = null;
+  try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) {}
+  try { saved = localStorage.getItem('consentimiento'); } catch (e) {}
+  if (saved || !/^(Europe\/|Atlantic\/(Canary|Madeira|Azores|Reykjavik|Faroe))/.test(tz)) return;
+  const show = () => {
+    const b = document.createElement('div');
+    b.className = 'consent';
+    b.setAttribute('role', 'dialog');
+    b.setAttribute('aria-label', 'Cookies');
+    b.innerHTML = '<p>Usamos cookies de Google Analytics para saber qué páginas se usan más. ¿Nos das permiso? <a href="/privacidad/">Privacidad</a></p><div><button type="button" data-c="no">Rechazar</button><button type="button" data-c="si">Aceptar</button></div>';
+    b.addEventListener('click', (e) => {
+      const btn = e.target.closest('button');
+      if (!btn) return;
+      const c = btn.dataset.c;
+      try { localStorage.setItem('consentimiento', c); } catch (err) {}
+      if (c === 'si') { const g = 'granted'; window.gtag('consent', 'update', { ad_storage: g, ad_user_data: g, ad_personalization: g, analytics_storage: g }); }
+      b.remove();
+    });
+    document.body.appendChild(b);
+  };
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', show); else show();
+})();

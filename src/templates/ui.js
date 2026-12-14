@@ -74,7 +74,7 @@ ${CFG.verification.bing ? `<meta name="msvalidate.01" content="${esc(CFG.verific
 <link rel="stylesheet" href="${L('/assets/site.css')}?v=${ctx.v}">
 ${ld.map((o) => `<script type="application/ld+json">${json(o)}</script>`).join('\n')}
 ${CFG.adsense.client ? `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${esc(CFG.adsense.client)}" crossorigin="anonymous"></script>` : ''}
-${a.ga4 ? `<script async src="https://www.googletagmanager.com/gtag/js?id=${esc(a.ga4)}"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','${esc(a.ga4)}');</script>` : ''}
+${a.ga4 ? `<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}var G='granted',D='denied';gtag('consent','default',{ad_storage:D,ad_user_data:D,ad_personalization:D,analytics_storage:D,region:['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH'],wait_for_update:500});gtag('consent','default',{ad_storage:G,ad_user_data:G,ad_personalization:G,analytics_storage:G});try{if(localStorage.getItem('consentimiento')==='si')gtag('consent','update',{ad_storage:G,ad_user_data:G,ad_personalization:G,analytics_storage:G})}catch(e){}gtag('js',new Date());gtag('config','${esc(a.ga4)}');</script><script async src="https://www.googletagmanager.com/gtag/js?id=${esc(a.ga4)}"></script>` : ''}
 ${a.plausible ? `<script defer data-domain="${esc(a.plausible)}" src="https://plausible.io/js/script.js"></script>` : ''}
 </head>
 <body${cc ? ` data-cc="${cc}"` : ''}>
