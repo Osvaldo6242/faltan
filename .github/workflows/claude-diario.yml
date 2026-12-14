@@ -25,16 +25,28 @@ jobs:
     env:
       GOOGLE_SERVICE_ACCOUNT: ${{ secrets.GOOGLE_SERVICE_ACCOUNT }}
     steps:
+      - name: ¿Está conectado Claude?
+        id: llave
+        env:
+          K1: ${{ secrets.ANTHROPIC_API_KEY }}
+          K2: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+        run: |
+          if [ -n "$K1$K2" ]; then echo "ok=1" >> "$GITHUB_OUTPUT"
+          else echo "::notice::Falta el secreto ANTHROPIC_API_KEY (o CLAUDE_CODE_OAUTH_TOKEN): la rutina de Claude no corre hasta que lo añadas."; fi
       - uses: actions/checkout@v4
+        if: steps.llave.outputs.ok == '1'
         with:
           ref: main
           fetch-depth: 0
       - uses: actions/setup-node@v4
+        if: steps.llave.outputs.ok == '1'
         with:
           node-version: 22
       - name: Datos de Google y análisis del día
+        if: steps.llave.outputs.ok == '1'
         run: node scripts/fabrica.js datos && node scripts/fabrica.js analizar
       - name: Claude hace la rutina
+        if: steps.llave.outputs.ok == '1'
         uses: anthropics/claude-code-action@v1
         with:
           anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
@@ -49,6 +61,7 @@ jobs:
             --permission-mode default
             --allowedTools "Read,Edit,Write,Glob,Grep,WebSearch,WebFetch,Bash(node scripts/*),Bash(ls:*),Bash(cat:*),Bash(head:*),Bash(grep:*),Bash(git status:*),Bash(git diff:*)"
       - name: Guardar el trabajo de Claude
+        if: steps.llave.outputs.ok == '1'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |

@@ -5,9 +5,9 @@
 module.exports = {
   // Marca y dominio final (sin barra al final). Cambia el dominio por el tuyo.
   name: 'Faltan',
-  domain: 'https://faltan.app',
+  domain: 'https://faltandias.com',
   // Correo público de contacto (aparece en /contacto y en el aviso legal).
-  email: 'hola@faltan.app',
+  email: 'hola@faltandias.com',
   // País que ve quien entra a la portada si no se detecta el suyo.
   defaultCountry: 'mx',
   // Orden de países en menús.
@@ -57,7 +57,7 @@ module.exports = {
     },
   },
   // Datos para que la fábrica decida (se leen con una cuenta de servicio de Google; ver factory/README.md).
-  searchConsole: { property: '' },   // 'sc-domain:faltan.app' o 'https://faltan.app/'
+  searchConsole: { property: 'sc-domain:faltandias.com' },   // propiedad de dominio en Search Console
   ga4Property: '',                   // ID numérico de la propiedad de GA4 (no el G-XXXX), para "Cómo llegan"
 
   // ── Ingresos estimados (pantalla "Ingresos" del panel) ────
