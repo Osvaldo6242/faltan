@@ -5,7 +5,7 @@ pendiente, mejoras lo que casi funciona y propones lo que falta. Lee antes `CLAU
 "nunca inventes una fecha"). Todo lo que hagas queda en la actividad del panel.
 
 Los datos del día ya están en `factory/informe.md` (el flujo corrió `datos` y `analizar` antes de ti).
-Si no hay datos de Google todavía, haz sólo los pasos 1 y 6.
+Si no hay datos de Google todavía, haz sólo los pasos 1, 6 y 7 (el resumen y el registro siempre).
 
 ## Herramientas
 
