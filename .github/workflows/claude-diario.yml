@@ -30,6 +30,7 @@ jobs:
           K1: ${{ secrets.ANTHROPIC_API_KEY }}
           K2: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
         run: |
+          echo "fecha=$(TZ=America/Mexico_City date +%Y-%m-%d)" >> "$GITHUB_OUTPUT"
           if [ -n "$K1$K2" ]; then echo "ok=1" >> "$GITHUB_OUTPUT"
           else echo "::notice::Falta el secreto ANTHROPIC_API_KEY (o CLAUDE_CODE_OAUTH_TOKEN): la rutina de Claude no corre hasta que lo añadas."; fi
       - uses: actions/checkout@v4
@@ -47,6 +48,7 @@ jobs:
           node scripts/fabrica.js datos || echo "::warning::No se pudieron leer los datos de Google; Claude trabaja hoy con la demanda estimada."
           node scripts/fabrica.js analizar
       - name: Claude hace la rutina
+        id: claude
         if: steps.llave.outputs.ok == '1'
         uses: anthropics/claude-code-action@v1
         with:
@@ -54,7 +56,7 @@ jobs:
           claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           github_token: ${{ github.token }}
           prompt: |
-            Repositorio: ${{ github.repository }}. Hoy es ${{ github.run_started_at }}.
+            Repositorio: ${{ github.repository }}. Hoy es ${{ steps.llave.outputs.fecha }} (Ciudad de México).
             Lee CLAUDE.md y factory/RUTINA.md y haz la rutina de hoy, paso a paso.
             Los datos de Google ya están en factory/informe.md. No uses git.
           claude_args: |
@@ -62,6 +64,17 @@ jobs:
             --max-turns 80
             --permission-mode default
             --allowedTools "Read,Edit,Write,Glob,Grep,WebSearch,WebFetch,Bash(node scripts/*),Bash(ls:*),Bash(cat:*),Bash(head:*),Bash(grep:*),Bash(git status:*),Bash(git diff:*)"
+      - name: Por qué se detuvo Claude
+        if: failure() && steps.llave.outputs.ok == '1'
+        env:
+          F: ${{ steps.claude.outputs.execution_file || format('{0}/claude-execution-output.json', runner.temp) }}
+        run: |
+          node -e '
+            const fs = require("fs"); let t = "";
+            try { t = fs.readFileSync(process.env.F, "utf8"); } catch (e) { console.log("Sin registro de Claude."); process.exit(0); }
+            let m; try { m = [].concat(JSON.parse(t)); } catch (e) { m = t.split("\n").filter(Boolean).map((l) => { try { return JSON.parse(l); } catch (e) { return {}; } }); }
+            const r = m.filter((x) => x.type === "result").pop() || {};
+            console.log("::error::Claude se detuvo: " + String(r.result || r.error || r.subtype || "sin detalle").slice(0, 500));'
       - name: Guardar el trabajo de Claude
         if: steps.llave.outputs.ok == '1'
         env:
