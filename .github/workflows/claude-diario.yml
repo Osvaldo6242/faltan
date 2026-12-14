@@ -43,7 +43,9 @@ jobs:
           node-version: 22
       - name: Datos de Google y análisis del día
         if: steps.llave.outputs.ok == '1'
-        run: node scripts/fabrica.js datos && node scripts/fabrica.js analizar
+        run: |
+          node scripts/fabrica.js datos || echo "::warning::No se pudieron leer los datos de Google; Claude trabaja hoy con la demanda estimada."
+          node scripts/fabrica.js analizar
       - name: Claude hace la rutina
         if: steps.llave.outputs.ok == '1'
         uses: anthropics/claude-code-action@v1
