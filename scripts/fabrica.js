@@ -101,7 +101,7 @@ async function datos() {
   if (DEMO) return demoData();
   const sa = G.credentials();
   const prop = CFG.searchConsole && CFG.searchConsole.property;
-  if (!sa || !prop) { say('· Sin Search Console conectado (falta la cuenta de servicio o searchConsole.property en site.config.js). La fábrica sigue con prioridades base.'); return false; }
+  if (!sa || !prop) { say('· Sin Search Console conectado (falta el permiso de Google —node scripts/google-permiso.js— o searchConsole.property en site.config.js). La fábrica sigue con prioridades base.'); return false; }
   const end = isoDaysAgo(2), start = isoDaysAgo(29);
   say(`· Search Console ${prop}: ${start} → ${end}`);
   const pagesRows = await G.gsc(sa, prop, { start, end, dimensions: ['page'] });

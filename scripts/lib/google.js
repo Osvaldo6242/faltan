@@ -1,21 +1,29 @@
 // Cliente mínimo de las APIs de Google (sin dependencias): Search Console y Analytics 4.
-// Credencial: una cuenta de servicio de Google Cloud, en la variable GOOGLE_SERVICE_ACCOUNT
-// (el JSON completo) o en el archivo factory/secrets/google.json (que nunca se sube a git).
+// Credencial, en este orden:
+//  1. Tu propio permiso de Google (OAuth): variable GOOGLE_OAUTH o factory/secrets/google-oauth.json.
+//     Se crea con `node scripts/google-permiso.js`. Sirve aunque Google no deje añadir la cuenta de servicio.
+//  2. Una cuenta de servicio de Google Cloud: variable GOOGLE_SERVICE_ACCOUNT (el JSON completo)
+//     o factory/secrets/google.json.
+// Los archivos de factory/secrets/ nunca se suben a git.
 const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
 
-const SECRET_FILE = path.join(__dirname, '..', '..', 'factory', 'secrets', 'google.json');
+const SECRETS = path.join(__dirname, '..', '..', 'factory', 'secrets');
+const leer = (env, file) => process.env[env] || (fs.existsSync(path.join(SECRETS, file)) ? fs.readFileSync(path.join(SECRETS, file), 'utf8') : '');
+const json = (raw) => { try { return raw ? JSON.parse(raw) : null; } catch (e) { return null; } };
 function credentials() {
-  const raw = process.env.GOOGLE_SERVICE_ACCOUNT || (fs.existsSync(SECRET_FILE) ? fs.readFileSync(SECRET_FILE, 'utf8') : '');
-  if (!raw) return null;
-  try { const c = JSON.parse(raw); return c.client_email && c.private_key ? c : null; } catch (e) { return null; }
+  const o = json(leer('GOOGLE_OAUTH', 'google-oauth.json'));
+  if (o && o.refresh_token && o.client_id && o.client_secret) return o;
+  const sa = json(leer('GOOGLE_SERVICE_ACCOUNT', 'google.json'));
+  return sa && sa.client_email && sa.private_key ? sa : null;
 }
 
 const b64u = (b) => Buffer.from(b).toString('base64').replace(/=+$/, '').replace(/\+/g, '-').replace(/\//g, '_');
 let token = null;
 async function accessToken(sa) {
   if (token && token.exp > Date.now() + 60000) return token.value;
+  if (sa.refresh_token) return refreshed(sa);
   const now = Math.floor(Date.now() / 1000);
   const head = b64u(JSON.stringify({ alg: 'RS256', typ: 'JWT' }));
   const claim = b64u(JSON.stringify({ iss: sa.client_email, scope: 'https://www.googleapis.com/auth/webmasters https://www.googleapis.com/auth/analytics.readonly', aud: 'https://oauth2.googleapis.com/token', iat: now, exp: now + 3600 }));
@@ -23,6 +31,14 @@ async function accessToken(sa) {
   const r = await fetch('https://oauth2.googleapis.com/token', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: `grant_type=${encodeURIComponent('urn:ietf:params:oauth:grant-type:jwt-bearer')}&assertion=${head}.${claim}.${sig}` });
   const j = await r.json();
   if (!j.access_token) throw new Error(`Google no dio acceso: ${j.error_description || j.error || r.status}`);
+  token = { value: j.access_token, exp: Date.now() + j.expires_in * 1000 };
+  return token.value;
+}
+// Con tu propio permiso (OAuth): un token nuevo a partir del refresh token.
+async function refreshed(c) {
+  const r = await fetch('https://oauth2.googleapis.com/token', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: new URLSearchParams({ grant_type: 'refresh_token', client_id: c.client_id, client_secret: c.client_secret, refresh_token: c.refresh_token }).toString() });
+  const j = await r.json();
+  if (!j.access_token) throw new Error(`Google no dio acceso: ${j.error_description || j.error || r.status}${j.error === 'invalid_grant' ? ' (el permiso se quitó o caducó: vuelve a correr node scripts/google-permiso.js)' : ''}`);
   token = { value: j.access_token, exp: Date.now() + j.expires_in * 1000 };
   return token.value;
 }
@@ -45,7 +61,7 @@ async function gsc(sa, property, { start, end, dimensions, rowLimit = 25000 }) {
   }
   return out;
 }
-// Envía (o reenvía) el sitemap a Google. Necesita que la cuenta de servicio tenga permiso "Propietario".
+// Envía (o reenvía) el sitemap a Google. Con tu propio permiso funciona; una cuenta de servicio necesita ser "Propietario".
 async function submitSitemap(sa, property, sitemapUrl) {
   return call(sa, `https://www.googleapis.com/webmasters/v3/sites/${encodeURIComponent(property)}/sitemaps/${encodeURIComponent(sitemapUrl)}`, 'PUT');
 }

@@ -29,6 +29,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 40
     env:
+      GOOGLE_OAUTH: ${{ secrets.GOOGLE_OAUTH }}
       GOOGLE_SERVICE_ACCOUNT: ${{ secrets.GOOGLE_SERVICE_ACCOUNT }}
     steps:
       - uses: actions/checkout@v4
@@ -111,6 +112,7 @@ jobs:
     needs: publicar
     runs-on: ubuntu-latest
     env:
+      GOOGLE_OAUTH: ${{ secrets.GOOGLE_OAUTH }}
       GOOGLE_SERVICE_ACCOUNT: ${{ secrets.GOOGLE_SERVICE_ACCOUNT }}
     steps:
       - uses: actions/checkout@v4

@@ -22,6 +22,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 60
     env:
+      GOOGLE_OAUTH: ${{ secrets.GOOGLE_OAUTH }}
       GOOGLE_SERVICE_ACCOUNT: ${{ secrets.GOOGLE_SERVICE_ACCOUNT }}
     steps:
       - name: ¿Está conectado Claude?

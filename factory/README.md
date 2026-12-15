@@ -33,6 +33,18 @@ Nada de esto se puede hacer por ti: son tus cuentas.
    `GOOGLE_SERVICE_ACCOUNT`, valor: el contenido completo del archivo JSON.
    Para probar en tu computadora, copia ese archivo a `factory/secrets/google.json` (nunca se sube).
 
+**Si Google no deja añadir la cuenta de servicio** ("correo no encontrado"; falla de Google desde 2026), usa tu
+propio permiso en su lugar (tiene prioridad sobre la cuenta de servicio):
+1. Google Cloud → **Google Auth Platform**: configura la pantalla de consentimiento (usuarios externos) y
+   **Público → Publicar app** (en "Prueba" el permiso caduca a los 7 días). Luego **Clientes → Crear cliente →
+   App de escritorio**.
+2. En tu computadora, dentro del repositorio:
+   `GOOGLE_OAUTH_CLIENT_ID=… GOOGLE_OAUTH_CLIENT_SECRET=… node scripts/google-permiso.js`
+   Se abre Google: entra con la cuenta dueña de Search Console y Analytics y pulsa **Permitir** (avisa que la app no
+   está verificada: es tuya; **Configuración avanzada → Ir a…**). El permiso se guarda solo como secreto
+   `GOOGLE_OAUTH` en GitHub, sin mostrarse. Con `--local` se guarda en `factory/secrets/google-oauth.json`.
+3. Se quita en https://myaccount.google.com/permissions.
+
 Comprueba la conexión en tu computadora:
 
 ```bash
