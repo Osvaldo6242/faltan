@@ -45,7 +45,14 @@ if (process.argv.includes('--prueba') || process.argv.includes('--dry')) {
     const sa = G.credentials();
     const prop = (CFG.searchConsole || {}).property;
     if (!sa || !prop) return console.log('Google: sin Search Console conectado; Google encontrará las páginas por el sitemap.');
-    await G.submitSitemap(sa, prop, `${CFG.domain}/sitemap.xml`);
-    console.log(`Google: sitemap reenviado a Search Console (${urls.length} páginas nuevas).`);
+    // Si Google no deja (p. ej. la cuenta de servicio aún no es propietaria en Search Console), no se detiene la
+    // fábrica: las páginas ya están publicadas y Google lee el sitemap por su cuenta.
+    try {
+      await G.submitSitemap(sa, prop, `${CFG.domain}/sitemap.xml`);
+      console.log(`Google: sitemap reenviado a Search Console (${urls.length} páginas nuevas).`);
+    } catch (e) {
+      const msg = `Google no aceptó el reenvío del sitemap (${String(e.message).split('\n')[0].slice(0, 160)}). Las páginas ya están publicadas; Google las encontrará por el sitemap.`;
+      console.log(process.env.GITHUB_ACTIONS ? `::warning::${msg}` : msg);
+    }
   }
 })().catch((e) => { console.error('Aviso a buscadores falló:', e.message); process.exit(1); });
