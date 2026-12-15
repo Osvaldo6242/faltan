@@ -8,6 +8,15 @@
     "01": 800
    },
    "total": 1224
+  },
+  "2026-12-15": {
+   "publicadas": 120,
+   "rechazadas": 0,
+   "revision": 0,
+   "horas": {
+    "00": 120
+   },
+   "total": 1344
   }
  },
  "recordHour": {

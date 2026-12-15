@@ -7162,11 +7162,13 @@
    "score": 0.55
   },
   "/cuantos-dias-faltan-para-el-13-de-diciembre/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "dias-hasta",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
@@ -12251,1073 +12253,1311 @@
    "score": 0.55
   },
   "/diferencia-horaria/argentina-y-tokio/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/chile-y-peru/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/chile-y-venezuela/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/chile-y-ecuador/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/chile-y-bolivia/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/chile-y-paraguay/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/chile-y-uruguay/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/chile-y-republica-dominicana/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/chile-y-puerto-rico/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/chile-y-cuba/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/chile-y-guatemala/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/chile-y-honduras/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/chile-y-el-salvador/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/chile-y-nicaragua/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/chile-y-costa-rica/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/chile-y-panama/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/chile-y-estados-unidos/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/chile-y-canada/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/chile-y-brasil/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/chile-y-reino-unido/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/chile-y-francia/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/chile-y-alemania/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/chile-y-italia/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/chile-y-portugal/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/chile-y-japon/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/chile-y-china/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/chile-y-corea-del-sur/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/chile-y-australia/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/chile-y-india/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/chile-y-rusia/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/chile-y-emiratos-arabes-unidos/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/chile-y-marruecos/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/chile-y-turquia/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/chile-y-filipinas/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/chile-y-nueva-york/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/chile-y-miami/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/chile-y-los-angeles/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/chile-y-chicago/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/chile-y-houston/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/chile-y-madrid/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/chile-y-barcelona/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/chile-y-canarias/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/chile-y-cancun/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/chile-y-tijuana/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/chile-y-londres/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/chile-y-paris/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/chile-y-tokio/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/peru-y-venezuela/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/peru-y-ecuador/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/peru-y-bolivia/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/peru-y-paraguay/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/peru-y-uruguay/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/peru-y-republica-dominicana/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/peru-y-puerto-rico/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/peru-y-cuba/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/peru-y-guatemala/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/peru-y-honduras/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/peru-y-el-salvador/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/peru-y-nicaragua/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/peru-y-costa-rica/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/peru-y-panama/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/peru-y-estados-unidos/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/peru-y-canada/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/peru-y-brasil/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/peru-y-reino-unido/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/peru-y-francia/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/peru-y-alemania/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/peru-y-italia/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/peru-y-portugal/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/peru-y-japon/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/peru-y-china/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/peru-y-corea-del-sur/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/peru-y-australia/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/peru-y-india/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/peru-y-rusia/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/peru-y-emiratos-arabes-unidos/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/peru-y-marruecos/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/peru-y-turquia/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/peru-y-filipinas/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/peru-y-nueva-york/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/peru-y-miami/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/peru-y-los-angeles/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/peru-y-chicago/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/peru-y-houston/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/peru-y-madrid/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/peru-y-barcelona/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/peru-y-canarias/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/peru-y-cancun/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/peru-y-tijuana/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/peru-y-londres/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/peru-y-paris/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/peru-y-tokio/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/venezuela-y-ecuador/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/venezuela-y-bolivia/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/venezuela-y-paraguay/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/venezuela-y-uruguay/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/venezuela-y-republica-dominicana/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/venezuela-y-puerto-rico/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/venezuela-y-cuba/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/venezuela-y-guatemala/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/venezuela-y-honduras/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/venezuela-y-el-salvador/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/venezuela-y-nicaragua/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/venezuela-y-costa-rica/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/venezuela-y-panama/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/venezuela-y-estados-unidos/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/venezuela-y-canada/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/venezuela-y-brasil/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/venezuela-y-reino-unido/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/venezuela-y-francia/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/venezuela-y-alemania/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/venezuela-y-italia/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/venezuela-y-portugal/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/venezuela-y-japon/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/venezuela-y-china/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/venezuela-y-corea-del-sur/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/venezuela-y-australia/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/venezuela-y-india/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
   "/diferencia-horaria/venezuela-y-rusia/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-15T00:52:40.446Z",
+    "publicada": "2026-12-15T00:52:52.186Z"
    },
    "score": 0.55
   },
@@ -20915,6 +21155,20 @@
    "ms": 13520,
    "total": 1224,
    "queue": 936
+  },
+  {
+   "id": "2026-12-15T00:52:29.900Z",
+   "start": "2026-12-15T00:52:29.900Z",
+   "demo": false,
+   "published": 120,
+   "rejected": 0,
+   "review": 0,
+   "queued": 0,
+   "levelUp": null,
+   "end": "2026-12-15T00:52:52.190Z",
+   "ms": 22295,
+   "total": 1344,
+   "queue": 816
   }
  ]
 }
