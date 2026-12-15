@@ -55,6 +55,7 @@ for (const r of srcRows) {
   groups[g] += r.sessions;
 }
 const COUNTRY = { MEX: 'México', ESP: 'España', COL: 'Colombia', ARG: 'Argentina', USA: 'Estados Unidos', PER: 'Perú', CHL: 'Chile', ECU: 'Ecuador', GTM: 'Guatemala', VEN: 'Venezuela', BOL: 'Bolivia', DOM: 'Rep. Dominicana', HND: 'Honduras', URY: 'Uruguay', PRY: 'Paraguay', CRI: 'Costa Rica', PAN: 'Panamá', SLV: 'El Salvador', NIC: 'Nicaragua', CUB: 'Cuba', PRI: 'Puerto Rico' };
+const LANG = { es: 'Español', en: 'Inglés', pt: 'Portugués', fr: 'Francés', de: 'Alemán', it: 'Italiano', ca: 'Catalán', zh: 'Chino', ja: 'Japonés' };
 const sum = (a, k) => a.reduce((x, r) => x + (r[k] || 0), 0);
 const last7 = gDays.slice(-7);
 const visitsDay = ga4Days.length ? sum(ga4Days.slice(-7), 'sessions') / Math.max(1, ga4Days.slice(-7).length) : last7.length ? sum(last7, 'clicks') / last7.length : 0;
@@ -75,6 +76,13 @@ const DATA = {
     top: [...gPages].sort((a, b) => b.clicks - a.clicks).slice(0, 10).map((r) => ({ p: r.page, t: (titleOf[r.page] || r.page).split(/:\s| \| /)[0], v: r.clicks, i: r.impressions, pos: +r.position.toFixed(1) })),
     sources: Object.entries(groups).filter(([, v]) => v > 0).map(([k, v]) => ({ k, v })), countries: [...gCountries].sort((a, b) => b.clicks - a.clicks).slice(0, 8).map((r) => ({ k: COUNTRY[r.country.toUpperCase()] || r.country.toUpperCase(), v: r.clicks })) },
   revenue: { ...R, visitsDay: Math.round(visitsDay), affClicks, aff: affRows },
+  // Lo que aprendió la fábrica (scripts/lib/aprender.js, vía factory/analisis.json).
+  learn: { confianza: an.confianza || 0, en: (st.idiomas && st.idiomas.en) || null, enUs: an.audiencia ? an.audiencia.english : null,
+    audience: an.audiencia ? an.audiencia.countries.slice(0, 10).map((r) => ({ k: r.name, v: +(r.share * 100).toFixed(1) })) : [],
+    langs: an.audiencia ? an.audiencia.langs.slice(0, 6).map((r) => ({ k: LANG[r.lang] || r.lang, v: +(r.share * 100).toFixed(1) })) : [],
+    nuevos: (an.paisesNuevos || []).map((r) => ({ k: r.name, v: +(r.share * 100).toFixed(1) })),
+    top: (an.top || []).slice(0, 8).map((r) => ({ p: r.page, t: (titleOf[r.page] || r.page).split(/:\s| \| /)[0], v: r.v, why: [r.clicks ? `${r.clicks} clic${r.clicks === 1 ? '' : 's'}` : '', r.impressions ? `${r.impressions} impr.` : '', r.visits ? `${r.visits} visita${r.visits === 1 ? '' : 's'}` : ''].filter(Boolean).join(' · ') })),
+    exp: (an.experiments || []).map((x) => ({ p: x.page, v: x.v, title: x.title })) },
   informe: fs.existsSync(path.join(FAB.DIR, 'informe.md')) ? fs.readFileSync(path.join(FAB.DIR, 'informe.md'), 'utf8') : '',
 };
 
@@ -173,7 +181,8 @@ function CLIENT() {
   const md = (s) => s.split('\n').map((l) => l.startsWith('# ') ? `<h1>${esc(l.slice(2))}</h1>` : l.startsWith('## ') ? `<h2>${esc(l.slice(3))}</h2>` : /^\s*(\d+\.|-) /.test(l) ? `<li style="margin-left:${l.match(/^\s*/)[0].length * 6}px">${esc(l.replace(/^\s*(\d+\.|-) /, ''))}</li>` : l.startsWith('|') ? (/^\|[-:| ]+\|$/.test(l) ? '' : `<div style="font-family:ui-monospace,monospace;font-size:12px">${esc(l)}</div>`) : l ? `<p>${esc(l)}</p>` : '').join('').replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/`(.+?)`/g, '<code>$1</code>').replace(/_(.+?)_/g, '<i>$1</i>');
 
   // ── Visitas ──
-  const V = D.visits;
+  const V = D.visits, L = D.learn;
+  const pct = (v) => `${String(v).replace('.', ',')}%`;
   const share = (k) => { const t = V.sources.reduce((a, b) => a + b.v, 0) || 1; return (100 * k) / t; };
   $('#visitas').innerHTML = `<div class="kpis">
 <div class="kpi"><small>Visitas de Google · 28 días</small><b>${nf(V.total28)}</b><span>${nf(V.impr28)} impresiones</span></div>
@@ -186,7 +195,8 @@ ${V.has ? '' : `<div class="empty" style="margin-bottom:12px">Todavía no hay da
 <div class="card"><h2>Visitas de Google por día</h2><p class="sub">Clics desde Google (Search Console)</p>${chart(V.days, { type: 'line', fmtX: day, label: 'visitas' })}</div>
 <div class="card"><h2>Páginas que más traen de Google</h2><p class="sub">Clics en 28 días</p>${hbars(V.top.map((r) => ({ k: r.p, v: r.v, html: `<a href="${esc(D.domain + r.p)}" target="_blank" rel="noopener" title="${esc(r.p)} · posición media ${r.pos}">${esc(r.t)}</a>` })), nf, 'stack')}</div>
 <div class="card"><h2>Cómo llegan</h2><p class="sub">Sesiones por origen (Analytics 4)</p>${hbars(V.sources.sort((a, b) => b.v - a.v).map((r) => ({ k: r.k, v: r.v })), (v) => `${nf(v)} · ${share(v).toFixed(0)}%`)}</div>
-<div class="card"><h2>Países</h2><p class="sub">Clics desde Google por país</p>${hbars(V.countries)}</div>
+<div class="card"><h2>Público por país</h2><p class="sub">Impresiones de Google y visitas no directas (sin las tuyas)</p>${hbars(L.audience, pct)}</div>
+<div class="card"><h2>Idioma del navegador</h2><p class="sub">Visitas no directas (Analytics 4)</p>${hbars(L.langs, pct)}<p class="sub" style="margin-top:10px">${L.en && L.en.activo ? `<b>Sección en inglés activa</b> desde ${esc(L.en.desde)}.` : `Sección en inglés <b>en espera</b>: se activa sola cuando el público de EE. UU. llegue al 8%${L.enUs ? ` (hoy ${(L.enUs.usShare * 100).toFixed(1)}%)` : ''}.`}</p></div>
 </div>`;
 
   // ── Fábrica ──
@@ -204,6 +214,11 @@ ${V.has ? '' : `<div class="empty" style="margin-bottom:12px">Todavía no hay da
 <div class="card"><h2>Publicadas por ciclo</h2><p class="sub">Últimos ${F.runs.length} ciclos (uno por hora)</p>${chart(F.runs.map((r) => ({ d: r.t, v: r.v })), { fmtX: (t) => hm(t), label: 'publicadas' })}</div>
 <div class="card"><h2>Familias</h2><p class="sub">Publicadas · en cola · factor según Google</p><div class="scroll"><table><tr><th>Familia</th><th>Publ.</th><th>Cola</th><th>Rev.</th><th>Factor</th></tr>${F.fams.map((r) => `<tr><td>${esc(r.name)}</td><td class="n">${nf(r.publicada)}</td><td class="n">${nf(r.cola)}</td><td class="n">${nf(r.revisando)}</td><td class="n">${r.factor ? '×' + r.factor.toFixed(2) : '–'}</td></tr>`).join('')}</table></div></div>
 </div>
+<div class="grid" style="margin-top:12px">
+<div class="card"><h2>Lo que aprendió</h2><p class="sub">Confianza en los datos: <b>${Math.round(L.confianza * 100)}%</b>. Con pocos datos la fábrica casi no cambia su orden; con más, los datos mandan.</p>
+${L.top.length ? `<p class="sub" style="margin:10px 0 4px">Lo que mejor funciona (y la fábrica multiplica: sus vecinas y el mismo tipo en otros países)</p>${hbars(L.top.map((r) => ({ k: r.p, v: r.v, why: r.why, html: `<a href="${esc(D.domain + r.p)}" target="_blank" rel="noopener" title="${esc(r.p)}">${esc(r.t)}</a>` })), (v, r) => esc(r.why), 'stack')}` : ''}
+${L.nuevos.length ? `<p class="sub" style="margin:12px 0 4px"><b>Países con público que el sitio aún no tiene</b></p>${hbars(L.nuevos, pct)}` : ''}</div>
+<div class="card"><h2>Experimentos de títulos</h2><p class="sub">Cada título que Claude reescribe se mide 14 días antes y 14 después; si empeora, vuelve al anterior solo</p>${L.exp.length ? `<table><tr><th>Página</th><th>Resultado</th></tr>${L.exp.map((x) => `<tr><td>${link(x.p)}<br><small class="no">${esc(x.title)}</small></td><td><span class="st ${x.v === 'mejoró' ? 'publicada' : x.v === 'empeoró' ? 'rechazada' : 'cola'}">${esc(x.v)}</span></td></tr>`).join('')}</table>` : '<div class="empty">Todavía no hay títulos con 14 días de datos.</div>'}</div></div>
 <div class="card" style="margin-top:12px"><h2>Actividad</h2><p class="sub">Claude y la fábrica, en tiempo real</p><div class="scroll"><table><tr><th>Hora</th><th>Página</th><th>País</th><th>Estado</th></tr>${F.log.map((e) => `<tr><td>${hm(e.t)}</td><td>${e.p ? link(e.p) + '<br>' : ''}<small class="no">${esc(e.msg || '')}</small></td><td>${e.cc ? `<span class="cc">${esc(e.cc)}</span>` : ''}</td><td><span class="st ${esc(e.st)}">${esc(stLabel[e.st] || e.st)}</span></td></tr>`).join('')}</table></div></div>
 <div class="card md" style="margin-top:12px">${md(D.informe) || '<div class="empty">Sin informe todavía</div>'}</div>`;
 

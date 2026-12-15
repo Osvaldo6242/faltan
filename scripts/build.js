@@ -42,6 +42,11 @@ for (const k of LIVE_CCS) for (const z of C[k].tz) tzMap[z] = k;
 const names = Object.fromEntries(LIVE_CCS.map((k) => [k, C[k].name]));
 const slugs = Object.fromEntries(LIVE_CCS.map((k) => [k, { s: C[k].slug, b: C[k].bridgeSlug, one: C[k].one, w: C[k].Word, en: C[k].en, loc: C[k].locale, h: C[k].hemisphere, B: C[k].Bridge }]));
 
+// Sección en inglés (/en/): qué página en español tiene su versión en inglés (para el hreflang de las dos).
+const EN = require('../src/en');
+const EN_PAIRS = EN.pairs({ FER_YEARS });
+const ALTS = {}; // ruta → grupo hreflang final (la versión en inglés copia el de su página en español)
+
 const pages = [];
 const sitemap = [];
 const ogList = [];
@@ -95,14 +100,24 @@ function emit(p, fn, opts = {}) {
   params.description = fitDesc(params.description);
   const ov = OVERRIDES[p];
   if (ov) { if (ov.title) params.title = ov.title; if (ov.description) params.description = ov.description; if (ov.nota && params.body) { const n = `<div class="box nota"><p>${esc(ov.nota)}</p></div>`; params.body = params.body.includes('<section class="faq') ? params.body.replace('<section class="faq', n + '<section class="faq') : params.body + `<div class="wrap">${n}</div>`; } }
+  // hreflang: si esta página (o su grupo de países) tiene versión en inglés, se enlaza como en-US.
+  if (params.lang !== 'en') {
+    const enAlt = EN_PAIRS[p] || (params.alternates || []).map(([, h]) => EN_PAIRS[h]).find(Boolean);
+    if (enAlt) {
+      const alts = params.alternates && params.alternates.length ? [...params.alternates] : [[params.cc ? C[params.cc].locale : 'es', p], ['x-default', p]];
+      if (!alts.some(([hl]) => hl === 'en-US')) alts.push(['en-US', enAlt]);
+      params.alternates = alts;
+    }
+  }
+  ALTS[p] = params.alternates || [];
   const fam = FAB.famOf(p);
   const off = offerFor(fam, params.cc || FAB.ccOf(p), p);
   if (off.html && params.body) params.body = params.body.includes('<section class="faq') ? params.body.replace('<section class="faq', off.html + '<section class="faq') : params.body + `<div class="wrap">${off.html}</div>`;
   const html = U.layout({ ctx, ...params });
-  pages.push({ p, html, fam, cc: params.cc || FAB.ccOf(p), title: params.title, description: params.description, noindex: !!params.noindex, pri: opts.pri || 0.6, date: opts.date || null, og: params.og || null, aff: off.prog || null });
+  pages.push({ p, html, fam, lang: params.lang || 'es', cc: params.cc || FAB.ccOf(p), title: params.title, description: params.description, noindex: !!params.noindex, pri: opts.pri || 0.6, date: opts.date || null, og: params.og || null, aff: off.prog || null });
   const isLive = live(p);
   if (!params.noindex && !opts.nositemap && isLive) sitemap.push({ loc: p, pri: opts.pri || 0.6, freq: opts.freq || 'weekly' });
-  if (params.og && params.ogSpec && isLive) ogList.push({ key: params.og, ...params.ogSpec });
+  if (params.og && params.ogSpec && isLive) ogList.push({ key: params.og, ...params.ogSpec, ...(params.lang === 'en' ? { lang: 'en' } : {}) });
 }
 
 // ── utilidades de texto ──
@@ -262,7 +277,7 @@ function countryEvents(cc) {
   const out = [];
   for (const e of EVENTS) {
     if (e.payday) { const p = C[cc].payday; if (p) out.push({ t: `¿Cuánto falta para ${p.name}?`, u: `/${cc}/cuanto-falta-para-${paySlug(p)}/`, sub: p.title, d: paydayDates(cc)[0] }); continue; }
-    if (e.byCountry && e.byCountry[cc]) out.push({ t: `${e.Title || e.title}`, u: `/${cc}/cuanto-falta-para-${e.slug}/`, sub: e.byCountry[cc].rule, d: countryEventDates(e, cc)[0] });
+    if (e.byCountry && e.byCountry[cc]) out.push({ t: `${e.Title || e.title}`, u: `/${cc}/cuanto-falta-para-${e.slug}/`, sub: e.byCountry[cc].rule, d: countryEventDates(e, cc).find((x) => x.slice(0, 10) >= TODAY) });
   }
   return out;
 }
@@ -275,15 +290,21 @@ function yearPage(cc, y, region) {
   emit(yearUrl(cc, y, region), (ctx) => {
     const list = H.getHolidays(cc, y, region);
     const nat = list.filter((h) => h.type === 'feriado' || h.type === 'especial' || (region && h.type === 'regional'));
+    // Uruguay distingue los feriados no laborables pagos (los que se descansan) de los feriados laborables (Carnaval, Turismo…).
+    // Puerto Rico: los federales (feriado) y los que sólo cierra el Gobierno de Puerto Rico (no-laborable).
+    const natWord = cc === 'uy' ? 'feriados no laborables pagos' : cc === 'pr' ? 'días feriados federales' : c.word;
+    const labN = list.filter((h) => h.type === 'no-laborable').length;
+    const labNote = !labN ? '' : cc === 'uy' ? ` Además hay ${labN} días de feriado laborable (Reyes, Carnaval, Turismo y otros): en la actividad privada se trabajan.` : cc === 'pr' ? ` Además, el Gobierno de Puerto Rico cierra ${labN} días feriados propios (Reyes, Ciudadanía Americana, Constitución y otros).` : '';
     const wk = nat.filter((h) => H.isWeekend(h.date));
     const lw = H.longWeekends(cc, y, region);
     const months = Array.from({ length: 12 }, (_, i) => U.monthGrid(y, i + 1, list, { href: ctx.L(calUrl(cc, y, i + 1)) })).join('');
     const pend = (c.pendingYear && c.pendingYear[y]) || '';
     const pendH = list.filter((h) => { const src = c.holidays.find((x) => x.id === h.id); return src && src.pending && src.pending[y]; }).map((h) => `${h.short}: ${c.holidays.find((x) => x.id === h.id).pending[y]}`);
     const nxt = list.find((h) => h.date >= TODAY && h.type !== 'observancia');
-    const work = cc === 'mx' ? 'Si trabajas un día de descanso obligatorio, la Ley Federal del Trabajo te da derecho a un salario doble adicional al de ese día (en total, salario triple).' : cc === 'co' ? 'El trabajo en festivo se paga con un recargo del 75% sobre el valor ordinario (o se compensa con un día de descanso), según el Código Sustantivo del Trabajo.' : cc === 'ar' ? 'Si trabajas un feriado nacional, la Ley de Contrato de Trabajo establece que se paga doble. En los días no laborables decide el empleador y se paga simple.' : cc === 'es' ? 'Si trabajas un festivo, el convenio colectivo fija la compensación: descanso en otro día o un recargo en la nómina.' : cc === 'cl' ? 'En los feriados irrenunciables los trabajadores del comercio no pueden trabajar (salvo excepciones legales); en el resto, el trabajo en feriado se paga con recargo o se compensa.' : cc === 'pe' ? 'Si trabajas en feriado sin descanso sustitutorio, te corresponde una sobretasa del 100% además de tu remuneración.' : 'Las empresas privadas no están obligadas a dar libres los feriados federales ni a pagarlos con recargo, salvo que su contrato o política lo indique.';
+    // c.work: respuesta propia del país (con su artículo de ley). Sin ella, un texto prudente: el de EE. UU. no sirve para otros países.
+    const work = c.work || (cc === 'mx' ? 'Si trabajas un día de descanso obligatorio, la Ley Federal del Trabajo te da derecho a un salario doble adicional al de ese día (en total, salario triple).' : cc === 'co' ? 'El trabajo en festivo se paga con un recargo del 75% sobre el valor ordinario (o se compensa con un día de descanso), según el Código Sustantivo del Trabajo.' : cc === 'ar' ? 'Si trabajas un feriado nacional, la Ley de Contrato de Trabajo establece que se paga doble. En los días no laborables decide el empleador y se paga simple.' : cc === 'es' ? 'Si trabajas un festivo, el convenio colectivo fija la compensación: descanso en otro día o un recargo en la nómina.' : cc === 'cl' ? 'En los feriados irrenunciables los trabajadores del comercio no pueden trabajar (salvo excepciones legales); en el resto, el trabajo en feriado se paga con recargo o se compensa.' : cc === 'pe' ? 'Si trabajas en feriado sin descanso sustitutorio, te corresponde una sobretasa del 100% además de tu remuneración.' : cc === 'us' ? 'Las empresas privadas no están obligadas a dar libres los feriados federales ni a pagarlos con recargo, salvo que su contrato o política lo indique.' : `Depende de la ley laboral ${c.de} y de tu contrato: por lo general, trabajar un ${c.one} da derecho a un pago con recargo o a un día de descanso compensatorio. Para tu caso concreto, consulta al Ministerio de Trabajo.`);
     const f = U.faq([
-      [`¿Cuántos ${c.word} hay en ${y} ${where}?`, `Hay ${nat.length} ${c.word}${r ? ' (sin contar las 2 fiestas locales de cada municipio)' : ' nacionales'}. ${wk.length ? `${plural(wk.length, 'cae', 'caen')} en sábado o domingo: ${wk.map((h) => h.short).join(', ')}.` : 'Ninguno cae en fin de semana.'}`],
+      [`¿Cuántos ${c.word} hay en ${y} ${where}?`, `Hay ${nat.length} ${natWord}${r ? ' (sin contar las 2 fiestas locales de cada municipio)' : cc === 'uy' || cc === 'pr' ? '' : ' nacionales'}.${labNote} ${wk.length ? `${plural(wk.length, 'cae', 'caen')} en sábado o domingo: ${wk.map((h) => h.short).join(', ')}.` : 'Ninguno cae en fin de semana.'}`],
       [`¿Cuántos ${c.bridge} hay en ${y}?`, `${D.cap(where)} hay ${plural(lw.length, c.bridgeOne, c.bridge)} en ${y}, contando bloques de tres o más días seguidos de descanso.`],
       ...(nxt ? [[`¿Cuál es el próximo ${c.one}?`, `${nxt.name}, el ${ld(nxt.date)}.`]] : []),
       [`¿Qué pasa si trabajo un ${c.one}?`, work],
@@ -291,20 +312,20 @@ function yearPage(cc, y, region) {
     const regionTiles = !r && c.regions && Object.values(c.regions).some((x) => x.years[y]) ? `<section class="sec" id="comunidades"><h2>Festivos ${y} por comunidad autónoma</h2>${U.tiles(ctx, Object.entries(c.regions).filter(([, x]) => x.years[y]).map(([k, x]) => [x.name, yearUrl(cc, y, k), x.years[y].map((e) => e.name.split(' (')[0]).slice(0, 3).join(', ')]))}</section>` : '';
     return {
       cc, title: r ? [`Festivos ${y} en ${r.name}: calendario laboral oficial y puentes`, `Festivos ${y} en ${r.name}: calendario laboral y puentes`, `Festivos ${y} en ${r.name}: calendario laboral`, `Festivos ${y} ${r.name}`] : [`${c.Word} ${y} ${c.en}: lista oficial y ${c.bridge}`, `${c.Word} ${y} ${c.en}: lista oficial y puentes`, `${c.Word} ${y} ${c.en}: lista oficial`, `${c.Word} ${y} ${c.en}`],
-      description: r ? `Calendario laboral ${y} de ${r.name}: los 12 festivos del BOE con fechas, puentes y cuenta regresiva. Añádelos a tu calendario del móvil.` : [`Los ${nat.length} ${c.word} ${y} ${c.en} con sus fechas oficiales, cuáles se trasladan, los ${c.bridge} y calendario para imprimir o añadir al celular.`, `Los ${nat.length} ${c.word} ${y} ${c.en} con sus fechas oficiales, cuáles se trasladan, los ${c.bridge} y calendario para imprimir.`, `Los ${nat.length} ${c.word} ${y} ${c.en} con sus fechas oficiales, los ${c.bridge} y calendario para imprimir.`],
+      description: r ? `Calendario laboral ${y} de ${r.name}: los 12 festivos del BOE con fechas, puentes y cuenta regresiva. Añádelos a tu calendario del móvil.` : cc === 'uy' ? `Feriados ${y} en Uruguay: los ${nat.length} no laborables pagos, Carnaval, Turismo y los demás feriados laborables, con fechas oficiales y fines de semana largos.` : cc === 'pr' ? `Días feriados ${y} en Puerto Rico: los ${nat.length} federales y los ${labN} del Gobierno de Puerto Rico, con fechas oficiales, fines de semana largos y calendario.` : [`Los ${nat.length} ${c.word} ${y} ${c.en} con sus fechas oficiales, cuáles se trasladan, los ${c.bridge} y calendario para imprimir o añadir al celular.`, `Los ${nat.length} ${c.word} ${y} ${c.en} con sus fechas oficiales, cuáles se trasladan, los ${c.bridge} y calendario para imprimir.`, `Los ${nat.length} ${c.word} ${y} ${c.en} con sus fechas oficiales, los ${c.bridge} y calendario para imprimir.`],
       og: r ? `${cc}-${y}-${region}` : `${cc}-${y}`, ogSpec: { title: r ? `Festivos ${y} · ${r.name}` : `${c.Word} ${y}`, sub: r ? 'Calendario laboral oficial' : `${c.name} · lista oficial y ${c.bridge}`, date: nat[0] && nat[0].date },
       alternates: r ? [] : CCS.filter((k) => true).map((k) => [C[k].locale, yearUrl(k, y)]),
       crumbs: [['Inicio', '/'], [c.name, `/${cc}/`], [`${c.Word} ${y}`, yearUrl(cc, y)], ...(r ? [[r.name, yearUrl(cc, y, region)]] : [])],
       jsonld: [f.ld, { '@context': 'https://schema.org', '@type': 'ItemList', name: `${c.Word} ${y} ${where}`, itemListElement: nat.map((h, i) => ({ '@type': 'ListItem', position: i + 1, name: `${h.name} (${h.date})` })) }],
       body: `<section class="hero"><div class="wrap"><p class="eyebrow">Calendario oficial ${esc(where)}</p><h1>${r ? `Festivos ${y} en ${esc(r.name)}` : `${esc(c.Word)} ${y} ${esc(c.en)}`}</h1>
-<p class="lead">${D.cap(where)} hay <b>${nat.length} ${esc(c.word)}</b> en ${y}${wk.length ? `, de los que ${wk.length === 1 ? 'uno cae' : `${wk.length} caen`} en fin de semana` : ''}, y <b>${plural(lw.length, esc(c.bridgeOne), esc(c.bridge))}</b>.${nxt ? ` El próximo es <b>${esc(nxt.name)}</b>, el ${esc(ld(nxt.date))}.` : ''}</p>
+<p class="lead">${D.cap(where)} hay <b>${nat.length} ${esc(natWord)}</b> en ${y}${wk.length ? `, de los que ${wk.length === 1 ? 'uno cae' : `${wk.length} caen`} en fin de semana` : ''}, y <b>${plural(lw.length, esc(c.bridgeOne), esc(c.bridge))}</b>.${nxt ? ` El próximo es <b>${esc(nxt.name)}</b>, el ${esc(ld(nxt.date))}.` : ''}${esc(labNote)}</p>
 <div class="btns"><a class="btn main" href="${ctx.L(icsUrl(cc, y, region))}" download>${U.ICONS.cal}Añadir a mi calendario</a><button class="btn" type="button" data-print>${U.ICONS.print}Imprimir</button><a class="btn" href="${ctx.L(bridgeUrl(cc, y, region))}">${esc(c.Bridge)} ${y}</a></div>
 </div></section>
 <div class="wrap">
 ${pend || pendH.length || (r && r.note) ? `<div class="note">${[pend, ...pendH, r && r.note].filter(Boolean).map(esc).join('<br>')}</div>` : ''}
 ${r ? `<p class="mute">Además de estos festivos, cada ayuntamiento fija <b>2 fiestas locales</b>, que publica el boletín oficial de tu provincia o comunidad.</p>` : ''}
 ${U.holidayList(ctx, cc, list, linkH(cc))}
-${U.share({ text: `${c.Word} ${y} ${where}: ${nat.length} ${c.word} y ${lw.length} ${c.bridge}`, url: CFG.domain + yearUrl(cc, y, region) })}
+${U.share({ text: `${c.Word} ${y} ${where}: ${nat.length} ${c.word} y ${lw.length} ${lw.length === 1 ? c.bridgeOne : c.bridge}`, url: CFG.domain + yearUrl(cc, y, region) })}
 ${U.ad('middle')}
 ${regionTiles}
 <section class="sec"><h2>Calendario ${y} con ${esc(c.word)}</h2>${U.legend(cc)}<div class="year">${months}</div><a class="btn" href="${ctx.L(calUrl(cc, y))}">Calendario ${y} para imprimir</a></section>
@@ -341,13 +362,13 @@ function bridgePage(cc, y, region) {
     ]);
     return {
       cc, title: r ? [`Puentes ${y} en ${r.name}: fechas y cómo aprovecharlos`, `Puentes ${y} en ${r.name}: todas las fechas`, `Puentes ${y} ${r.name}`] : [`${c.Bridge} ${y} ${c.en}: fechas y cómo aprovecharlos`, `${c.Bridge} ${y} ${c.en}: todas las fechas`, `${c.Bridge} ${y} ${c.en}`],
-      description: `${D.cap(where)} hay ${lw.length} ${c.bridge} en ${y}. Con ${cost} días de vacaciones bien elegidos puedes descansar ${total} días. Fechas, calendario y trucos.`,
-      og: r ? `${cc}-puentes-${y}-${region}` : `${cc}-puentes-${y}`, ogSpec: { title: `${r ? 'Puentes' : c.Bridge} ${y}`, sub: `${r ? r.name : c.name} · ${lw.length} ${c.bridge}`, date: lw[0] && lw[0].start },
+      description: `${D.cap(where)} hay ${lw.length} ${lw.length === 1 ? c.bridgeOne : c.bridge} en ${y}. Con ${cost} días de vacaciones bien elegidos puedes descansar ${total} días. Fechas, calendario y trucos.`,
+      og: r ? `${cc}-puentes-${y}-${region}` : `${cc}-puentes-${y}`, ogSpec: { title: `${r ? 'Puentes' : c.Bridge} ${y}`, sub: `${r ? r.name : c.name} · ${lw.length} ${lw.length === 1 ? c.bridgeOne : c.bridge}`, date: lw[0] && lw[0].start },
       alternates: r ? [] : CCS.map((k) => [C[k].locale, bridgeUrl(k, y)]),
       crumbs: [['Inicio', '/'], [c.name, `/${cc}/`], [`${c.Bridge} ${y}`, bridgeUrl(cc, y)], ...(r ? [[r.name, bridgeUrl(cc, y, region)]] : [])], jsonld: [f.ld],
       body: `<section class="hero"><div class="wrap"><p class="eyebrow">${esc(r ? r.name : c.name)} · ${y}</p><h1>${r ? 'Puentes' : esc(c.Bridge)} ${y} ${esc(where)}</h1>
 <p class="lead">Hay <b>${plural(lw.length, esc(c.bridgeOne), esc(c.bridge))}</b> sin pedir vacaciones. Y si pides <b>${plural(cost, 'día', 'días')}</b> en las fechas justas, sumas <b>${total} días de descanso</b>.</p>
-${U.share({ text: `${D.cap(where)} hay ${lw.length} ${c.bridge} en ${y} y con ${cost} días de vacaciones descansas ${total} 🏖️`, url: CFG.domain + bridgeUrl(cc, y, region) })}
+${U.share({ text: `${D.cap(where)} hay ${lw.length} ${lw.length === 1 ? c.bridgeOne : c.bridge} en ${y} y con ${cost} días de vacaciones descansas ${total} 🏖️`, url: CFG.domain + bridgeUrl(cc, y, region) })}
 </div></section>
 <div class="wrap">
 <section class="sec"><h2>${esc(r ? 'Puentes' : c.Bridge)} ${y} sin pedir vacaciones</h2>${U.legend(cc)}<div class="cards">${lw.map((b) => bridgeCard(ctx, cc, b)).join('') || '<p>No hay bloques de tres o más días este año.</p>'}</div></section>
@@ -510,7 +531,7 @@ for (const cc of CCS) {
       const src = c.holidays.find((x) => x.id === h.id) || {};
       const b = blockOf(cc, nx.date);
       const isOff = isOffType(nx.type);
-      const status = nx.type === 'observancia' ? `No es ${restWord(cc)} oficial: es un día laborable normal.` : nx.type === 'no-laborable' ? 'Es día no laborable: el empleador decide si se trabaja.' : nx.type === 'regional' ? 'Es festivo sólo en algunas comunidades autónomas.' : `Sí, es ${restWord(cc)} oficial${cc === 'mx' ? ' (descanso obligatorio con goce de sueldo)' : ''}.`;
+      const status = nx.type === 'observancia' ? `No es ${restWord(cc)} oficial: es un día laborable normal.` : nx.type === 'no-laborable' ? (cc === 'uy' ? 'Es feriado laborable: en la actividad privada se trabaja normalmente; en la Administración Central es día libre, salvo guardias.' : 'Es día no laborable: el empleador decide si se trabaja.') : nx.type === 'regional' ? (cc === 'es' ? 'Es festivo sólo en algunas comunidades autónomas.' : `Es ${restWord(cc)} sólo en una parte del país, no en todo el territorio.`) : `Sí, es ${restWord(cc)} oficial${cc === 'mx' ? ' (descanso obligatorio con goce de sueldo)' : ''}.`;
       const rows = occ.map((o) => { const bb = isOffType(o.type) ? blockOf(cc, o.date) : null; return `<tr${o.date === nx.date ? ' class="now"' : ''}><td>${year(o.date)}</td><td>${esc(D.cap(dayName(o.date)))} ${esc(sd(o.date))}</td><td>${o.base ? `Trasladado del ${esc(sd(o.base))}` : '—'}</td><td>${bb ? `Sí, ${bb.days} días` : 'No'}</td></tr>`; }).join('');
       const f = U.faq([
         [`¿Cuándo es ${h.name} ${y}?`, `${D.cap(ld(nx.date))}.${nx.base ? ` Se conmemora el ${sd(nx.base)}, pero el descanso se pasa a ese día.` : ''}`],
@@ -641,7 +662,7 @@ ${U.ad('middle')}${f.html}</div>`,
     const ccs = Object.keys(e.byCountry).filter((k) => CCS.includes(k));
     for (const cc of ccs) {
       const occ = countryEventDates(e, cc);
-      const nx = occ[0];
+      const nx = occ.find((x) => x.slice(0, 10) >= TODAY) || occ[0]; // la próxima fecha, no la de un año que ya pasó
       const y = year(nx.slice(0, 10));
       eventPage({
         path: `/${cc}/cuanto-falta-para-${e.slug}/`, e, cc, occ, og: `ev-${e.id}-${cc}`, ogSub: `${C[cc].name} · ${fmtWhen(nx)}`,
@@ -798,6 +819,10 @@ emit('/que-dia-es-hoy/', (ctx) => {
 // La fábrica decide cuáles se publican y en qué orden.
 require('../src/families')({ emit, U, D, H, C, CFG, EVENTS, CCS, LIVE_CCS, TODAY, BY, FOCUS, esc, plural, dayName, ld, sd, live, level, nextOff, holidayUrl, yearUrl, calUrl, DETAIL, eventDates, countryEventDates });
 
+// ═══════════════════════════ SECCIÓN EN INGLÉS (src/en) ═══════════════════════════
+// Se genera siempre; la fábrica sólo la publica cuando el público de EE. UU. lo justifica.
+EN.build({ emit, U, H, CFG, TODAY, BY, FER_YEARS, esc, PAGESET: new Set(pages.map((x) => x.p)), ALTS });
+
 // ═══════════════════════════ PÁGINAS INSTITUCIONALES ═══════════════════════════
 const simple = (p, title, desc, html, crumb) => emit(p, () => ({ title: `${title} | ${CFG.name}`, description: desc, crumbs: [['Inicio', '/'], [crumb || title, p]], body: `<section class="hero"><div class="wrap"><h1>${esc(title)}</h1></div></section><div class="wrap prose sec">${html}</div>` }), { pri: 0.3, freq: 'yearly' });
 simple('/acerca/', 'Acerca de Faltan y metodología', `Cómo calcula ${CFG.name} los feriados de cada país y de dónde salen los datos.`,
@@ -821,7 +846,7 @@ emit('/mapa-del-sitio/', (ctx) => {
   const all = sitemap.map((s) => s.loc).filter((l) => l !== '/mapa-del-sitio/');
   const groups = {};
   for (const l of all) { const k = l.split('/')[1] || 'inicio'; (groups[k] = groups[k] || []).push(l); }
-  const label = (k) => (C[k] ? C[k].name : k === 'inicio' ? 'General' : 'General');
+  const label = (k) => (C[k] ? C[k].name : k === 'en' ? 'English (Estados Unidos)' : 'General');
   const merged = {};
   for (const [k, v] of Object.entries(groups)) { const g = label(k); (merged[g] = merged[g] || []).push(...v); }
   return { title: `Mapa del sitio | ${CFG.name}`, description: 'Todas las páginas de feriados, puentes, calendarios y cuentas regresivas.', crumbs: [['Inicio', '/'], ['Mapa del sitio', '/mapa-del-sitio/']],
@@ -899,7 +924,7 @@ for (const x of pages) if (live(x.p)) {
   const d = prev && prev.h === h && prev.d <= TODAY ? prev.d : TODAY;
   LASTMOD[x.p] = { h, d };
   lastmodOf[x.p] = d;
-  html = html.replace(/__LASTMOD__/g, d).replace(/__LASTMOD_TXT__/g, `${D.day(d)} de ${D.monthName(D.month(d))} de ${D.year(d)}`);
+  html = html.replace(/__LASTMOD__/g, d).replace(/__LASTMOD_TXT__/g, `${D.day(d)} de ${D.monthName(D.month(d))} de ${D.year(d)}`).replace(/__LASTMOD_EN__/g, `${EN.MONTHS[D.month(d) - 1]} ${D.day(d)}, ${D.year(d)}`);
   write(x.p, html); written++;
 }
 if (KEEP_LASTMOD) { for (const k of Object.keys(LASTMOD)) if (!lastmodOf[k] && !ALL_PATHS.has(k)) delete LASTMOD[k]; fs.mkdirSync(path.dirname(LASTMOD_F), { recursive: true }); fs.writeFileSync(LASTMOD_F, JSON.stringify(LASTMOD, Object.keys(LASTMOD).sort(), 0).replace(/},"/g, '},\n"') + '\n'); }

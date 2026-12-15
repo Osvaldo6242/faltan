@@ -27,13 +27,14 @@ const ICONS = {
 // ── Documento completo ─────────────────────────────────────────
 function layout(p) {
   const { ctx, title, description, body, jsonld = [], alternates = [], og = 'default', cc, noindex, data, crumbs } = p;
+  const EN = p.lang === 'en'; // sección en inglés (/en/): mismo diseño, textos de la interfaz en inglés
   const L = ctx.L;
   const canonical = CFG.domain + ctx.path.replace(/index\.html$/, '');
   const ogImg = `${CFG.domain}/og/${og}.png`;
   const a = CFG.analytics;
   const ld = [...jsonld];
   // Página y sitio como entidades: Google entiende quién publica, en qué idioma y cuándo cambió (__LASTMOD__ lo pone build.js).
-  const lang = cc ? require('../data/countries')[cc].locale : 'es';
+  const lang = EN ? 'en-US' : cc ? require('../data/countries')[cc].locale : 'es';
   if (!noindex) {
     const isHome = ctx.path === '/';
     if (isHome) ld.push({ '@context': 'https://schema.org', '@graph': [
@@ -62,7 +63,7 @@ ${alternates.map(([hl, href]) => `<link rel="alternate" hreflang="${hl}" href="$
 <meta property="og:url" content="${esc(canonical)}">
 <meta property="og:image" content="${esc(ogImg)}">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
-<meta property="og:locale" content="${cc ? require('../data/countries')[cc].locale.replace('-', '_') : 'es_ES'}">
+<meta property="og:locale" content="${EN ? 'en_US' : cc ? require('../data/countries')[cc].locale.replace('-', '_') : 'es_ES'}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#d92b1a">
 ${CFG.verification.google ? `<meta name="google-site-verification" content="${esc(CFG.verification.google)}">` : ''}
@@ -78,17 +79,17 @@ ${a.ga4 ? `<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLay
 ${a.plausible ? `<script defer data-domain="${esc(a.plausible)}" src="https://plausible.io/js/script.js"></script>` : ''}
 </head>
 <body${cc ? ` data-cc="${cc}"` : ''}>
-<a class="skip" href="#main">Saltar al contenido</a>
-${header(ctx, cc)}
+<a class="skip" href="#main">${EN ? 'Skip to content' : 'Saltar al contenido'}</a>
+${EN ? headerEn(ctx) : header(ctx, cc)}
 <div class="geo" id="geo" role="status"><div class="wrap"><span id="geo-t"></span><button type="button" id="geo-x" aria-label="Cerrar aviso">×</button></div></div>
 <main id="main">
-${crumbs && crumbs.length > 1 ? `<nav class="crumbs wrap" aria-label="Migas de pan"><ol>${crumbs.map((c, i) => i === crumbs.length - 1 ? `<li aria-current="page">${esc(c[0])}</li>` : `<li><a href="${L(c[1])}">${esc(c[0])}</a></li>`).join('')}</ol></nav>` : ''}
+${crumbs && crumbs.length > 1 ? `<nav class="crumbs wrap" aria-label="${EN ? 'Breadcrumb' : 'Migas de pan'}"><ol>${crumbs.map((c, i) => i === crumbs.length - 1 ? `<li aria-current="page">${esc(c[0])}</li>` : `<li><a href="${L(c[1])}">${esc(c[0])}</a></li>`).join('')}</ol></nav>` : ''}
 ${body}
-${noindex ? '' : `<p class="updated wrap">Actualizado el <time datetime="__LASTMOD__">__LASTMOD_TXT__</time>. Datos verificados con fuentes oficiales.</p>`}
+${noindex ? '' : EN ? `<p class="updated wrap">Updated <time datetime="__LASTMOD__">__LASTMOD_EN__</time>. Dates checked against official sources.</p>` : `<p class="updated wrap">Actualizado el <time datetime="__LASTMOD__">__LASTMOD_TXT__</time>. Datos verificados con fuentes oficiales.</p>`}
 </main>
-${footer(ctx)}
+${EN ? footerEn(ctx) : footer(ctx)}
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-<script>window.FALTAN=${json({ base: L('/'), cc: cc || null, tz: ctx.tzMap, names: ctx.names, slugs: ctx.slugs, page: data || null, v: ctx.v })}</script>
+<script>window.FALTAN=${json({ base: L('/'), cc: EN ? null : cc || null, lang: EN ? 'en' : 'es', tz: ctx.tzMap, names: ctx.names, slugs: ctx.slugs, page: data || null, v: ctx.v })}</script>
 <script src="${L('/assets/app.js')}?v=${ctx.v}" defer></script>
 ${a.cloudflare ? `<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"${esc(a.cloudflare)}"}'></script>` : ''}
 </body>
@@ -125,19 +126,47 @@ ${col(CFG.name, [['Acerca de y metodología', '/acerca/'], ['Contacto', '/contac
 </div></footer>`;
 }
 
+// Cabecera y pie de la sección en inglés (/en/). Enlaces sólo a páginas en inglés y a la portada en español.
+function headerEn(ctx) {
+  const L = ctx.L;
+  return `<header class="top"><div class="wrap">
+<a class="logo" href="${L('/en/')}" aria-label="${esc(CFG.name)}, home"><i></i><span>${esc(CFG.name.toLowerCase())}<b>.</b></span></a>
+<nav class="nav" aria-label="Main">
+<a class="keep" href="${L('/en/us/')}">US holidays</a><a href="${L('/en/how-many-days-until/')}">Days until…</a><a href="${L('/')}" hreflang="es" lang="es">Español</a>
+</nav></div></header>`;
+}
+function footerEn(ctx) {
+  const L = ctx.L;
+  const y = ctx.nextYear;
+  const col = (t, links) => `<div><h4>${esc(t)}</h4><ul>${links.map(([n, h]) => `<li><a href="${L(h)}">${esc(n)}</a></li>`).join('')}</ul></div>`;
+  return `<footer class="foot"><div class="wrap">
+<div class="foot-grid">
+${col('United States', [['Next federal holiday', '/en/us/'], [`Federal holidays ${y}`, `/en/us/federal-holidays-${y}/`], ['Feriados en español', '/us/']])}
+${col('Countdowns', [['Christmas', '/en/days-until-christmas/'], ['New Year', '/en/days-until-new-year/'], ['Thanksgiving', '/en/days-until-thanksgiving/'], ['4th of July', '/en/days-until-4th-of-july/'], ['Halloween', '/en/days-until-halloween/']])}
+${col('Tools', [['How many days until…', '/en/how-many-days-until/'], ['All countdowns', '/en/'], ['Faltan en español', '/']])}
+${col(CFG.name, [['About (Spanish)', '/acerca/'], ['Contact', '/contacto/'], ['Privacy', '/privacidad/']])}
+</div>
+<p class="legal">© ${ctx.buildYear} ${esc(CFG.name)}. Federal holiday dates follow 5 U.S.C. 6103 and the U.S. Office of Personnel Management. Always check the official source before making a work or legal decision.</p>
+</div></footer>`;
+}
+
 // ── Piezas ────────────────────────────────────────────────────
 // Cuenta regresiva. occ: lista de fechas 'YYYY-MM-DD' / 'YYYY-MM-DDTHH:MM' o milisegundos.
-function countdown({ occ, label, todayText, big = 'días' }) {
+function countdown({ occ, label, todayText, big, lang }) {
+  const EN = lang === 'en';
   return `<div class="cd" data-occ='${esc(JSON.stringify(occ))}'>
-<div class="count" aria-live="off" aria-label="${esc(label || 'Cuenta regresiva')}">
-<div class="big"><b data-u="d">–</b><span>${esc(big)}</span></div><div><b data-u="h">–</b><span>horas</span></div><div><b data-u="m">–</b><span>min</span></div><div><b data-u="s">–</b><span>seg</span></div>
+<div class="count" aria-live="off" aria-label="${esc(label || (EN ? 'Countdown' : 'Cuenta regresiva'))}">
+<div class="big"><b data-u="d">–</b><span>${esc(big || (EN ? 'days' : 'días'))}</span></div><div><b data-u="h">–</b><span>${EN ? 'hours' : 'horas'}</span></div><div><b data-u="m">–</b><span>min</span></div><div><b data-u="s">–</b><span>${EN ? 'sec' : 'seg'}</span></div>
 </div>
-<p class="today-msg">${esc(todayText || '¡Es hoy!')}</p>
+<p class="today-msg">${esc(todayText || (EN ? 'It’s today!' : '¡Es hoy!'))}</p>
 </div>`;
 }
 
-function leaf(date, note) {
-  return `<div class="leaf" aria-hidden="true" data-leaf="${date}"><div class="leaf-m">${D.monthName(D.month(date))}</div><div class="leaf-d">${D.day(date)}</div><div class="leaf-w">${D.DAYS[D.weekday(date)]} ${D.year(date)}</div>${note ? `<div class="leaf-n">${esc(note)}</div>` : ''}</div>`;
+const EN_M = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+const EN_D = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+function leaf(date, note, lang) {
+  const EN = lang === 'en';
+  return `<div class="leaf" aria-hidden="true" data-leaf="${date}"><div class="leaf-m">${EN ? EN_M[D.month(date) - 1] : D.monthName(D.month(date))}</div><div class="leaf-d">${D.day(date)}</div><div class="leaf-w">${EN ? EN_D[D.weekday(date)] : D.DAYS[D.weekday(date)]} ${D.year(date)}</div>${note ? `<div class="leaf-n">${esc(note)}</div>` : ''}</div>`;
 }
 
 function mini(date, alt) {
@@ -150,8 +179,10 @@ const TYPE_TAG = {
 };
 function tag(type, cc) {
   let [k, t] = TYPE_TAG[type] || ['o', type];
-  if (type === 'feriado') t = cc === 'mx' ? 'Descanso obligatorio' : cc === 'gt' ? 'Asueto' : cc === 'co' || cc === 'es' ? 'Festivo' : 'Feriado';
+  if (type === 'feriado') t = cc === 'mx' ? 'Descanso obligatorio' : cc === 'gt' || cc === 'sv' ? 'Asueto' : cc === 'co' || cc === 'es' ? 'Festivo' : 'Feriado';
   if (type === 'regional' && cc === 'es') t = 'Según comunidad';
+  // Uruguay: "no laborable" es el feriado pago (se descansa); los demás son "feriados laborables".
+  if (cc === 'uy') t = type === 'feriado' ? 'No laborable pago' : type === 'no-laborable' ? 'Feriado laborable' : t;
   return `<span class="tag ${k}">${esc(t)}</span>`;
 }
 
@@ -188,7 +219,7 @@ function monthGrid(y, m, list, opts = {}) {
   return `<div class="month${opts.big ? ' big-month' : ''}">${opts.noTitle ? '' : `<h3>${title}${opts.big ? '' : ''}</h3>`}<div class="mg">${head}${cells}</div></div>`;
 }
 
-const legend = (cc) => `<div class="legend"><span><i class="h"></i>${cc === 'co' || cc === 'es' ? 'Festivo' : cc === 'gt' ? 'Asueto' : 'Feriado'}</span><span><i class="r"></i>No laborable o regional</span><span><i class="o"></i>Fecha especial (se trabaja)</span></div>`;
+const legend = (cc) => `<div class="legend"><span><i class="h"></i>${cc === 'co' || cc === 'es' ? 'Festivo' : cc === 'gt' || cc === 'sv' ? 'Asueto' : cc === 'uy' ? 'No laborable pago' : 'Feriado'}</span><span><i class="r"></i>${cc === 'uy' ? 'Feriado laborable' : 'No laborable o regional'}</span><span><i class="o"></i>Fecha especial (se trabaja)</span></div>`;
 
 // Tira de días de un bloque (para puentes).
 function strip(start, end, offSet, takeSet) {
@@ -201,24 +232,25 @@ function strip(start, end, offSet, takeSet) {
   return `<div class="strip" aria-hidden="true">${out}</div>`;
 }
 
-function share({ text, url, title }) {
+function share({ text, url, title, lang }) {
+  const EN = lang === 'en';
   return `<div class="btns noprint">
-<a class="btn wa" data-share="wa" data-text="${esc(text)}" data-url="${esc(url)}" href="https://wa.me/?text=${encodeURIComponent(text + ' ' + url)}" rel="noopener" target="_blank">${ICONS.wa}Compartir por WhatsApp</a>
-<button class="btn" type="button" data-share="native" data-text="${esc(text)}" data-url="${esc(url)}" data-title="${esc(title || text)}">${ICONS.share}Compartir</button>
-<button class="btn" type="button" data-copy="${esc(url)}">${ICONS.link}Copiar enlace</button>
+<a class="btn wa" data-share="wa" data-text="${esc(text)}" data-url="${esc(url)}" href="https://wa.me/?text=${encodeURIComponent(text + ' ' + url)}" rel="noopener" target="_blank">${ICONS.wa}${EN ? 'Share on WhatsApp' : 'Compartir por WhatsApp'}</a>
+<button class="btn" type="button" data-share="native" data-text="${esc(text)}" data-url="${esc(url)}" data-title="${esc(title || text)}">${ICONS.share}${EN ? 'Share' : 'Compartir'}</button>
+<button class="btn" type="button" data-copy="${esc(url)}">${ICONS.link}${EN ? 'Copy link' : 'Copiar enlace'}</button>
 </div>`;
 }
 
-function faq(items) {
+function faq(items, lang) {
   if (!items || !items.length) return { html: '', ld: null };
-  const html = `<section class="faq sec"><h2>Preguntas frecuentes</h2>${items.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</section>`;
+  const html = `<section class="faq sec"><h2>${lang === 'en' ? 'Frequently asked questions' : 'Preguntas frecuentes'}</h2>${items.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</section>`;
   const ld = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: items.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) };
   return { html, ld };
 }
 
-function sources(list, extra) {
+function sources(list, extra, lang) {
   if (!list || !list.length) return '';
-  return `<section class="sec prose"><h2>Fuentes oficiales</h2><ul>${list.map(([n, u]) => `<li><a href="${esc(u)}" rel="nofollow noopener" target="_blank">${esc(n)}</a></li>`).join('')}</ul>${extra ? `<p class="mute small">${esc(extra)}</p>` : ''}</section>`;
+  return `<section class="sec prose"><h2>${lang === 'en' ? 'Official sources' : 'Fuentes oficiales'}</h2><ul>${list.map(([n, u]) => `<li><a href="${esc(u)}" rel="nofollow noopener" target="_blank">${esc(n)}</a></li>`).join('')}</ul>${extra ? `<p class="mute small">${esc(extra)}</p>` : ''}</section>`;
 }
 
 function ad(slot) {

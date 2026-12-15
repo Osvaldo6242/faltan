@@ -50,11 +50,13 @@ async function call(sa, url, method = 'GET', body) {
 }
 
 // Search Console: filas con las dimensiones pedidas (máx. 25.000 por consulta, pagina sola).
-async function gsc(sa, property, { start, end, dimensions, rowLimit = 25000 }) {
+// page: filtra por una URL completa (para medir un experimento de título).
+async function gsc(sa, property, { start, end, dimensions = [], rowLimit = 25000, page }) {
   const url = `https://www.googleapis.com/webmasters/v3/sites/${encodeURIComponent(property)}/searchAnalytics/query`;
   const out = [];
+  const filter = page ? { dimensionFilterGroups: [{ filters: [{ dimension: 'page', operator: 'equals', expression: page }] }] } : {};
   for (let startRow = 0; ; startRow += rowLimit) {
-    const j = await call(sa, url, 'POST', { startDate: start, endDate: end, dimensions, rowLimit, startRow, dataState: 'final' });
+    const j = await call(sa, url, 'POST', { startDate: start, endDate: end, dimensions, rowLimit, startRow, dataState: 'final', ...filter });
     const rows = j.rows || [];
     out.push(...rows.map((r) => ({ keys: r.keys, clicks: r.clicks, impressions: r.impressions, ctr: r.ctr, position: r.position })));
     if (rows.length < rowLimit || out.length >= 100000) break;

@@ -30,7 +30,7 @@ function check({ out = OUT, only = null } = {}) {
     const noindex = /<meta name="robots" content="noindex/.test(s);
     if (!noindex) indexable.add(r);
     links[r] = new Set();
-    if (!/<html lang="es(-[A-Z]{2})?">/.test(s)) add(r, 'error', 'falta lang="es…" en <html>');
+    if (r.startsWith('/en/') ? !/<html lang="en-US">/.test(s) : !/<html lang="es(-[A-Z]{2})?">/.test(s)) add(r, 'error', r.startsWith('/en/') ? 'falta lang="en-US" en <html>' : 'falta lang="es…" en <html>');
     if (s.length > 350000) add(r, 'aviso', `HTML pesado (${Math.round(s.length / 1024)} KB)`);
     for (const m of s.matchAll(/<img\b[^>]*>/g)) if (!/\balt="/.test(m[0])) add(r, 'error', 'imagen sin alt');
     const alts = [...s.matchAll(/<link rel="alternate" hreflang="([^"]+)" href="([^"]+)">/g)];
@@ -39,7 +39,7 @@ function check({ out = OUT, only = null } = {}) {
       if (!hreflang[r].has(r)) add(r, 'error', 'hreflang sin la propia página');
       const codes = alts.map((m) => m[1]);
       if (new Set(codes).size !== codes.length) add(r, 'error', 'hreflang con códigos repetidos');
-      for (const c of codes) if (!/^(x-default|es(-[A-Z]{2})?)$/.test(c)) add(r, 'error', `hreflang no válido: ${c}`);
+      for (const c of codes) if (!/^(x-default|es(-[A-Z]{2})?|en-US)$/.test(c)) add(r, 'error', `hreflang no válido: ${c}`);
     }
     if (!noindex && r !== '/') {
       const types = [...s.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map((m) => { try { return JSON.parse(m[1])['@type']; } catch (e) { return null; } });

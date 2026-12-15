@@ -25,11 +25,23 @@ const FAMILY = {
   semana: 'Número de semana', 'semana-indice': 'Semanas del año',
   luna: 'Próxima luna llena', 'luna-mes': 'Fases de la Luna por mes', 'luna-pais': 'Calendario lunar por país', 'luna-indice': 'Índice lunar',
   hora: '¿Qué hora es en…?', 'hora-indice': 'Índice de horas', 'diferencia-horaria': 'Diferencia horaria', 'diferencia-indice': 'Índice de diferencias horarias',
+  // Sección en inglés (/en/): se activa sola cuando el público de EE. UU. crece (ver fabrica.js → audiencia).
+  'en-inicio': 'Inglés · portada', 'en-us': 'Inglés · feriados federales de EE. UU.', 'en-us-anio': 'Inglés · feriados federales del año',
+  'en-evento': 'Inglés · cuenta regresiva', 'en-dias-hasta': 'Inglés · How many days until… (cada día)', 'en-dias-hasta-indice': 'Inglés · índice de días',
 };
 
 // Familia de una ruta. Fuente única de verdad: build, fábrica y panel la usan.
 function famOf(p) {
   if (p === '/') return 'portada';
+  if (p.startsWith('/en/')) {
+    if (p === '/en/') return 'en-inicio';
+    if (p === '/en/us/') return 'en-us';
+    if (/^\/en\/us\/federal-holidays-\d{4}\/$/.test(p)) return 'en-us-anio';
+    if (p === '/en/how-many-days-until/') return 'en-dias-hasta-indice';
+    if (/^\/en\/how-many-days-until-[a-z]+-\d+\/$/.test(p)) return 'en-dias-hasta';
+    if (/^\/en\/days-until-[a-z0-9-]+\/$/.test(p)) return 'en-evento';
+    return 'otra';
+  }
   if (/^\/(acerca|contacto|privacidad|aviso-legal|mapa-del-sitio)\/$|^\/404\.html$/.test(p)) return 'institucional';
   if (/^\/(cuanto-falta-para-mi-cumpleanos|cuenta-regresiva|que-dia-es-hoy)\/$/.test(p)) return 'herramienta';
   if (p === '/cuantos-dias-faltan-para/') return 'dias-hasta-indice';
@@ -64,7 +76,10 @@ function famOf(p) {
   }
   return 'otra';
 }
-const ccOf = (p) => { const m = p.match(/^\/([a-z]{2})\//); return m ? m[1] : null; };
+// País de una ruta: /mx/… → mx; en inglés, /en/us/… → us (y /en/… sin país → null).
+const ccOf = (p) => { const m = p.match(/^\/(?:en\/)?([a-z]{2})\//); return m && m[1] !== 'en' ? m[1] : null; };
+// Idioma de una ruta: todo es español salvo la sección /en/.
+const langOf = (p) => (p.startsWith('/en/') ? 'en' : 'es');
 const yearOf = (p) => { const m = p.match(/(?:^|[-/])(20\d\d|19\d\d)(?:[-/]|$)/); return m ? +m[1] : null; };
 
 const readJson = (name, def) => { try { return JSON.parse(fs.readFileSync(F(name), 'utf8')); } catch (e) { return def; } };
@@ -99,4 +114,4 @@ function readLog(n = 400) {
   return lines.slice(-n).map((l) => { try { return JSON.parse(l); } catch (e) { return null; } }).filter(Boolean);
 }
 
-module.exports = { ROOT, DIR, F, STAGES, STAGE_LABEL, CORE, FAMILY, famOf, ccOf, yearOf, readJson, writeJson, loadState, saveState, liveChecker, log, trimLog, readLog };
+module.exports = { ROOT, DIR, F, STAGES, STAGE_LABEL, CORE, FAMILY, famOf, ccOf, langOf, yearOf, readJson, writeJson, loadState, saveState, liveChecker, log, trimLog, readLog };

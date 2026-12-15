@@ -63,6 +63,11 @@ has('ve', 2026, '2026-03-18'); has('ve', 2026, '2026-06-24'); has('ve', 2027, '2
 has('ec', 2026, '2026-05-25'); has('ec', 2026, '2026-11-03'); has('ec', 2026, '2026-01-02'); has('ec', 2027, '2027-04-30'); has('ec', 2027, '2027-08-09'); has('ec', 2027, '2027-10-08');
 lacks('ec', 2027, '2027-05-01');
 
+// ── Países añadidos por la fábrica: cada uno trae sus pruebas en scripts/tests/<cc>.js ──
+// module.exports = ({ has, lacks, ok, H, D }) => { has('uy', 2027, '2027-01-01', 'ano-nuevo'); … }
+const TESTS = require('path').join(__dirname, 'tests');
+if (require('fs').existsSync(TESTS)) for (const f of require('fs').readdirSync(TESTS).filter((f) => /^[a-z]{2}\.js$/.test(f)).sort()) require(require('path').join(TESTS, f))({ has, lacks, ok, H, D });
+
 // ── Invariantes de todos los países y años ──
 const now = new Date().getFullYear();
 for (const cc of require("../src/lib/active")) for (const y of [now - 1, now, now + 1, now + 2]) {

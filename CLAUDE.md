@@ -22,6 +22,8 @@ Un feriado mal puesto hace que alguien falte al trabajo o pierda un vuelo. Antes
   - `payday`: aguinaldo / prima / gratificación.
 - `src/data/events.js`: cuentas regresivas globales (`at(y)`), por país (`byCountry`) y estaciones (`season`).
 - `src/families/`: familias masivas (fechas, edad, semanas, luna, hora) · `src/data/zonas.js`: zonas horarias.
+- `src/en/index.js`: sección en inglés para EE. UU. (`/en/`): cuentas regresivas (`EVENTS`), feriados federales por año y "how many days until" de cada día. Cada página se enlaza con su par en español por `hreflang` (`en-US`). La fábrica la publica sólo cuando llega público de EE. UU. (o con `node scripts/fabrica.js idioma en activar`).
+- `scripts/lib/aprender.js`: cómo aprende la fábrica (factores por familia y país con confianza, páginas vecinas, público por país e idioma, experimentos de títulos).
 - `site.config.js`: dominio, países activos y su orden, anuncios, afiliados, analítica, límites de la fábrica.
 - `factory/`: estado de la fábrica (`state.json`), actividad (`log.jsonl`), títulos propios (`overrides.json`), rutina diaria (`RUTINA.md`).
 
@@ -33,7 +35,7 @@ Un feriado mal puesto hace que alguien falte al trabajo o pierda un vuelo. Antes
 1. Copia la estructura de un país parecido de `src/data/countries/` (palabra local: feriado/festivo/día festivo; `slug`, `bridgeSlug`, `tz` con todas sus zonas horarias IANA, `locale`, `hemisphere`).
 2. Programa cada feriado como regla con su ley; verifica 2 años contra la lista oficial.
 3. Añade el código a `countries` en `site.config.js` (la fábrica sólo publica sus muestras hasta que las apruebes con `aprobar pais:<cc>`) y, si aplica, a `byCountry` de los eventos (Día de las Madres, del Padre, del Niño, del Maestro).
-4. Pruebas en `scripts/test.js`.
+4. Pruebas en `scripts/tests/<cc>.js` (se cargan solas desde `scripts/test.js`).
 
 **Añadir una cuenta regresiva**: entrada nueva en `events.js` con `id`, `slug` (como se busca: "cuanto falta para **el-mundial**"), `title`, `para`, `emoji`, `at(y)`, `lead`, `body`, `faq`.
 
@@ -63,6 +65,7 @@ node scripts/fabrica.js datos && node scripts/fabrica.js analizar   # Search Con
 node scripts/fabrica.js titulo <ruta> "Título" ["Descripción"]      # título propio (CTR)
 node scripts/fabrica.js nota <ruta> "Párrafo"  # párrafo extra antes de las preguntas frecuentes
 node scripts/fabrica.js registro "mensaje"     # anotar actividad en el panel
+node scripts/fabrica.js idioma en [activar|desactivar]   # sección en inglés (normalmente la activan los datos)
 node scripts/panel.js                          # Mi panel → panel/index.html (http://localhost:4321/panel/)
 node scripts/reels.js                          # reels del día → reels/out/<fecha>/
 ```

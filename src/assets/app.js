@@ -16,8 +16,13 @@
   };
 
   // ── Fechas locales ──
-  const MONTHS = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
-  const DAYS = ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'];
+  // Sección en inglés (/en/): mismos cálculos, textos en inglés.
+  const EN = F.lang === 'en';
+  const LOC = EN ? 'en-US' : 'es';
+  const MONTHS = EN ? ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'] : ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
+  const DAYS = EN ? ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'] : ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'];
+  const T = EN ? { copied: 'Copied. Paste it anywhere', copyFail: 'Could not copy', linkCopied: 'Link copied', tomorrow: 'Tomorrow' } : { copied: 'Copiado. Pégalo donde quieras', copyFail: 'No se pudo copiar', linkCopied: 'Enlace copiado', tomorrow: 'Mañana' };
+  const daysW = (n) => (EN ? (n === 1 ? 'day' : 'days') : n === 1 ? 'día' : 'días');
   const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
   const pad = (n) => String(n).padStart(2, '0');
   const isoOf = (d) => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
@@ -37,12 +42,13 @@
     const d = fromIso(x); d.setDate(d.getDate() + 1); return d.getTime();
   };
   const daysBetween = (a, b) => Math.round((fromIso(b) - fromIso(a)) / 864e5);
-  const longDate = (x) => { const d = typeof x === 'number' ? new Date(x) : fromIso(x); return `${DAYS[d.getDay()]} ${d.getDate()} de ${MONTHS[d.getMonth()]} de ${d.getFullYear()}`; };
+  const longDate = (x) => { const d = typeof x === 'number' ? new Date(x) : fromIso(x); return EN ? `${DAYS[d.getDay()]}, ${MONTHS[d.getMonth()]} ${d.getDate()}, ${d.getFullYear()}` : `${DAYS[d.getDay()]} ${d.getDate()} de ${MONTHS[d.getMonth()]} de ${d.getFullYear()}`; };
   const hhmm = (ms) => { const d = new Date(ms); return `${pad(d.getHours())}:${pad(d.getMinutes())}`; };
-  const fmtWhen = (x) => typeof x === 'number' ? `${cap(longDate(x))}, ${hhmm(x)} h (tu hora)` : String(x).includes('T') ? `${cap(longDate(x))}, ${String(x).slice(11, 16)} h` : cap(longDate(x));
+  const fmtWhen = (x) => typeof x === 'number' ? `${cap(longDate(x))}, ${hhmm(x)}${EN ? ' (your time)' : ' h (tu hora)'}` : String(x).includes('T') ? `${cap(longDate(x))}, ${String(x).slice(11, 16)}${EN ? '' : ' h'}` : cap(longDate(x));
   const localDay = (x) => isoOf(new Date(toMs(x)));
   const rel = (s) => {
     const n = daysBetween(today(), s);
+    if (EN) return n === 0 ? 'Today' : n === 1 ? 'Tomorrow' : n === -1 ? 'Yesterday' : n > 0 ? `In ${n.toLocaleString(LOC)} days` : `${(-n).toLocaleString(LOC)} days ago`;
     if (n === 0) return 'Hoy';
     if (n === 1) return 'Mañana';
     if (n === -1) return 'Ayer';
@@ -105,9 +111,9 @@
     for (const k in v) {
       if (c.last[k] === v[k] || !c.u[k]) continue;
       c.last[k] = v[k];
-      c.u[k].textContent = k === 'd' ? v[k].toLocaleString('es') : pad(v[k]);
+      c.u[k].textContent = k === 'd' ? v[k].toLocaleString(LOC) : pad(v[k]);
     }
-    if (c.label && /^d[ií]as?$/.test(c.label.textContent)) c.label.textContent = v.d === 1 ? 'día' : 'días';
+    if (c.label && /^(d[ií]as?|days?)$/.test(c.label.textContent)) c.label.textContent = daysW(v.d);
   };
   const setOcc = (c, occ) => { c.occ = occ; c.idx = -1; c.last = {}; tickCd(c, Date.now()); };
   // Días de calendario que faltan para la cuenta principal (para el texto de compartir).
@@ -134,8 +140,8 @@
     for (const el of $$('.card[data-end]')) el.classList.toggle('past', el.dataset.end < t);
     for (const el of $$('.mg span[data-date]')) el.classList.toggle('is-today', el.dataset.date === t);
     // Familias masivas: textos que dependen de la fecha de hoy.
-    for (const el of $$('[data-days-to]')) el.textContent = Math.max(0, daysBetween(t, el.dataset.daysTo)).toLocaleString('es');
-    for (const el of $$('[data-weeks-to]')) { const n = Math.max(0, daysBetween(t, el.dataset.weeksTo)); const w = Math.floor(n / 7), d = n % 7; el.textContent = w ? `${w} ${w === 1 ? 'semana' : 'semanas'}${d ? ` y ${d} ${d === 1 ? 'día' : 'días'}` : ''}` : `${d} ${d === 1 ? 'día' : 'días'}`; }
+    for (const el of $$('[data-days-to]')) el.textContent = Math.max(0, daysBetween(t, el.dataset.daysTo)).toLocaleString(LOC);
+    for (const el of $$('[data-weeks-to]')) { const n = Math.max(0, daysBetween(t, el.dataset.weeksTo)); const w = Math.floor(n / 7), d = n % 7; el.textContent = EN ? (w ? `${w} ${w === 1 ? 'week' : 'weeks'}${d ? ` and ${d} ${daysW(d)}` : ''}` : `${d} ${daysW(d)}`) : w ? `${w} ${w === 1 ? 'semana' : 'semanas'}${d ? ` y ${d} ${d === 1 ? 'día' : 'días'}` : ''}` : `${d} ${d === 1 ? 'día' : 'días'}`; }
     const ty = fromIso(t).getFullYear();
     for (const el of $$('[data-this-year]')) el.textContent = ty;
     for (const el of $$('[data-age-y]')) el.textContent = ty - +el.dataset.ageY - (+el.dataset.ageMinus || 0);
@@ -221,9 +227,10 @@
   let customName = '';
   const fillText = (t) => {
     const n = mainDays();
+    if (EN) { if (n === 1) t = t.replace(/\{d\} days/, '1 day'); if (n === 0) t = t.replace(/\{d\} days until/, 'Today is'); }
     if (n === 1) t = t.replace(/Faltan \{d\} días/, 'Falta 1 día');
     if (n === 0) t = t.replace(/Faltan \{d\} días para/, 'Hoy es').replace(/¡Faltan \{d\} días para/, '¡Hoy es');
-    t = t.replace(/\{d\}/g, n == null ? '' : n.toLocaleString('es'));
+    t = t.replace(/\{d\}/g, n == null ? '' : n.toLocaleString(LOC));
     return t.replace(/\{e\}/g, customName);
   };
   const shareUrl = (el, attr) => el.getAttribute(attr) || location.href;
@@ -241,10 +248,10 @@
     if (el.matches('[data-share="native"]')) {
       const text = fillText(el.dataset.text || document.title); const u = shareUrl(el, 'data-url');
       if (navigator.share) navigator.share({ title: document.title, text, url: u }).catch(() => {});
-      else copy(text + ' ' + u).then((ok) => toast(ok ? 'Copiado. Pégalo donde quieras' : 'No se pudo copiar'));
+      else copy(text + ' ' + u).then((ok) => toast(ok ? T.copied : T.copyFail));
       return;
     }
-    if (el.matches('[data-copy]')) { copy(shareUrl(el, 'data-copy')).then((ok) => toast(ok ? 'Enlace copiado' : 'No se pudo copiar')); return; }
+    if (el.matches('[data-copy]')) { copy(shareUrl(el, 'data-copy')).then((ok) => toast(ok ? T.linkCopied : T.copyFail)); return; }
     if (el.matches('[data-print]')) { window.print(); return; }
     if (el.matches('[data-ics]')) { calMenu(el); return; }
     if (el.matches('[data-cc-link]')) { store.set('cc', el.dataset.ccLink); return; }
@@ -256,7 +263,7 @@
       window.scrollTo({ top: 0, behavior: 'smooth' });
       return;
     }
-    if (el.id === 'geo-x') { $('#geo').classList.remove('on'); store.set('geo-x', (F.cc || '') + (detect() || '')); }
+    if (el.id === 'geo-x') { $('#geo').classList.remove('on'); store.set('geo-x', (F.cc || '') + (detect() || '')); store.set('en-x', 1); }
   });
   document.addEventListener('keydown', (ev) => { if (ev.key === 'Escape') for (const d of $$('details.pick[open]')) d.removeAttribute('open'); });
 
@@ -273,14 +280,31 @@
     g.href = `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${encodeURIComponent(title)}&dates=${ymd(date)}/${ymd(nextDay(date))}&details=${encodeURIComponent(location.href.split('?')[0])}`;
     const i = document.createElement('a');
     i.className = 'btn sm'; i.textContent = 'iPhone / Outlook (.ics)';
-    const ics = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Faltan//ES', 'BEGIN:VEVENT', `UID:${ymd(date)}-${Math.random().toString(36).slice(2)}@faltan`, `DTSTAMP:${new Date().toISOString().replace(/[-:]/g, '').replace(/\.\d+/, '')}`, `DTSTART;VALUE=DATE:${ymd(date)}`, `DTEND;VALUE=DATE:${ymd(nextDay(date))}`, `SUMMARY:${title.replace(/[,;\\]/g, (m) => '\\' + m)}`, 'BEGIN:VALARM', 'TRIGGER:-P1D', 'ACTION:DISPLAY', `DESCRIPTION:Mañana: ${title}`, 'END:VALARM', 'END:VEVENT', 'END:VCALENDAR'].join('\r\n');
+    const ics = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Faltan//ES', 'BEGIN:VEVENT', `UID:${ymd(date)}-${Math.random().toString(36).slice(2)}@faltan`, `DTSTAMP:${new Date().toISOString().replace(/[-:]/g, '').replace(/\.\d+/, '')}`, `DTSTART;VALUE=DATE:${ymd(date)}`, `DTEND;VALUE=DATE:${ymd(nextDay(date))}`, `SUMMARY:${title.replace(/[,;\\]/g, (m) => '\\' + m)}`, 'BEGIN:VALARM', 'TRIGGER:-P1D', 'ACTION:DISPLAY', `DESCRIPTION:${T.tomorrow}: ${title}`, 'END:VALARM', 'END:VEVENT', 'END:VCALENDAR'].join('\r\n');
     i.href = URL.createObjectURL(new Blob([ics], { type: 'text/calendar' }));
     i.download = title.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') + '.ics';
     wrap.append(g, i); box.appendChild(wrap);
   }
 
+  // ── Aviso "Read this page in English" ──
+  // En una página en español con versión en inglés publicada, a quien tiene el navegador en inglés.
+  function enBanner() {
+    if (EN || store.get('en-x')) return false;
+    const langs = (navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || '']).map((x) => String(x).toLowerCase());
+    if (!langs[0] || !langs[0].startsWith('en') || langs.some((x) => x.startsWith('es'))) return false;
+    const alt = $('link[rel="alternate"][hreflang="en-US"]'); const box = $('#geo-t');
+    if (!alt || !box) return false;
+    let href; try { href = url(new URL(alt.href).pathname); } catch (e) { return false; }
+    box.textContent = 'Prefer English? ';
+    const a = document.createElement('a'); a.href = href; a.lang = 'en'; a.textContent = 'Read this page in English →';
+    box.appendChild(a); box.lang = 'en';
+    $('#geo').classList.add('on');
+    return true;
+  }
+
   // ── Aviso "¿Estás en otro país?" ──
   function geoBanner() {
+    if (enBanner()) return;
     const d = detect();
     if (!F.cc || !d || d === F.cc || !S[d]) return;
     if (store.get('geo-x') === F.cc + d) return;
@@ -548,7 +572,9 @@
     b.className = 'consent';
     b.setAttribute('role', 'dialog');
     b.setAttribute('aria-label', 'Cookies');
-    b.innerHTML = '<p>Usamos cookies de Google Analytics para saber qué páginas se usan más. ¿Nos das permiso? <a href="/privacidad/">Privacidad</a></p><div><button type="button" data-c="no">Rechazar</button><button type="button" data-c="si">Aceptar</button></div>';
+    b.innerHTML = (window.FALTAN || {}).lang === 'en'
+      ? '<p>We use Google Analytics cookies to see which pages people use most. May we? <a href="/privacidad/">Privacy</a></p><div><button type="button" data-c="no">Reject</button><button type="button" data-c="si">Accept</button></div>'
+      : '<p>Usamos cookies de Google Analytics para saber qué páginas se usan más. ¿Nos das permiso? <a href="/privacidad/">Privacidad</a></p><div><button type="button" data-c="no">Rechazar</button><button type="button" data-c="si">Aceptar</button></div>';
     b.addEventListener('click', (e) => {
       const btn = e.target.closest('button');
       if (!btn) return;

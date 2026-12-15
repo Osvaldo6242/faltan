@@ -73,7 +73,7 @@ jobs:
         run: |
           git config user.name "fabrica-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add factory/state.json factory/log.jsonl factory/stats.json factory/nuevas.txt factory/lastmod.json
+          git add factory/state.json factory/log.jsonl factory/stats.json factory/nuevas.txt factory/lastmod.json factory/overrides.json
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "Fábrica: $(node -e "const s=require('./factory/stats.json');const d=Object.keys(s.days).sort().pop();console.log((s.days[d]||{}).publicadas+' publicadas hoy · '+(s.days[d]||{}).total+' en la web')")"
           for i in 1 2 3; do git pull --rebase -X theirs origin main && git push origin HEAD:main && break; sleep 5; done

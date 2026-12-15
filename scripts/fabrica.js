@@ -5,6 +5,8 @@
 //  2. Busca páginas parecidas: la misma para cada país, más del mismo tipo y lo que Google ya busca.
 //  3. Las crea y las revisa (build + control de calidad + revisión de Claude cuando hace falta).
 //  4. Las publica y avisa a los buscadores. Si la cola baja, amplía las familias que mejor funcionan.
+//  5. Aprende (scripts/lib/aprender.js): familias, países y vecinas que funcionan, público por país e
+//     idioma (activa el inglés si llega público de EE. UU.) y experimentos de títulos (revierte los malos).
 //
 //  node scripts/fabrica.js iniciar             crea el estado (día 0: lo que ya está publicado)
 //  node scripts/fabrica.js ciclo [--max N]      un ciclo completo (el workflow lo corre cada hora)
@@ -14,6 +16,7 @@
 //  node scripts/fabrica.js revisar              páginas que esperan revisión, con extracto
 //  node scripts/fabrica.js aprobar <ruta|familia:x|pais:xx>
 //  node scripts/fabrica.js rechazar <ruta> "motivo"
+//  node scripts/fabrica.js idioma en [activar|desactivar]   sección en inglés (normalmente la activan los datos)
 //  Opciones: --demo (datos simulados en factory/demo, nunca se mezclan con los reales)
 // ═══════════════════════════════════════════════════════════════════════════
 const fs = require('fs');
@@ -22,6 +25,7 @@ const { execFileSync } = require('child_process');
 const CFG = require('../site.config');
 const FAB = require('../src/lib/factory');
 const G = require('./lib/google');
+const AP = require('./lib/aprender');
 
 const ROOT = FAB.ROOT;
 const argv = process.argv.slice(2);
@@ -41,8 +45,11 @@ const say = (...a) => console.log(...a);
 // Familias que pueden crecer por niveles cuando la cola se vacía (ver src/families).
 const LEVELABLE = { hora: 2, edad: 2 };
 // Demanda base estimada de cada familia (0-1). Los datos reales la corrigen.
-const PRIOR = { pais: 1, proximo: 0.95, 'feriados-anio': 0.95, evento: 0.9, puentes: 0.85, 'evento-pais': 0.8, escolar: 0.7, 'calendario-anio': 0.7, 'diferencia-horaria': 0.55, hora: 0.65, luna: 0.7, 'luna-mes': 0.5, 'luna-pais': 0.5, 'feriado-detalle': 0.6, 'feriados-region': 0.6, 'dias-hasta': 0.55, edad: 0.5, 'calendario-mes': 0.45, semana: 0.4 };
-const HUB = { 'dias-hasta': () => '/cuantos-dias-faltan-para/', edad: () => '/cuantos-anos-tengo/', semana: (p) => `/numero-de-semana-${FAB.yearOf(p)}/`, 'luna-mes': () => '/fases-de-la-luna/', 'luna-pais': () => '/fases-de-la-luna/', luna: () => '/fases-de-la-luna/', hora: () => '/hora/', 'diferencia-horaria': () => '/diferencia-horaria/' };
+const PRIOR = { 'en-inicio': 1, 'en-us': 0.95, 'en-us-anio': 0.9, 'en-evento': 0.85, 'en-dias-hasta': 0.55, pais: 1, proximo: 0.95, 'feriados-anio': 0.95, evento: 0.9, puentes: 0.85, 'evento-pais': 0.8, escolar: 0.7, 'calendario-anio': 0.7, 'diferencia-horaria': 0.55, hora: 0.65, luna: 0.7, 'luna-mes': 0.5, 'luna-pais': 0.5, 'feriado-detalle': 0.6, 'feriados-region': 0.6, 'dias-hasta': 0.55, edad: 0.5, 'calendario-mes': 0.45, semana: 0.4 };
+const HUB = { 'dias-hasta': () => '/cuantos-dias-faltan-para/', edad: () => '/cuantos-anos-tengo/', semana: (p) => `/numero-de-semana-${FAB.yearOf(p)}/`, 'luna-mes': () => '/fases-de-la-luna/', 'luna-pais': () => '/fases-de-la-luna/', luna: () => '/fases-de-la-luna/', hora: () => '/hora/', 'diferencia-horaria': () => '/diferencia-horaria/', 'en-dias-hasta': () => '/en/how-many-days-until/' };
+// Familia en español de la que cada familia en inglés hereda lo aprendido mientras no tenga datos propios.
+const EN_FROM = { 'en-dias-hasta': 'dias-hasta', 'en-evento': 'evento', 'en-us-anio': 'feriados-anio', 'en-us': 'pais', 'en-inicio': 'portada' };
+const enOn = (st) => !!(st.idiomas && st.idiomas.en && st.idiomas.en.activo);
 
 // ── Estado ─────────────────────────────────────────────────────────────────
 function catalog() {
@@ -112,7 +119,18 @@ async function datos() {
   writeData('gsc-dias.json', { rows: days.map((r) => ({ date: r.keys[0], clicks: r.clicks, impressions: r.impressions })) });
   const co = await G.gsc(sa, prop, { start, end, dimensions: ['country'] });
   writeData('gsc-paises.json', { rows: co.map((r) => ({ country: r.keys[0], clicks: r.clicks, impressions: r.impressions })) });
-  say(`  ${pagesRows.length} páginas, ${q.length} búsquedas, ${days.length} días.`);
+  say(`  ${pagesRows.length} páginas, ${q.length} búsquedas, ${days.length} días, ${co.length} países.`);
+  // Experimentos: cada título reescrito se mide 14 días antes y 14 días después del cambio.
+  const ov = FAB.readJson('overrides.json', {});
+  const exps = {};
+  const add = (d, n) => new Date(Date.parse(d) + n * 864e5).toISOString().slice(0, 10);
+  for (const [p, o] of Object.entries(ov).filter(([, o]) => o.title && o.fecha && !(o.exp && o.exp.v && o.exp.v !== 'sin datos')).slice(0, 15)) {
+    if (add(o.fecha, 13) > end) continue; // todavía no hay 14 días de datos después del cambio
+    const tot = async (a, b) => { const r = (await G.gsc(sa, prop, { start: a, end: b, page: CFG.domain + p }))[0]; return r ? { clicks: r.clicks, impressions: r.impressions, position: r.position } : { clicks: 0, impressions: 0, position: 0 }; };
+    try { exps[p] = { fecha: o.fecha, title: o.title, before: await tot(add(o.fecha, -14), add(o.fecha, -1)), after: await tot(o.fecha, add(o.fecha, 13)) }; } catch (e) { say('  Experimento ' + p + ': ' + e.message.split('\n')[0]); }
+  }
+  writeData('experimentos.json', { end, rows: exps });
+  if (Object.keys(exps).length) say(`  ${Object.keys(exps).length} títulos medidos (antes y después del cambio).`);
   if (CFG.ga4Property) {
     try {
       const src = await G.ga4(sa, CFG.ga4Property, { dateRanges: [{ startDate: '28daysAgo', endDate: 'yesterday' }], dimensions: [{ name: 'sessionSource' }, { name: 'sessionMedium' }], metrics: [{ name: 'sessions' }], limit: 500 });
@@ -121,7 +139,17 @@ async function datos() {
       writeData('ga4-dias.json', { rows: (daily.rows || []).map((r) => ({ date: r.dimensionValues[0].value.replace(/(\d{4})(\d\d)(\d\d)/, '$1-$2-$3'), sessions: +r.metricValues[0].value })) });
       const aff = await G.ga4(sa, CFG.ga4Property, { dateRanges: [{ startDate: '28daysAgo', endDate: 'yesterday' }], dimensions: [{ name: 'eventName' }], metrics: [{ name: 'eventCount' }], dimensionFilter: { filter: { fieldName: 'eventName', stringFilter: { value: 'afiliado' } } } });
       writeData('ga4-afiliados.json', { clicks: aff.rows && aff.rows[0] ? +aff.rows[0].metricValues[0].value : 0 });
-      say('  Analytics 4: fuentes de tráfico y clics de afiliados.');
+      // Por país, idioma y página (con el canal, para descontar las visitas directas: ahí están las del dueño).
+      const r28 = { startDate: '28daysAgo', endDate: 'yesterday' };
+      const dim = (a, b) => [{ name: a }, { name: b }];
+      const val = (r, i) => r.dimensionValues[i].value;
+      const gc = await G.ga4(sa, CFG.ga4Property, { dateRanges: [r28], dimensions: dim('countryId', 'sessionDefaultChannelGroup'), metrics: [{ name: 'sessions' }], limit: 2000 });
+      writeData('ga4-paises.json', { rows: (gc.rows || []).map((r) => ({ country: val(r, 0), channel: val(r, 1), sessions: +r.metricValues[0].value })) });
+      const gl = await G.ga4(sa, CFG.ga4Property, { dateRanges: [r28], dimensions: dim('languageCode', 'sessionDefaultChannelGroup'), metrics: [{ name: 'sessions' }], limit: 2000 });
+      writeData('ga4-idiomas.json', { rows: (gl.rows || []).map((r) => ({ lang: val(r, 0), channel: val(r, 1), sessions: +r.metricValues[0].value })) });
+      const gp = await G.ga4(sa, CFG.ga4Property, { dateRanges: [r28], dimensions: dim('landingPage', 'sessionDefaultChannelGroup'), metrics: [{ name: 'sessions' }, { name: 'engagedSessions' }], limit: 10000 });
+      writeData('ga4-paginas.json', { rows: (gp.rows || []).map((r) => ({ page: val(r, 0).split('?')[0], channel: val(r, 1), sessions: +r.metricValues[0].value, engaged: +r.metricValues[1].value })) });
+      say('  Analytics 4: fuentes, países, idiomas, páginas de entrada y clics de afiliados.');
     } catch (e) { say('  Analytics 4 no respondió: ' + e.message); }
   }
   return true;
@@ -194,28 +222,61 @@ const pattern = (p) => p.replace(/^\/[a-z]{2}\//, '/{cc}/').replace(/(19|20)\d\d
 function analizar(st, cat) {
   const pages = readData('gsc-paginas.json', { rows: [] }).rows;
   const queries = readData('gsc-consultas.json', { rows: [] }).rows;
-  const has = pages.length > 0;
+  // Analytics da la página de entrada sin la barra final (/mx/feriados-2027): se normaliza a la ruta del sitio.
+  const slash = (x) => (x.endsWith('/') || /\.[a-z0-9]+$/i.test(x) ? x : x + '/');
+  const gaPages = readData('ga4-paginas.json', { rows: [] }).rows.filter((r) => r.page && r.page.startsWith('/') && !/direct|unassigned/i.test(r.channel || '')).map((r) => ({ ...r, page: slash(r.page) }));
+  const has = pages.length > 0 || gaPages.length > 0;
   const catBy = Object.fromEntries(cat.pages.map((x) => [x.p, x]));
-  const pubBy = {};
-  for (const [p, s] of Object.entries(st.pages)) if (s.st === 'publicada') { pubBy[s.fam] = (pubBy[s.fam] || 0) + 1; }
-  // Rendimiento por familia y país (clics + impresiones con poco peso), relativo a la media del sitio.
+  const end = readData('gsc-paginas.json', {}).end || isoDaysAgo(2);
+  const matureBefore = Date.parse(end) - 7 * 864e5; // una página publicada hace menos de 7 días aún no se juzga
+  // Valor de cada página: clics de Google, impresiones (poco peso) y visitas que no son directas (Bing, IA, redes…).
+  const val = {};
+  for (const r of pages) val[r.page] = (val[r.page] || 0) + r.clicks + r.impressions * 0.03;
+  for (const r of gaPages) val[r.page] = (val[r.page] || 0) + 0.5 * r.sessions;
+  const totalImpr = pages.reduce((a, r) => a + r.impressions, 0) + 20 * gaPages.reduce((a, r) => a + r.sessions, 0);
+  const W = AP.confidence(totalImpr); // 0 = sin datos (manda la demanda estimada) · 1 = muchos datos (mandan los datos)
+  const Wb = has ? Math.max(W, 0.25) : 0; // para las vecinas basta poca evidencia: son apuestas baratas
+  // Familias y países: sólo páginas publicadas que ya se pueden juzgar (maduras o con resultados).
   const famAgg = {}, ccAgg = {};
-  for (const r of pages) {
-    const fam = FAB.famOf(r.page), cc = FAB.ccOf(r.page);
-    const v = r.clicks + r.impressions * 0.03;
-    (famAgg[fam] = famAgg[fam] || { clicks: 0, impressions: 0, v: 0 }); famAgg[fam].clicks += r.clicks; famAgg[fam].impressions += r.impressions; famAgg[fam].v += v;
-    if (cc) { (ccAgg[cc] = ccAgg[cc] || { clicks: 0, impressions: 0, v: 0 }); ccAgg[cc].clicks += r.clicks; ccAgg[cc].impressions += r.impressions; ccAgg[cc].v += v; }
+  const grp = (o, k) => (o[k] = o[k] || { n: 0, v: 0, clicks: 0, impressions: 0 });
+  for (const [p, s] of Object.entries(st.pages)) {
+    if (s.st !== 'publicada') continue;
+    const v = val[p] || 0;
+    const t = Date.parse((s.t && s.t.publicada) || 0);
+    if (!v && !(t && t <= matureBefore)) continue;
+    grp(famAgg, s.fam).n++; famAgg[s.fam].v += v;
+    if (s.cc) { grp(ccAgg, s.cc).n++; ccAgg[s.cc].v += v; }
   }
-  const totalPub = Object.values(pubBy).reduce((a, b) => a + b, 0) || 1;
-  const siteAvg = Object.values(famAgg).reduce((a, b) => a + b.v, 0) / totalPub || 1;
-  const famFactor = {};
-  for (const [fam, a] of Object.entries(famAgg)) famFactor[fam] = Math.min(3, Math.max(0.5, 0.5 + 0.5 * (a.v / (pubBy[fam] || 1)) / siteAvg));
-  const ccPub = {};
-  for (const s of Object.values(st.pages)) if (s.st === 'publicada' && s.cc) ccPub[s.cc] = (ccPub[s.cc] || 0) + 1;
-  const ccFactor = {};
-  for (const [cc, a] of Object.entries(ccAgg)) ccFactor[cc] = Math.min(2.5, Math.max(0.6, 0.5 + 0.5 * (a.v / (ccPub[cc] || 1)) / siteAvg));
+  for (const r of pages) { const f = FAB.famOf(r.page), c = FAB.ccOf(r.page); if (famAgg[f]) { famAgg[f].clicks += r.clicks; famAgg[f].impressions += r.impressions; } if (c && ccAgg[c]) { ccAgg[c].clicks += r.clicks; ccAgg[c].impressions += r.impressions; } }
+  const N = Object.values(famAgg).reduce((a, g) => a + g.n, 0), V = Object.values(famAgg).reduce((a, g) => a + g.v, 0);
+  const siteRate = N ? V / N : 0;
+  const famFactor = AP.factors(famAgg, siteRate, W);
+  const ccFactor = AP.factors(ccAgg, siteRate, W, 30, 0.6, 2.5);
+  for (const [e, f] of Object.entries(EN_FROM)) if (famFactor[e] == null && famFactor[f] != null) famFactor[e] = famFactor[f];
+  // Público por país e idioma. Un país del sitio con más público que páginas sube en la cola.
+  const C = require('../src/data/countries');
+  const audiencia = AP.audience({ gscCountries: readData('gsc-paises.json', { rows: [] }).rows, ga4Countries: readData('ga4-paises.json', { rows: [] }).rows, ga4Langs: readData('ga4-idiomas.json', { rows: [] }).rows, queries });
+  const pubCc = {};
+  let pubCcN = 0;
+  for (const s of Object.values(st.pages)) if (s.st === 'publicada' && s.cc) { pubCc[s.cc] = (pubCc[s.cc] || 0) + 1; pubCcN++; }
+  for (const r of audiencia.countries) if (C[r.cc] && r.share > 0) {
+    const pageShare = Math.max(0.01, (pubCc[r.cc] || 0) / (pubCcN || 1));
+    const k = Math.min(2.5, Math.max(0.6, Math.pow(r.share / pageShare, W)));
+    ccFactor[r.cc] = +Math.min(2.5, Math.max(0.6, (ccFactor[r.cc] || 1) * Math.sqrt(k))).toFixed(3);
+  }
+  const paisesNuevos = audiencia.countries.filter((r) => !C[r.cc] && r.share >= 0.03 && (r.gsc >= 20 || r.ga4 >= 10));
+  // Vecinas de lo que funciona y fechas cercanas a los días que funcionan.
+  const rows = Object.entries(val).map(([page, v]) => ({ page, v }));
+  const neigh = AP.neighbours(rows, FAB.famOf);
+  const hotRows = rows.filter((r) => r.v > 0 && AP.dayOfYear(r.page) != null).sort((a, b) => b.v - a.v).slice(0, 12);
+  const hot = hotRows.map((r) => [AP.dayOfYear(r.page), r.v / hotRows[0].v]);
   // Las páginas que más traen: "la misma página para cada país" y "más del mismo tipo".
-  const top = [...pages].sort((a, b) => b.clicks - a.clicks || b.impressions - a.impressions).slice(0, 25);
+  // (Search Console y visitas no directas de Analytics juntas: una página que trae gente desde Bing o ChatGPT también cuenta.)
+  const gscBy = Object.fromEntries(pages.map((r) => [r.page, r]));
+  const gaBy = {};
+  for (const r of gaPages) gaBy[r.page] = (gaBy[r.page] || 0) + r.sessions;
+  const top = rows.filter((r) => r.v > 0).sort((a, b) => b.v - a.v).slice(0, 25)
+    .map((r) => ({ page: r.page, v: +r.v.toFixed(2), clicks: (gscBy[r.page] || {}).clicks || 0, impressions: (gscBy[r.page] || {}).impressions || 0, position: (gscBy[r.page] || {}).position || null, visits: gaBy[r.page] || 0 }));
   const patBoost = {};
   top.forEach((r, i) => { const k = pattern(r.page); patBoost[k] = Math.max(patBoost[k] || 0, 1.2 - i * 0.04); });
   // Lo que Google ya busca y no tenemos (o tenemos en cola).
@@ -233,22 +294,35 @@ function analizar(st, cat) {
   const ctr = pages.filter((r) => r.impressions >= 100 && r.position <= 15 && r.ctr < expCtr(r.position) * 0.6).sort((a, b) => b.impressions - a.impressions).slice(0, 30)
     .map((r) => ({ page: r.page, impressions: r.impressions, ctr: +r.ctr.toFixed(4), position: +r.position.toFixed(1), expected: +expCtr(r.position).toFixed(3), title: catBy[r.page] && catBy[r.page].t }));
   const almost = pages.filter((r) => r.position > 8 && r.position <= 20 && r.impressions >= 200).sort((a, b) => b.impressions - a.impressions).slice(0, 20);
-  return { generated: nowIso(), demo: DEMO, hasData: has, famFactor, ccFactor, famAgg, ccAgg, patBoost, top, gaps: gapList.slice(0, 60), ideas: Object.entries(ideas).sort((a, b) => b[1] - a[1]).slice(0, 30).map(([idea, impressions]) => ({ idea, impressions })), ctr, almost };
+  // Experimentos de títulos.
+  const experiments = Object.entries(readData('experimentos.json', { rows: {} }).rows || {}).map(([page, x]) => ({ page, fecha: x.fecha, title: x.title, before: x.before, after: x.after, ...AP.verdict(x.before, x.after, expCtr) }));
+  return { generated: nowIso(), demo: DEMO, hasData: has, confianza: +W.toFixed(3), famFactor, ccFactor, famAgg, ccAgg, patBoost, neigh, hot, top, audiencia, paisesNuevos, experiments,
+    gaps: gapList.slice(0, 60), ideas: Object.entries(ideas).sort((a, b) => b[1] - a[1]).slice(0, 30).map(([idea, impressions]) => ({ idea, impressions })), ctr, almost, Wb };
 }
 
 function score(p, s, x, A, todayIso) {
+  // 1. Lo que vale la página: demanda estimada de su familia + lo que los datos dicen que funciona.
   let v = PRIOR[s.fam] || 0.4;
+  v += (A.patBoost[pattern(p)] || 0) * Math.max(0.5, A.Wb || 0); // con muy pocos datos, apuesta a medias
+  if (A.Wb) v += A.Wb * (0.8 * AP.neighbourBoost(A.neigh || {}, s.fam, p) + 1.0 * AP.dateBoost(A.hot || [], p));
+  const g = A.gapsBy && A.gapsBy[p];
+  if (g) v += Math.min(3, g / 60);
+  // 2. Cuándo sirve: fechas cercanas primero; un año que ya pasó o que está por terminar, al final.
   if (x && x.date) {
     const d = Math.round((Date.parse(x.date) - Date.parse(todayIso)) / 864e5);
     v *= d < 0 ? 0.6 : d <= 45 ? 1.6 : d <= 120 ? 1.25 : 1;
   }
-  const y = FAB.yearOf(p), by = +todayIso.slice(0, 4);
-  if (y && ['feriados-anio', 'puentes', 'calendario-anio', 'calendario-mes', 'luna-pais', 'semana', 'luna-mes', 'feriados-region'].includes(s.fam)) v *= y < by ? 0.3 : y === by + (todayIso.slice(5, 7) >= '10' ? 1 : 0) ? 1.2 : 1;
+  const y = FAB.yearOf(p), by = +todayIso.slice(0, 4), mo = +todayIso.slice(5, 7);
+  if (y && ['feriados-anio', 'puentes', 'calendario-anio', 'calendario-mes', 'luna-pais', 'semana', 'luna-mes', 'feriados-region', 'en-us-anio'].includes(s.fam)) {
+    const focus = by + (mo >= 10 ? 1 : 0);
+    v *= y < by ? 0.3 : y === focus ? 1.2 : y === by && mo >= 11 ? 0.4 : 1;
+    // Un mes que ya pasó no sirve (calendario de octubre en diciembre).
+    const m = p.match(/\/calendario-\d{4}\/([a-z]+)\/$/);
+    if (m && y === by && MONTHS.indexOf(m[1]) + 1 < mo) v *= 0.3;
+  }
+  // 3. Cuánto rinden su familia y su país según los datos.
   v *= A.famFactor[s.fam] || 1;
   if (s.cc) v *= A.ccFactor[s.cc] || 1;
-  v += A.patBoost[pattern(p)] || 0;
-  const g = A.gapsBy && A.gapsBy[p];
-  if (g) v += Math.min(3, g / 60);
   if (s.st === 'rechazada') v *= 0.2;
   return +v.toFixed(4);
 }
@@ -259,6 +333,36 @@ function depsOf(p, s, catSet) {
   for (let i = 1; i < parts.length; i++) { const a = '/' + parts.slice(0, i).join('/') + '/'; if (catSet.has(a)) out.push(a); }
   if (HUB[s.fam]) { const h = HUB[s.fam](p); if (catSet.has(h) && h !== p) out.push(h); }
   return out;
+}
+
+// ── Lo que la fábrica hace sola con lo aprendido ─────────────────────────────
+function aprendizaje(st, A) {
+  const ev = [];
+  // 1. Inglés: se activa cuando el público de EE. UU. (o en inglés) lo justifica, y queda activo.
+  st.idiomas = st.idiomas || {};
+  if (A.audiencia && A.audiencia.english.trigger && !enOn(st)) {
+    st.idiomas.en = { activo: true, desde: today(), motivo: 'público de Estados Unidos o en inglés' };
+    ev.push({ t: nowIso(), p: '/en/', fam: 'en-inicio', st: 'claude', msg: 'Activé la sección en inglés: llega público de Estados Unidos. Sus primeras páginas pasan por revisión.' });
+    say('· Público de EE. UU.: ' + A.audiencia.english.why.join('; ') + ' → sección en inglés activada.');
+  }
+  // 2. Experimentos de títulos: el que empeoró vuelve al título anterior; los demás se cierran.
+  const ov = FAB.readJson('overrides.json', {});
+  let changed = false;
+  for (const x of A.experiments || []) {
+    const o = ov[x.page];
+    if (!o || o.title !== x.title || o.fecha !== x.fecha) continue;
+    const old = x.v === 'sin datos' && Date.parse(today()) - Date.parse(x.fecha) < 42 * 864e5;
+    if (old) continue; // se vuelve a medir cuando haya más impresiones
+    if (x.v === 'empeoró') {
+      delete o.title; delete o.description;
+      if (o.previo) { o.title = o.previo.title; if (o.previo.description) o.description = o.previo.description; delete o.previo; }
+      ev.push({ t: nowIso(), p: x.page, fam: FAB.famOf(x.page), cc: FAB.ccOf(x.page), st: 'claude', msg: `Volví al título anterior: "${x.title}" recibió menos clics que el original.` });
+    } else ev.push({ t: nowIso(), p: x.page, fam: FAB.famOf(x.page), cc: FAB.ccOf(x.page), st: 'claude', msg: x.v === 'mejoró' ? `El título nuevo funciona mejor: se queda.` : x.v === 'igual' ? 'El título nuevo rinde igual: se queda.' : 'Sin datos suficientes para medir el título: se queda.' });
+    o.exp = { v: x.v, fecha: today() };
+    changed = true;
+  }
+  if (changed) FAB.writeJson('overrides.json', ov);
+  FAB.log(ev);
 }
 
 // ── El ciclo completo ──────────────────────────────────────────────────────
@@ -277,6 +381,7 @@ async function ciclo() {
   run.queued = sync(st, cat);
   let A = analizar(st, cat);
   A.gapsBy = Object.fromEntries(A.gaps.map((g) => [g.target, g.impressions]));
+  aprendizaje(st, A);
   // Cola baja → ampliar la familia que mejor funciona y que todavía puede crecer.
   const queueN = () => Object.values(st.pages).filter((x) => x.st === 'cola').length;
   if (queueN() < FC.lowQueue) {
@@ -301,7 +406,12 @@ async function ciclo() {
   const doneToday = (stats.days[day] && stats.days[day].publicadas) || 0;
   const room = Math.max(0, Math.min(+opt('max', FC.perRun), FC.perDay - doneToday));
   for (const [p, s] of Object.entries(st.pages)) if (s.st === 'cola' || s.st === 'rechazada') s.score = score(p, s, catBy[p], A, day);
-  const queue = Object.entries(st.pages).filter(([, s]) => s.st === 'cola').sort((a, b) => b[1].score - a[1].score);
+  // Variedad: dentro de cada familia, cada página siguiente vale un poco menos (×0,985 por puesto). Así un lote
+  // no son 120 páginas de lo mismo y la fábrica sigue probando de todo, que es como descubre lo que funciona.
+  const famRank = {};
+  const queue = Object.entries(st.pages).filter(([, s]) => s.st === 'cola').sort((a, b) => b[1].score - a[1].score)
+    .map(([p, s]) => { const k = (famRank[s.fam] = (famRank[s.fam] || 0) + 1) - 1; return [p, s, s.score * Math.pow(0.985, k)]; })
+    .sort((a, b) => b[2] - a[2]);
   const batch = [];
   const inBatch = new Set();
   const isLive = (p) => st.pages[p] ? st.pages[p].st === 'publicada' : true;
@@ -321,6 +431,7 @@ async function ciclo() {
   for (const [p, s] of queue) {
     if (batch.length >= room) break;
     if (inBatch.has(p) || gate(p) === 'wait') continue;
+    if (s.fam.startsWith('en-') && !enOn(st)) continue; // el inglés espera a que llegue público de EE. UU.
     const need = depsOf(p, s, catSet).filter((d) => st.pages[d] && !isLive(d) && !inBatch.has(d) && st.pages[d].st !== 'revisando');
     if (depsOf(p, s, catSet).some((d) => st.pages[d] && st.pages[d].st === 'revisando')) continue; // espera a su página madre
     if (batch.length + need.length + 1 > room) continue;
@@ -417,19 +528,32 @@ function writeInforme(st, A, cat, stats) {
   if (A.ctr.length) { L.push(`${++n}. **Reescribir títulos con CTR bajo** (\`node scripts/fabrica.js titulo /ruta/ "Título" "Descripción"\`). Respuesta primero, el número o la fecha en el título, sin clickbait:`); for (const r of A.ctr.slice(0, 12)) L.push(`   - ${r.page} · ${r.impressions} impresiones · posición ${r.position} · CTR ${(r.ctr * 100).toFixed(1)}% (esperado ${(r.expected * 100).toFixed(0)}%) · "${r.title || ''}"`); }
   if (A.almost.length) { L.push(`${++n}. **Casi en la primera página** (posición 8-20): mejora el contenido de su familia (preguntas frecuentes, datos útiles, enlaces internos):`); for (const r of A.almost.slice(0, 10)) L.push(`   - ${r.page} · ${r.impressions} impresiones · posición ${r.position.toFixed(1)}`); }
   if (A.ideas.length) { L.push(`${++n}. **Búsquedas sin página** (Google ya muestra el sitio para esto): crea los datos que faltan.`); for (const r of A.ideas.slice(0, 12)) L.push(`   - ${r.idea} · ${r.impressions} impresiones`); }
+  if (A.paisesNuevos && A.paisesNuevos.length) { L.push(`${++n}. **Llega público de países que el sitio no tiene.** Investiga sus feriados en la fuente oficial y añádelos (ver CLAUDE.md → Añadir un país):`); for (const r of A.paisesNuevos.slice(0, 5)) L.push(`   - ${r.name} (${r.cc}) · ${(r.share * 100).toFixed(1)}% del público`); }
+  const enRev = rev.filter(([, s2]) => s2.fam.startsWith('en-')).length;
+  if (enRev) L.push(`${++n}. **Revisar la sección en inglés** (${enRev} páginas): inglés natural de EE. UU., fechas federales iguales a las de la OPM (https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/) y días de la semana correctos. Aprueba con \`aprobar familia:en-…\`.`);
   if (count('cola') < FC.lowQueue) L.push(`${++n}. **La cola se está vaciando.** Siguiente país a investigar y añadir (con fuentes oficiales, ver CLAUDE.md): ${next.slice(0, 3).map((k) => k.toUpperCase()).join(', ') || 'ninguno pendiente'}; o una familia nueva en \`src/families/\`.`);
   if (rej.length) { L.push(`${++n}. **Arreglar páginas rechazadas por el control de calidad:**`); for (const [p, s] of rej.slice(0, 10)) L.push(`   - ${p}: ${s.why}`); }
   if (!n) L.push('Nada urgente. La fábrica sigue sola.');
   L.push('', '## Lo que funciona', '');
   if (!A.hasData) L.push('_Todavía no hay datos de Search Console. Mientras tanto la fábrica usa la demanda estimada de cada familia y la cercanía de las fechas._');
   else {
-    L.push('| Página | Clics | Impresiones | Posición |', '|---|---:|---:|---:|');
-    for (const r of A.top.slice(0, 15)) L.push(`| ${r.page} | ${r.clicks} | ${r.impressions} | ${r.position.toFixed(1)} |`);
-    L.push('', '**Familias** (factor que aplica la fábrica a su cola):', '');
-    for (const [f, v] of Object.entries(A.famFactor).sort((a, b) => b[1] - a[1])) L.push(`- ${FAB.FAMILY[f] || f}: ×${v.toFixed(2)} (${A.famAgg[f].clicks} clics, ${A.famAgg[f].impressions} impresiones)`);
-    L.push('', '**Países:**', '');
-    for (const [c, v] of Object.entries(A.ccFactor).sort((a, b) => b[1] - a[1])) L.push(`- ${c.toUpperCase()}: ×${v.toFixed(2)} (${A.ccAgg[c].clicks} clics)`);
+    L.push(`Confianza en los datos: **${Math.round((A.confianza || 0) * 100)}%** (con pocos datos la fábrica casi no cambia el orden; con más datos, los datos mandan).`, '');
+    L.push('| Página | Clics de Google | Impresiones | Posición | Visitas no directas |', '|---|---:|---:|---:|---:|');
+    for (const r of A.top.slice(0, 15)) L.push(`| ${r.page} | ${r.clicks} | ${r.impressions} | ${r.position ? r.position.toFixed(1) : '—'} | ${r.visits} |`);
+    L.push('', '**Familias** (factor que aplica la fábrica a su cola; <1 = rinde menos que la media):', '');
+    for (const [f, v] of Object.entries(A.famFactor).sort((a, b) => b[1] - a[1])) { const g = A.famAgg[f]; L.push(`- ${FAB.FAMILY[f] || f}: ×${v.toFixed(2)}${g ? ` (${g.n} páginas juzgadas, ${g.clicks} clics, ${g.impressions} impresiones)` : ' (heredado de su familia en español)'}`); }
+    L.push('', '**Países del sitio:**', '');
+    for (const [c, v] of Object.entries(A.ccFactor).sort((a, b) => b[1] - a[1])) L.push(`- ${c.toUpperCase()}: ×${v.toFixed(2)}${A.ccAgg[c] ? ` (${A.ccAgg[c].clicks} clics)` : ''}`);
   }
+  const au = A.audiencia;
+  if (au && (au.countries.length || au.langs.length)) {
+    L.push('', '## Público', '');
+    L.push(`Países: ${au.countries.slice(0, 10).map((r) => `${r.name} ${(r.share * 100).toFixed(0)}%`).join(' · ') || '—'}`);
+    if (au.langs.length) L.push(`Idiomas del navegador: ${au.langs.slice(0, 6).map((r) => `${r.lang} ${(r.share * 100).toFixed(0)}%`).join(' · ')}`);
+    if (au.enQueries.length) L.push(`Búsquedas en inglés: ${au.enQueries.slice(0, 5).map((r) => `"${r.query}" (${r.impressions})`).join(' · ')}`);
+  }
+  L.push('', `**Sección en inglés (/en/):** ${enOn(st) ? `activa desde ${st.idiomas.en.desde}.` : `en espera; se activa sola cuando el público de EE. UU. llegue al 8% (hoy ${au ? (au.english.usShare * 100).toFixed(1) : 0}%), las visitas en inglés al 10% o haya 30 impresiones de búsquedas en inglés.`}`);
+  if (A.experiments && A.experiments.length) { L.push('', '## Experimentos de títulos (14 días antes y después)', ''); for (const x of A.experiments.slice(0, 15)) L.push(`- ${x.page}: **${x.v}**${x.k ? ` (×${x.k} de CTR relativo a la posición)` : ''} · "${x.title}"`); }
   if (A.gaps.length) { L.push('', '## Búsquedas que ya tienen página en la fábrica', ''); for (const g of A.gaps.slice(0, 15)) L.push(`- ${g.target} · ${g.impressions} impresiones · ${g.status} · "${g.queries[0]}"`); }
   fs.writeFileSync(path.join(FAB.DIR, 'informe.md'), L.join('\n') + '\n');
 }
@@ -478,8 +602,9 @@ function titulo(p, title, description) {
   if (description && (description.length < 70 || description.length > 165)) bad.push(`la descripción tiene ${description.length} caracteres (70–165)`);
   if (bad.length) { process.exitCode = 1; return say('✗ No guardado: ' + bad.join('; ')); }
   const ov = FAB.readJson('overrides.json', {});
-  const prev = ov[p] || {};
-  ov[p] = { ...prev, title, ...(description ? { description } : {}), antes: prev.antes || { title: old.t, description: old.d }, fecha: today() };
+  const { exp, previo, ...prev } = ov[p] || {};
+  // previo: el título propio anterior, al que se vuelve si el nuevo rinde peor (experimento de 14 + 14 días).
+  ov[p] = { ...prev, title, ...(description ? { description } : {}), antes: prev.antes || { title: old.t, description: old.d }, ...(prev.title ? { previo: { title: prev.title, description: prev.description } } : {}), fecha: today() };
   FAB.writeJson('overrides.json', ov);
   const s = st && st.pages[p];
   FAB.log([{ t: nowIso(), p, cc: s ? s.cc : FAB.ccOf(p), fam: FAB.famOf(p), st: 'claude', msg: `título nuevo: "${title}"` }]);
@@ -517,6 +642,18 @@ function registro(msg, p) {
   FAB.log([{ t: nowIso(), p: p || '', st: 'claude', msg }]);
   say('✓ Anotado en la actividad.');
 }
+function idioma(code, action) {
+  const st = FAB.loadState();
+  if (code !== 'en') return say('Uso: idioma en [activar|desactivar]');
+  st.idiomas = st.idiomas || {};
+  if (action === 'activar' || action === 'desactivar') {
+    st.idiomas.en = { activo: action === 'activar', desde: today(), motivo: 'decisión manual' };
+    FAB.saveState(st);
+    FAB.log([{ t: nowIso(), p: '/en/', fam: 'en-inicio', st: 'claude', msg: action === 'activar' ? 'Sección en inglés activada a mano.' : 'Sección en inglés en pausa (decisión manual).' }]);
+  }
+  const e = st.idiomas.en;
+  say(e && e.activo ? `Inglés: activo desde ${e.desde} (${e.motivo}).` : 'Inglés: en espera. Se activa solo cuando llegue público de Estados Unidos (ver factory/informe.md → Público).');
+}
 function estado() {
   const st = FAB.loadState();
   if (!st) return say('La fábrica no está iniciada: node scripts/fabrica.js iniciar');
@@ -540,5 +677,6 @@ function estado() {
   else if (cmd === 'nota') nota(argv[1], argv[2]);
   else if (cmd === 'registro') registro(argv[1], argv[2]);
   else if (cmd === 'ver') ver(argv[1]);
-  else say('Comandos: iniciar · ciclo [--max N] [--demo] · datos · analizar · estado · revisar · aprobar · rechazar · ver · titulo · nota · registro');
+  else if (cmd === 'idioma') idioma(argv[1], argv[2]);
+  else say('Comandos: iniciar · ciclo [--max N] [--demo] · datos · analizar · estado · revisar · aprobar · rechazar · ver · titulo · nota · registro · idioma');
 })().catch((e) => { console.error('✗ ' + (e.stack || e.message)); process.exit(1); });

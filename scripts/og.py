@@ -28,6 +28,8 @@ WHITE = (255, 255, 255)
 STYLE = "v2"  # súbelo al cambiar el diseño: invalida las imágenes guardadas en .cache/og
 MONTHS = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"]
 DAYS = ["lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "domingo"]
+MONTHS_EN = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
+DAYS_EN = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
 
 
 def font(size, weight="heavy"):
@@ -87,7 +89,8 @@ def logo(draw, x, y, scale=1.0):
     draw.text((x + w + 12 * scale + tw, y + h / 2 + 2 * scale), ".", font=f, fill=RED, anchor="lm")
 
 
-def leaf(img, d, cx, cy):
+def leaf(img, d, cx, cy, lang="es"):
+    months, days = (MONTHS_EN, DAYS_EN) if lang == "en" else (MONTHS, DAYS)
     """Hoja de calendario de escritorio, ligeramente girada."""
     W, H = 330, 360
     card = Image.new("RGBA", (W + 80, H + 80), (0, 0, 0, 0))
@@ -103,9 +106,9 @@ def leaf(img, d, cx, cy):
     cd.rounded_rectangle([ox, oy, ox + W, oy + H], radius=26, fill=WHITE, outline=(229, 224, 216), width=2)
     cd.rounded_rectangle([ox, oy, ox + W, oy + 92], radius=26, fill=RED)
     cd.rectangle([ox, oy + 60, ox + W, oy + 92], fill=RED)
-    cd.text((ox + W / 2, oy + 48), MONTHS[d.month - 1].upper(), font=font(44), fill=WHITE, anchor="mm")
+    cd.text((ox + W / 2, oy + 48), months[d.month - 1].upper(), font=font(44), fill=WHITE, anchor="mm")
     cd.text((ox + W / 2, oy + 200), str(d.day), font=font(190), fill=INK, anchor="mm")
-    cd.text((ox + W / 2, oy + 318), f"{DAYS[d.weekday()]} {d.year}", font=font(34, "medium"), fill=MUTE, anchor="mm")
+    cd.text((ox + W / 2, oy + 318), f"{days[d.weekday()]} {d.year}", font=font(34, "medium"), fill=MUTE, anchor="mm")
     card = card.rotate(-3, resample=Image.BICUBIC, expand=True)
     img.alpha_composite(card, (int(cx - card.width / 2), int(cy - card.height / 2)))
 
@@ -134,7 +137,7 @@ def og(spec, out):
         dd = date.fromisoformat(dt[:10]) if dt else date.today()
     except Exception:
         dd = date.today()
-    leaf(img, dd, 952, 318)
+    leaf(img, dd, 952, 318, spec.get("lang", "es"))
     img.convert("RGB").save(out, "PNG", optimize=True)
 
 
