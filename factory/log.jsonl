@@ -1,27 +1,3 @@
-{"t":"2026-12-14T01:50:14.607Z","p":"/semana-6-de-2027/","cc":null,"fam":"semana","st":"comprobando","msg":"control de calidad"}
-{"t":"2026-12-14T01:50:14.607Z","p":"/semana-7-de-2027/","cc":null,"fam":"semana","st":"comprobando","msg":"control de calidad"}
-{"t":"2026-12-14T01:50:14.607Z","p":"/semana-8-de-2027/","cc":null,"fam":"semana","st":"comprobando","msg":"control de calidad"}
-{"t":"2026-12-14T01:50:14.607Z","p":"/semana-9-de-2027/","cc":null,"fam":"semana","st":"comprobando","msg":"control de calidad"}
-{"t":"2026-12-14T01:50:14.607Z","p":"/semana-10-de-2027/","cc":null,"fam":"semana","st":"comprobando","msg":"control de calidad"}
-{"t":"2026-12-14T01:50:14.607Z","p":"/semana-11-de-2027/","cc":null,"fam":"semana","st":"comprobando","msg":"control de calidad"}
-{"t":"2026-12-14T01:50:14.607Z","p":"/semana-12-de-2027/","cc":null,"fam":"semana","st":"comprobando","msg":"control de calidad"}
-{"t":"2026-12-14T01:50:14.607Z","p":"/semana-13-de-2027/","cc":null,"fam":"semana","st":"comprobando","msg":"control de calidad"}
-{"t":"2026-12-14T01:50:14.607Z","p":"/semana-14-de-2027/","cc":null,"fam":"semana","st":"comprobando","msg":"control de calidad"}
-{"t":"2026-12-14T01:50:14.607Z","p":"/semana-15-de-2027/","cc":null,"fam":"semana","st":"comprobando","msg":"control de calidad"}
-{"t":"2026-12-14T01:50:14.607Z","p":"/fases-de-la-luna/mayo-2027/","cc":null,"fam":"luna-mes","st":"comprobando","msg":"control de calidad"}
-{"t":"2026-12-14T01:50:14.607Z","p":"/fases-de-la-luna/junio-2027/","cc":null,"fam":"luna-mes","st":"comprobando","msg":"control de calidad"}
-{"t":"2026-12-14T01:50:14.607Z","p":"/fases-de-la-luna/julio-2027/","cc":null,"fam":"luna-mes","st":"comprobando","msg":"control de calidad"}
-{"t":"2026-12-14T01:50:14.607Z","p":"/fases-de-la-luna/agosto-2027/","cc":null,"fam":"luna-mes","st":"comprobando","msg":"control de calidad"}
-{"t":"2026-12-14T01:50:14.607Z","p":"/fases-de-la-luna/septiembre-2027/","cc":null,"fam":"luna-mes","st":"comprobando","msg":"control de calidad"}
-{"t":"2026-12-14T01:50:14.607Z","p":"/fases-de-la-luna/octubre-2027/","cc":null,"fam":"luna-mes","st":"comprobando","msg":"control de calidad"}
-{"t":"2026-12-14T01:50:14.607Z","p":"/fases-de-la-luna/noviembre-2027/","cc":null,"fam":"luna-mes","st":"comprobando","msg":"control de calidad"}
-{"t":"2026-12-14T01:50:14.607Z","p":"/fases-de-la-luna/diciembre-2027/","cc":null,"fam":"luna-mes","st":"comprobando","msg":"control de calidad"}
-{"t":"2026-12-14T01:50:14.607Z","p":"/bo/ano-nuevo/","cc":"bo","fam":"feriado-detalle","st":"comprobando","msg":"control de calidad"}
-{"t":"2026-12-14T01:50:14.607Z","p":"/bo/estado-plurinacional/","cc":"bo","fam":"feriado-detalle","st":"comprobando","msg":"control de calidad"}
-{"t":"2026-12-14T01:50:14.607Z","p":"/bo/carnaval/","cc":"bo","fam":"feriado-detalle","st":"comprobando","msg":"control de calidad"}
-{"t":"2026-12-14T01:50:14.607Z","p":"/bo/viernes-santo/","cc":"bo","fam":"feriado-detalle","st":"comprobando","msg":"control de calidad"}
-{"t":"2026-12-14T01:50:14.607Z","p":"/bo/dia-del-trabajo/","cc":"bo","fam":"feriado-detalle","st":"comprobando","msg":"control de calidad"}
-{"t":"2026-12-14T01:50:14.607Z","p":"/bo/corpus-christi/","cc":"bo","fam":"feriado-detalle","st":"comprobando","msg":"control de calidad"}
 {"t":"2026-12-14T01:50:14.607Z","p":"/bo/ano-nuevo-andino/","cc":"bo","fam":"feriado-detalle","st":"comprobando","msg":"control de calidad"}
 {"t":"2026-12-14T01:50:14.969Z","p":"/ec/","cc":"ec","fam":"pais","st":"revisando","msg":"muestra de un país nuevo (EC): verificar fechas con la fuente oficial y aprobar con \"aprobar pais:ec\""}
 {"t":"2026-12-14T01:50:14.969Z","p":"/ec/feriados-2027/","cc":"ec","fam":"feriados-anio","st":"revisando","msg":"muestra de un país nuevo (EC): verificar fechas con la fuente oficial y aprobar con \"aprobar pais:ec\""}
@@ -7998,3 +7974,27 @@
 {"t":"2026-12-16T12:51:34.444Z","p":"/ve/calendario-2026/julio/","cc":"ve","fam":"calendario-mes","st":"publicada","msg":"en el sitemap y avisada a los buscadores"}
 {"t":"2026-12-16T12:51:34.444Z","p":"/ve/calendario-2026/agosto/","cc":"ve","fam":"calendario-mes","st":"publicada","msg":"en el sitemap y avisada a los buscadores"}
 {"t":"2026-12-16T12:51:34.444Z","p":"/ve/calendario-2026/septiembre/","cc":"ve","fam":"calendario-mes","st":"publicada","msg":"en el sitemap y avisada a los buscadores"}
+{"t":"2026-12-16T13:44:50.783Z","p":"/ve/calendario-2026/octubre/","cc":"ve","fam":"calendario-mes","st":"construyendo","msg":"puntuación 0.0548"}
+{"t":"2026-12-16T13:44:50.783Z","p":"/ve/calendario-2026/noviembre/","cc":"ve","fam":"calendario-mes","st":"construyendo","msg":"puntuación 0.0548"}
+{"t":"2026-12-16T13:44:50.783Z","p":"/bo/calendario-2026/enero/","cc":"bo","fam":"calendario-mes","st":"construyendo","msg":"puntuación 0.0335"}
+{"t":"2026-12-16T13:44:50.783Z","p":"/bo/calendario-2026/febrero/","cc":"bo","fam":"calendario-mes","st":"construyendo","msg":"puntuación 0.0335"}
+{"t":"2026-12-16T13:44:50.783Z","p":"/bo/calendario-2026/abril/","cc":"bo","fam":"calendario-mes","st":"construyendo","msg":"puntuación 0.0335"}
+{"t":"2026-12-16T13:44:50.783Z","p":"/bo/calendario-2026/mayo/","cc":"bo","fam":"calendario-mes","st":"construyendo","msg":"puntuación 0.0335"}
+{"t":"2026-12-16T13:44:50.783Z","p":"/bo/calendario-2026/junio/","cc":"bo","fam":"calendario-mes","st":"construyendo","msg":"puntuación 0.0335"}
+{"t":"2026-12-16T13:44:50.783Z","p":"/bo/calendario-2026/julio/","cc":"bo","fam":"calendario-mes","st":"construyendo","msg":"puntuación 0.0335"}
+{"t":"2026-12-16T13:45:03.079Z","p":"/ve/calendario-2026/octubre/","cc":"ve","fam":"calendario-mes","st":"comprobando","msg":"control de calidad"}
+{"t":"2026-12-16T13:45:03.079Z","p":"/ve/calendario-2026/noviembre/","cc":"ve","fam":"calendario-mes","st":"comprobando","msg":"control de calidad"}
+{"t":"2026-12-16T13:45:03.079Z","p":"/bo/calendario-2026/enero/","cc":"bo","fam":"calendario-mes","st":"comprobando","msg":"control de calidad"}
+{"t":"2026-12-16T13:45:03.079Z","p":"/bo/calendario-2026/febrero/","cc":"bo","fam":"calendario-mes","st":"comprobando","msg":"control de calidad"}
+{"t":"2026-12-16T13:45:03.079Z","p":"/bo/calendario-2026/abril/","cc":"bo","fam":"calendario-mes","st":"comprobando","msg":"control de calidad"}
+{"t":"2026-12-16T13:45:03.079Z","p":"/bo/calendario-2026/mayo/","cc":"bo","fam":"calendario-mes","st":"comprobando","msg":"control de calidad"}
+{"t":"2026-12-16T13:45:03.079Z","p":"/bo/calendario-2026/junio/","cc":"bo","fam":"calendario-mes","st":"comprobando","msg":"control de calidad"}
+{"t":"2026-12-16T13:45:03.079Z","p":"/bo/calendario-2026/julio/","cc":"bo","fam":"calendario-mes","st":"comprobando","msg":"control de calidad"}
+{"t":"2026-12-16T13:45:04.945Z","p":"/ve/calendario-2026/octubre/","cc":"ve","fam":"calendario-mes","st":"publicada","msg":"en el sitemap y avisada a los buscadores"}
+{"t":"2026-12-16T13:45:04.945Z","p":"/ve/calendario-2026/noviembre/","cc":"ve","fam":"calendario-mes","st":"publicada","msg":"en el sitemap y avisada a los buscadores"}
+{"t":"2026-12-16T13:45:04.945Z","p":"/bo/calendario-2026/enero/","cc":"bo","fam":"calendario-mes","st":"publicada","msg":"en el sitemap y avisada a los buscadores"}
+{"t":"2026-12-16T13:45:04.945Z","p":"/bo/calendario-2026/febrero/","cc":"bo","fam":"calendario-mes","st":"publicada","msg":"en el sitemap y avisada a los buscadores"}
+{"t":"2026-12-16T13:45:04.945Z","p":"/bo/calendario-2026/abril/","cc":"bo","fam":"calendario-mes","st":"publicada","msg":"en el sitemap y avisada a los buscadores"}
+{"t":"2026-12-16T13:45:04.945Z","p":"/bo/calendario-2026/mayo/","cc":"bo","fam":"calendario-mes","st":"publicada","msg":"en el sitemap y avisada a los buscadores"}
+{"t":"2026-12-16T13:45:04.945Z","p":"/bo/calendario-2026/junio/","cc":"bo","fam":"calendario-mes","st":"publicada","msg":"en el sitemap y avisada a los buscadores"}
+{"t":"2026-12-16T13:45:04.945Z","p":"/bo/calendario-2026/julio/","cc":"bo","fam":"calendario-mes","st":"publicada","msg":"en el sitemap y avisada a los buscadores"}
