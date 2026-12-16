@@ -25,16 +25,17 @@
    "total": 2024
   },
   "2026-12-16": {
-   "publicadas": 432,
+   "publicadas": 552,
    "rechazadas": 0,
    "revision": 48,
    "horas": {
+    "10": 120,
     "06": 72,
     "07": 120,
     "08": 120,
     "09": 120
    },
-   "total": 2456
+   "total": 2576
   }
  },
  "recordHour": {

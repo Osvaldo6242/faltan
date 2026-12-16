@@ -8422,56 +8422,68 @@
    "score": 0.0904
   },
   "/semana-7-de-2026/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "semana",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.0904
   },
   "/semana-8-de-2026/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "semana",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.0904
   },
   "/semana-9-de-2026/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "semana",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.0904
   },
   "/semana-10-de-2026/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "semana",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.0904
   },
   "/semana-11-de-2026/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "semana",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.0904
   },
   "/semana-12-de-2026/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "semana",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.0904
   },
@@ -26721,1028 +26733,1256 @@
    "score": 0.4587
   },
   "/diferencia-horaria/puerto-rico-y-isla-de-pascua/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/puerto-rico-y-santa-cruz-de-la-sierra/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/puerto-rico-y-valencia/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/puerto-rico-y-sevilla/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/puerto-rico-y-las-vegas/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/puerto-rico-y-san-francisco/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/puerto-rico-y-orlando/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/puerto-rico-y-dallas/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/puerto-rico-y-denver/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/puerto-rico-y-phoenix/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/puerto-rico-y-hawai/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/puerto-rico-y-toronto/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/puerto-rico-y-vancouver/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/puerto-rico-y-berlin/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/puerto-rico-y-roma/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/puerto-rico-y-lisboa/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/puerto-rico-y-amsterdam/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/puerto-rico-y-dubai/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/puerto-rico-y-seul/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/puerto-rico-y-pekin/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/puerto-rico-y-sidney/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/puerto-rico-y-moscu/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/puerto-rico-y-sao-paulo/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/cuba-y-guinea-ecuatorial/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/cuba-y-guadalajara/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/cuba-y-monterrey/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/cuba-y-mazatlan/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/cuba-y-hermosillo/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/cuba-y-medellin/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/cuba-y-guayaquil/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/cuba-y-galapagos/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/cuba-y-isla-de-pascua/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/cuba-y-santa-cruz-de-la-sierra/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/cuba-y-valencia/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/cuba-y-sevilla/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/cuba-y-las-vegas/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/cuba-y-san-francisco/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/cuba-y-orlando/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/cuba-y-dallas/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/cuba-y-denver/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/cuba-y-phoenix/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/cuba-y-hawai/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/cuba-y-toronto/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/cuba-y-vancouver/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/cuba-y-berlin/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/cuba-y-roma/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/cuba-y-lisboa/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/cuba-y-amsterdam/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/cuba-y-dubai/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/cuba-y-seul/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/cuba-y-pekin/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/cuba-y-sidney/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/cuba-y-moscu/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/cuba-y-sao-paulo/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/guatemala-y-guinea-ecuatorial/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/guatemala-y-guadalajara/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/guatemala-y-monterrey/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/guatemala-y-mazatlan/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/guatemala-y-hermosillo/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/guatemala-y-medellin/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/guatemala-y-guayaquil/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/guatemala-y-galapagos/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/guatemala-y-isla-de-pascua/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/guatemala-y-santa-cruz-de-la-sierra/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/guatemala-y-valencia/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/guatemala-y-sevilla/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/guatemala-y-las-vegas/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/guatemala-y-san-francisco/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/guatemala-y-orlando/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/guatemala-y-dallas/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/guatemala-y-denver/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/guatemala-y-phoenix/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/guatemala-y-hawai/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/guatemala-y-toronto/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/guatemala-y-vancouver/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/guatemala-y-berlin/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/guatemala-y-roma/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/guatemala-y-lisboa/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/guatemala-y-amsterdam/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/guatemala-y-dubai/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/guatemala-y-seul/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/guatemala-y-pekin/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/guatemala-y-sidney/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/guatemala-y-moscu/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/guatemala-y-sao-paulo/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/honduras-y-guinea-ecuatorial/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/honduras-y-guadalajara/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/honduras-y-monterrey/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/honduras-y-mazatlan/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/honduras-y-hermosillo/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/honduras-y-medellin/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/honduras-y-guayaquil/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/honduras-y-galapagos/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/honduras-y-isla-de-pascua/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/honduras-y-santa-cruz-de-la-sierra/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/honduras-y-valencia/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/honduras-y-sevilla/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/honduras-y-las-vegas/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/honduras-y-san-francisco/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/honduras-y-orlando/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/honduras-y-dallas/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/honduras-y-denver/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/honduras-y-phoenix/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/honduras-y-hawai/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/honduras-y-toronto/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/honduras-y-vancouver/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/honduras-y-berlin/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/honduras-y-roma/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/honduras-y-lisboa/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/honduras-y-amsterdam/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/honduras-y-dubai/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/honduras-y-seul/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/honduras-y-pekin/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/honduras-y-sidney/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T10:41:03.149Z",
+    "publicada": "2026-12-16T10:41:17.059Z"
    },
    "score": 0.4587
   },
@@ -37318,6 +37558,20 @@
    "ms": 34132,
    "total": 2456,
    "queue": 1148
+  },
+  {
+   "id": "2026-12-16T10:40:48.182Z",
+   "start": "2026-12-16T10:40:48.182Z",
+   "demo": false,
+   "published": 120,
+   "rejected": 0,
+   "review": 0,
+   "queued": 0,
+   "levelUp": null,
+   "end": "2026-12-16T10:41:17.066Z",
+   "ms": 28892,
+   "total": 2576,
+   "queue": 1028
   }
  ],
  "idiomas": {}
