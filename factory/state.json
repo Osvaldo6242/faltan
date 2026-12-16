@@ -38124,6 +38124,20 @@
    "ms": 35884,
    "total": 2824,
    "queue": 780
+  },
+  {
+   "id": "2026-12-16T15:51:21.008Z",
+   "start": "2026-12-16T15:51:21.008Z",
+   "demo": false,
+   "published": 0,
+   "rejected": 0,
+   "review": 0,
+   "queued": 0,
+   "levelUp": null,
+   "end": "2026-12-16T15:51:42.823Z",
+   "ms": 21821,
+   "total": 2824,
+   "queue": 780
   }
  ],
  "idiomas": {}
