@@ -9452,112 +9452,136 @@
    "score": 1.12
   },
   "/fases-de-la-luna/enero-2026/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "luna-mes",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
-   "score": 0.1133
+   "score": 0.1132
   },
   "/fases-de-la-luna/febrero-2026/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "luna-mes",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
-   "score": 0.1133
+   "score": 0.1132
   },
   "/fases-de-la-luna/marzo-2026/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "luna-mes",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
-   "score": 0.1133
+   "score": 0.1132
   },
   "/fases-de-la-luna/abril-2026/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "luna-mes",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
-   "score": 0.1133
+   "score": 0.1132
   },
   "/fases-de-la-luna/mayo-2026/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "luna-mes",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
-   "score": 0.1133
+   "score": 0.1132
   },
   "/fases-de-la-luna/junio-2026/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "luna-mes",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
-   "score": 0.1133
+   "score": 0.1132
   },
   "/fases-de-la-luna/julio-2026/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "luna-mes",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
-   "score": 0.1133
+   "score": 0.1132
   },
   "/fases-de-la-luna/agosto-2026/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "luna-mes",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
-   "score": 0.1133
+   "score": 0.1132
   },
   "/fases-de-la-luna/septiembre-2026/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "luna-mes",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
-   "score": 0.1133
+   "score": 0.1132
   },
   "/fases-de-la-luna/octubre-2026/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "luna-mes",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
-   "score": 0.1133
+   "score": 0.1132
   },
   "/fases-de-la-luna/noviembre-2026/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "luna-mes",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
-   "score": 0.1133
+   "score": 0.1132
   },
   "/fases-de-la-luna/diciembre-2026/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "luna-mes",
    "cc": null,
    "t": {
-    "cola": "2026-12-14T01:26:01.579Z"
+    "cola": "2026-12-14T01:26:01.579Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
-   "score": 0.1133
+   "score": 0.1132
   },
   "/fases-de-la-luna/enero-2027/": {
    "st": "publicada",
@@ -19588,7 +19612,7 @@
    "t": {
     "cola": "2026-12-14T01:28:11.022Z"
    },
-   "score": 0.034
+   "score": 0.0336
   },
   "/bo/calendario-2026/febrero/": {
    "st": "cola",
@@ -19597,7 +19621,7 @@
    "t": {
     "cola": "2026-12-14T01:28:11.022Z"
    },
-   "score": 0.034
+   "score": 0.0336
   },
   "/bo/calendario-2026/marzo/": {
    "st": "publicada",
@@ -19617,7 +19641,7 @@
    "t": {
     "cola": "2026-12-14T01:28:11.022Z"
    },
-   "score": 0.034
+   "score": 0.0336
   },
   "/bo/calendario-2026/mayo/": {
    "st": "cola",
@@ -19626,7 +19650,7 @@
    "t": {
     "cola": "2026-12-14T01:28:11.022Z"
    },
-   "score": 0.034
+   "score": 0.0336
   },
   "/bo/calendario-2026/junio/": {
    "st": "cola",
@@ -19635,7 +19659,7 @@
    "t": {
     "cola": "2026-12-14T01:28:11.022Z"
    },
-   "score": 0.034
+   "score": 0.0336
   },
   "/bo/calendario-2026/julio/": {
    "st": "cola",
@@ -19644,7 +19668,7 @@
    "t": {
     "cola": "2026-12-14T01:28:11.022Z"
    },
-   "score": 0.034
+   "score": 0.0336
   },
   "/bo/calendario-2026/agosto/": {
    "st": "publicada",
@@ -19664,7 +19688,7 @@
    "t": {
     "cola": "2026-12-14T01:28:11.022Z"
    },
-   "score": 0.034
+   "score": 0.0336
   },
   "/bo/calendario-2026/octubre/": {
    "st": "cola",
@@ -19673,7 +19697,7 @@
    "t": {
     "cola": "2026-12-14T01:28:11.022Z"
    },
-   "score": 0.034
+   "score": 0.0336
   },
   "/bo/calendario-2026/noviembre/": {
    "st": "publicada",
@@ -19693,7 +19717,7 @@
    "t": {
     "cola": "2026-12-14T01:28:11.022Z"
    },
-   "score": 0.1133
+   "score": 0.112
   },
   "/bo/calendario-2027/": {
    "st": "publicada",
@@ -21691,7 +21715,7 @@
    "t": {
     "cola": "2026-12-14T01:50:10.919Z"
    },
-   "score": 0.0605
+   "score": 0.0596
   },
   "/ve/calendario-2026/febrero/": {
    "st": "cola",
@@ -21700,7 +21724,7 @@
    "t": {
     "cola": "2026-12-14T01:50:10.919Z"
    },
-   "score": 0.0605
+   "score": 0.0596
   },
   "/ve/calendario-2026/marzo/": {
    "st": "cola",
@@ -21709,7 +21733,7 @@
    "t": {
     "cola": "2026-12-14T01:50:10.919Z"
    },
-   "score": 0.0605
+   "score": 0.0596
   },
   "/ve/calendario-2026/abril/": {
    "st": "cola",
@@ -21718,7 +21742,7 @@
    "t": {
     "cola": "2026-12-14T01:50:10.919Z"
    },
-   "score": 0.0605
+   "score": 0.0596
   },
   "/ve/calendario-2026/mayo/": {
    "st": "cola",
@@ -21727,7 +21751,7 @@
    "t": {
     "cola": "2026-12-14T01:50:10.919Z"
    },
-   "score": 0.0605
+   "score": 0.0596
   },
   "/ve/calendario-2026/junio/": {
    "st": "cola",
@@ -21736,7 +21760,7 @@
    "t": {
     "cola": "2026-12-14T01:50:10.919Z"
    },
-   "score": 0.0605
+   "score": 0.0596
   },
   "/ve/calendario-2026/julio/": {
    "st": "cola",
@@ -21745,7 +21769,7 @@
    "t": {
     "cola": "2026-12-14T01:50:10.919Z"
    },
-   "score": 0.0605
+   "score": 0.0596
   },
   "/ve/calendario-2026/agosto/": {
    "st": "cola",
@@ -21754,7 +21778,7 @@
    "t": {
     "cola": "2026-12-14T01:50:10.919Z"
    },
-   "score": 0.0605
+   "score": 0.0596
   },
   "/ve/calendario-2026/septiembre/": {
    "st": "cola",
@@ -21763,7 +21787,7 @@
    "t": {
     "cola": "2026-12-14T01:50:10.919Z"
    },
-   "score": 0.0605
+   "score": 0.0596
   },
   "/ve/calendario-2026/octubre/": {
    "st": "cola",
@@ -21772,7 +21796,7 @@
    "t": {
     "cola": "2026-12-14T01:50:10.919Z"
    },
-   "score": 0.0605
+   "score": 0.0596
   },
   "/ve/calendario-2026/noviembre/": {
    "st": "cola",
@@ -21781,7 +21805,7 @@
    "t": {
     "cola": "2026-12-14T01:50:10.919Z"
    },
-   "score": 0.0605
+   "score": 0.0596
   },
   "/ve/calendario-2026/diciembre/": {
    "st": "cola",
@@ -21790,7 +21814,7 @@
    "t": {
     "cola": "2026-12-14T01:50:10.919Z"
    },
-   "score": 0.2017
+   "score": 0.1988
   },
   "/ve/calendario-2027/": {
    "st": "publicada",
@@ -24243,974 +24267,1190 @@
    "score": 0.4587
   },
   "/diferencia-horaria/peru-y-guinea-ecuatorial/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/peru-y-guadalajara/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/peru-y-monterrey/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/peru-y-mazatlan/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/peru-y-hermosillo/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/peru-y-medellin/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/peru-y-guayaquil/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/peru-y-galapagos/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/peru-y-isla-de-pascua/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/peru-y-santa-cruz-de-la-sierra/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/peru-y-valencia/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/peru-y-sevilla/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/peru-y-las-vegas/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/peru-y-san-francisco/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/peru-y-orlando/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/peru-y-dallas/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/peru-y-denver/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/peru-y-phoenix/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/peru-y-hawai/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/peru-y-toronto/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/peru-y-vancouver/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/peru-y-berlin/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/peru-y-roma/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/peru-y-lisboa/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/peru-y-amsterdam/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/peru-y-dubai/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/peru-y-seul/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/peru-y-pekin/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/peru-y-sidney/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/peru-y-moscu/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/peru-y-sao-paulo/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/venezuela-y-guinea-ecuatorial/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/venezuela-y-guadalajara/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/venezuela-y-monterrey/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/venezuela-y-mazatlan/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/venezuela-y-hermosillo/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/venezuela-y-medellin/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/venezuela-y-guayaquil/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/venezuela-y-galapagos/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/venezuela-y-isla-de-pascua/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/venezuela-y-santa-cruz-de-la-sierra/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/venezuela-y-valencia/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/venezuela-y-sevilla/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/venezuela-y-las-vegas/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/venezuela-y-san-francisco/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/venezuela-y-orlando/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/venezuela-y-dallas/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/venezuela-y-denver/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/venezuela-y-phoenix/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/venezuela-y-hawai/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/venezuela-y-toronto/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/venezuela-y-vancouver/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/venezuela-y-berlin/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/venezuela-y-roma/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/venezuela-y-lisboa/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/venezuela-y-amsterdam/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/venezuela-y-dubai/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/venezuela-y-seul/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/venezuela-y-pekin/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/venezuela-y-sidney/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/venezuela-y-moscu/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/venezuela-y-sao-paulo/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/ecuador-y-guinea-ecuatorial/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/ecuador-y-guadalajara/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/ecuador-y-monterrey/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/ecuador-y-mazatlan/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/ecuador-y-hermosillo/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/ecuador-y-medellin/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/ecuador-y-isla-de-pascua/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/ecuador-y-santa-cruz-de-la-sierra/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/ecuador-y-valencia/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/ecuador-y-sevilla/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/ecuador-y-las-vegas/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/ecuador-y-san-francisco/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/ecuador-y-orlando/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/ecuador-y-dallas/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/ecuador-y-denver/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/ecuador-y-phoenix/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/ecuador-y-hawai/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/ecuador-y-toronto/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/ecuador-y-vancouver/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/ecuador-y-berlin/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/ecuador-y-roma/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/ecuador-y-lisboa/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/ecuador-y-amsterdam/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/ecuador-y-dubai/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/ecuador-y-seul/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/ecuador-y-pekin/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/ecuador-y-sidney/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/ecuador-y-moscu/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/ecuador-y-sao-paulo/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/bolivia-y-guinea-ecuatorial/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/bolivia-y-guadalajara/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/bolivia-y-monterrey/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/bolivia-y-mazatlan/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/bolivia-y-hermosillo/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/bolivia-y-medellin/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/bolivia-y-guayaquil/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/bolivia-y-galapagos/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/bolivia-y-isla-de-pascua/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/bolivia-y-valencia/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/bolivia-y-sevilla/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/bolivia-y-las-vegas/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/bolivia-y-san-francisco/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/bolivia-y-orlando/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/bolivia-y-dallas/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/bolivia-y-denver/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
   "/diferencia-horaria/bolivia-y-phoenix/": {
-   "st": "cola",
+   "st": "publicada",
    "fam": "diferencia-horaria",
    "cc": null,
    "t": {
-    "cola": "2026-12-15T06:40:49.229Z"
+    "cola": "2026-12-15T06:40:49.229Z",
+    "construyendo": "2026-12-16T08:49:41.729Z",
+    "publicada": "2026-12-16T08:49:58.117Z"
    },
    "score": 0.4587
   },
@@ -32280,7 +32520,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.5276
+   "score": 0.527
   },
   "/ni/cuanto-falta-para-el-dia-del-padre/": {
    "st": "cola",
@@ -32289,7 +32529,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.5276
+   "score": 0.527
   },
   "/pr/cuanto-falta-para-el-dia-del-padre/": {
    "st": "cola",
@@ -32298,7 +32538,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.5276
+   "score": 0.527
   },
   "/py/cuanto-falta-para-el-dia-del-nino/": {
    "st": "cola",
@@ -32307,7 +32547,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.546
+   "score": 0.5454
   },
   "/pa/cuanto-falta-para-el-dia-del-nino/": {
    "st": "cola",
@@ -32316,7 +32556,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.0763
+   "score": 1.0751
   },
   "/pr/cuanto-falta-para-el-dia-del-nino/": {
    "st": "cola",
@@ -32325,7 +32565,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.5276
+   "score": 0.527
   },
   "/sv/cuanto-falta-para-el-dia-del-nino/": {
    "st": "cola",
@@ -32334,7 +32574,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.5276
+   "score": 0.527
   },
   "/py/cuanto-falta-para-el-dia-del-maestro/": {
    "st": "cola",
@@ -32343,7 +32583,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.546
+   "score": 0.5454
   },
   "/sv/cuanto-falta-para-el-dia-del-maestro/": {
    "st": "cola",
@@ -32352,7 +32592,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.5276
+   "score": 0.527
   },
   "/ni/cuanto-falta-para-el-dia-del-maestro/": {
    "st": "cola",
@@ -32361,7 +32601,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.5276
+   "score": 0.527
   },
   "/uy/cuanto-falta-para-el-dia-del-maestro/": {
    "st": "cola",
@@ -32370,7 +32610,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.5276
+   "score": 0.527
   },
   "/cr/cuanto-falta-para-el-aguinaldo/": {
    "st": "cola",
@@ -32379,7 +32619,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.5943
+   "score": 0.5936
   },
   "/sv/cuanto-falta-para-el-aguinaldo/": {
    "st": "cola",
@@ -32388,7 +32628,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.5276
+   "score": 0.527
   },
   "/ni/cuanto-falta-para-el-decimo-tercer-mes/": {
    "st": "cola",
@@ -32397,7 +32637,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.5276
+   "score": 0.527
   },
   "/pa/cuanto-falta-para-el-decimo-tercer-mes/": {
    "st": "cola",
@@ -32406,7 +32646,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.0763
+   "score": 1.0751
   },
   "/py/cuanto-falta-para-el-aguinaldo/": {
    "st": "cola",
@@ -32415,7 +32655,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.546
+   "score": 0.5454
   },
   "/pr/cuanto-falta-para-el-bono-de-navidad/": {
    "st": "cola",
@@ -32424,7 +32664,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.5276
+   "score": 0.527
   },
   "/uy/cuanto-falta-para-el-aguinaldo/": {
    "st": "cola",
@@ -32433,7 +32673,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.5276
+   "score": 0.527
   },
   "/cr/calendario-lunar-2026/": {
    "st": "cola",
@@ -32442,7 +32682,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.5167
+   "score": 0.5171
   },
   "/cr/calendario-lunar-2027/": {
    "st": "revisando",
@@ -32463,7 +32703,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.4587
+   "score": 0.459
   },
   "/cu/calendario-lunar-2027/": {
    "st": "revisando",
@@ -32484,7 +32724,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.4587
+   "score": 0.459
   },
   "/sv/calendario-lunar-2027/": {
    "st": "revisando",
@@ -32505,7 +32745,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.4587
+   "score": 0.459
   },
   "/ni/calendario-lunar-2027/": {
    "st": "revisando",
@@ -32526,7 +32766,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.9357
+   "score": 0.9364
   },
   "/pa/calendario-lunar-2027/": {
    "st": "revisando",
@@ -32547,7 +32787,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.4747
+   "score": 0.475
   },
   "/py/calendario-lunar-2027/": {
    "st": "revisando",
@@ -32568,7 +32808,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.4587
+   "score": 0.459
   },
   "/pr/calendario-lunar-2027/": {
    "st": "revisando",
@@ -32589,7 +32829,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.4587
+   "score": 0.459
   },
   "/uy/calendario-lunar-2027/": {
    "st": "revisando",
@@ -32907,7 +33147,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.8056
+   "score": 1.8063
   },
   "/en/how-many-days-until-january-2/": {
    "st": "cola",
@@ -32916,7 +33156,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.8767
+   "score": 1.8775
   },
   "/en/how-many-days-until-january-3/": {
    "st": "cola",
@@ -32925,7 +33165,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.8056
+   "score": 1.8063
   },
   "/en/how-many-days-until-january-4/": {
    "st": "cola",
@@ -32934,7 +33174,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.7345
+   "score": 1.7352
   },
   "/en/how-many-days-until-january-5/": {
    "st": "cola",
@@ -32943,7 +33183,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.7121
+   "score": 1.7127
   },
   "/en/how-many-days-until-january-6/": {
    "st": "cola",
@@ -32952,7 +33192,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.6915
+   "score": 1.6921
   },
   "/en/how-many-days-until-january-7/": {
    "st": "cola",
@@ -32961,7 +33201,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.7495
+   "score": 1.7501
   },
   "/en/how-many-days-until-january-8/": {
    "st": "cola",
@@ -32970,7 +33210,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.8149
+   "score": 1.8157
   },
   "/en/how-many-days-until-january-9/": {
    "st": "cola",
@@ -32979,7 +33219,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.7495
+   "score": 1.7501
   },
   "/en/how-many-days-until-january-10/": {
    "st": "cola",
@@ -32988,7 +33228,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.684
+   "score": 1.6846
   },
   "/en/how-many-days-until-january-11/": {
    "st": "cola",
@@ -32997,7 +33237,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.6279
+   "score": 1.6284
   },
   "/en/how-many-days-until-january-12/": {
    "st": "cola",
@@ -33006,7 +33246,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.6812
+   "score": 1.6818
   },
   "/en/how-many-days-until-january-13/": {
    "st": "cola",
@@ -33015,7 +33255,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.6279
+   "score": 1.6284
   },
   "/en/how-many-days-until-january-14/": {
    "st": "cola",
@@ -33024,7 +33264,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.5746
+   "score": 1.575
   },
   "/en/how-many-days-until-january-15/": {
    "st": "cola",
@@ -33033,7 +33273,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.5437
+   "score": 1.5441
   },
   "/en/how-many-days-until-january-16/": {
    "st": "cola",
@@ -33042,7 +33282,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.5886
+   "score": 1.5891
   },
   "/en/how-many-days-until-january-17/": {
    "st": "cola",
@@ -33051,7 +33291,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.5437
+   "score": 1.5441
   },
   "/en/how-many-days-until-january-18/": {
    "st": "cola",
@@ -33060,7 +33300,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.4988
+   "score": 1.4992
   },
   "/en/how-many-days-until-january-19/": {
    "st": "cola",
@@ -33069,7 +33309,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.4539
+   "score": 1.4543
   },
   "/en/how-many-days-until-january-20/": {
    "st": "cola",
@@ -33078,7 +33318,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.409
+   "score": 1.4093
   },
   "/en/how-many-days-until-january-21/": {
    "st": "cola",
@@ -33087,7 +33327,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.3641
+   "score": 1.3644
   },
   "/en/how-many-days-until-january-22/": {
    "st": "cola",
@@ -33096,7 +33336,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.3192
+   "score": 1.3194
   },
   "/en/how-many-days-until-january-23/": {
    "st": "cola",
@@ -33105,7 +33345,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.2743
+   "score": 1.2745
   },
   "/en/how-many-days-until-january-24/": {
    "st": "cola",
@@ -33114,7 +33354,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.2294
+   "score": 1.2295
   },
   "/en/how-many-days-until-january-25/": {
    "st": "cola",
@@ -33123,7 +33363,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.1845
+   "score": 1.1846
   },
   "/en/how-many-days-until-january-26/": {
    "st": "cola",
@@ -33132,7 +33372,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.1396
+   "score": 1.1397
   },
   "/en/how-many-days-until-january-27/": {
    "st": "cola",
@@ -33186,7 +33426,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.9517
+   "score": 0.9518
   },
   "/en/how-many-days-until-february-2/": {
    "st": "cola",
@@ -33195,7 +33435,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.9999
+   "score": 1.0001
   },
   "/en/how-many-days-until-february-3/": {
    "st": "cola",
@@ -33204,7 +33444,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.0482
+   "score": 1.0484
   },
   "/en/how-many-days-until-february-4/": {
    "st": "cola",
@@ -33213,7 +33453,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.0964
+   "score": 1.0966
   },
   "/en/how-many-days-until-february-5/": {
    "st": "cola",
@@ -33222,7 +33462,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.1446
+   "score": 1.1449
   },
   "/en/how-many-days-until-february-6/": {
    "st": "cola",
@@ -33231,7 +33471,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.1929
+   "score": 1.1932
   },
   "/en/how-many-days-until-february-7/": {
    "st": "cola",
@@ -33240,7 +33480,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.2411
+   "score": 1.2415
   },
   "/en/how-many-days-until-february-8/": {
    "st": "cola",
@@ -33249,7 +33489,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.2893
+   "score": 1.2898
   },
   "/en/how-many-days-until-february-9/": {
    "st": "cola",
@@ -33258,7 +33498,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.3375
+   "score": 1.338
   },
   "/en/how-many-days-until-february-10/": {
    "st": "cola",
@@ -33267,7 +33507,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.3858
+   "score": 1.3863
   },
   "/en/how-many-days-until-february-11/": {
    "st": "cola",
@@ -33276,7 +33516,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.3375
+   "score": 1.338
   },
   "/en/how-many-days-until-february-12/": {
    "st": "cola",
@@ -33285,7 +33525,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.2893
+   "score": 1.2898
   },
   "/en/how-many-days-until-february-13/": {
    "st": "cola",
@@ -33294,7 +33534,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.2411
+   "score": 1.2415
   },
   "/en/how-many-days-until-february-14/": {
    "st": "cola",
@@ -33303,7 +33543,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.1929
+   "score": 1.1932
   },
   "/en/how-many-days-until-february-15/": {
    "st": "cola",
@@ -33312,7 +33552,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.1446
+   "score": 1.1449
   },
   "/en/how-many-days-until-february-16/": {
    "st": "cola",
@@ -33321,7 +33561,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.0964
+   "score": 1.0966
   },
   "/en/how-many-days-until-february-17/": {
    "st": "cola",
@@ -33330,7 +33570,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.0511
+   "score": 1.0513
   },
   "/en/how-many-days-until-february-18/": {
    "st": "cola",
@@ -33339,7 +33579,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.1001
+   "score": 1.1003
   },
   "/en/how-many-days-until-february-19/": {
    "st": "cola",
@@ -33348,7 +33588,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.149
+   "score": 1.1493
   },
   "/en/how-many-days-until-february-20/": {
    "st": "cola",
@@ -33357,7 +33597,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.198
+   "score": 1.1983
   },
   "/en/how-many-days-until-february-21/": {
    "st": "cola",
@@ -33366,7 +33606,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.2469
+   "score": 1.2473
   },
   "/en/how-many-days-until-february-22/": {
    "st": "cola",
@@ -33375,7 +33615,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.2959
+   "score": 1.2963
   },
   "/en/how-many-days-until-february-23/": {
    "st": "cola",
@@ -33384,7 +33624,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.3449
+   "score": 1.3453
   },
   "/en/how-many-days-until-february-24/": {
    "st": "cola",
@@ -33393,7 +33633,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.3938
+   "score": 1.3944
   },
   "/en/how-many-days-until-february-25/": {
    "st": "cola",
@@ -33402,7 +33642,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.3449
+   "score": 1.3453
   },
   "/en/how-many-days-until-february-26/": {
    "st": "cola",
@@ -33411,7 +33651,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.2959
+   "score": 1.2963
   },
   "/en/how-many-days-until-february-27/": {
    "st": "cola",
@@ -33420,7 +33660,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.2469
+   "score": 1.2473
   },
   "/en/how-many-days-until-february-28/": {
    "st": "cola",
@@ -33429,7 +33669,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.198
+   "score": 1.1983
   },
   "/en/how-many-days-until-february-29/": {
    "st": "cola",
@@ -33438,7 +33678,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.9192
+   "score": 0.9194
   },
   "/en/how-many-days-until-march-1/": {
    "st": "cola",
@@ -33447,7 +33687,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.1001
+   "score": 1.1003
   },
   "/en/how-many-days-until-march-2/": {
    "st": "cola",
@@ -33456,7 +33696,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.0511
+   "score": 1.0513
   },
   "/en/how-many-days-until-march-3/": {
    "st": "cola",
@@ -33465,7 +33705,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.0021
+   "score": 1.0023
   },
   "/en/how-many-days-until-march-4/": {
    "st": "cola",
@@ -33474,7 +33714,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.9532
+   "score": 0.9533
   },
   "/en/how-many-days-until-march-5/": {
    "st": "cola",
@@ -33483,7 +33723,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.9042
+   "score": 0.9043
   },
   "/en/how-many-days-until-march-6/": {
    "st": "cola",
@@ -35967,7 +36207,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.7701
+   "score": 0.7702
   },
   "/en/how-many-days-until-december-7/": {
    "st": "cola",
@@ -35976,7 +36216,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.8561
+   "score": 0.8562
   },
   "/en/how-many-days-until-december-8/": {
    "st": "cola",
@@ -35985,7 +36225,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.942
+   "score": 0.9423
   },
   "/en/how-many-days-until-december-9/": {
    "st": "cola",
@@ -35994,7 +36234,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.0279
+   "score": 1.0283
   },
   "/en/how-many-days-until-december-10/": {
    "st": "cola",
@@ -36003,7 +36243,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.1139
+   "score": 1.1143
   },
   "/en/how-many-days-until-december-11/": {
    "st": "cola",
@@ -36012,7 +36252,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.1998
+   "score": 1.2003
   },
   "/en/how-many-days-until-december-12/": {
    "st": "cola",
@@ -36021,7 +36261,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.2858
+   "score": 1.2864
   },
   "/en/how-many-days-until-december-13/": {
    "st": "cola",
@@ -36030,7 +36270,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.3717
+   "score": 1.3724
   },
   "/en/how-many-days-until-december-14/": {
    "st": "cola",
@@ -36039,7 +36279,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.4576
+   "score": 1.4584
   },
   "/en/how-many-days-until-december-15/": {
    "st": "cola",
@@ -36048,7 +36288,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.5436
+   "score": 1.5444
   },
   "/en/how-many-days-until-december-16/": {
    "st": "cola",
@@ -36057,7 +36297,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 2.6072
+   "score": 2.6087
   },
   "/en/how-many-days-until-december-17/": {
    "st": "cola",
@@ -36066,7 +36306,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 2.4697
+   "score": 2.4711
   },
   "/en/how-many-days-until-december-18/": {
    "st": "cola",
@@ -36075,7 +36315,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 2.3322
+   "score": 2.3334
   },
   "/en/how-many-days-until-december-19/": {
    "st": "cola",
@@ -36084,7 +36324,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 2.1947
+   "score": 2.1958
   },
   "/en/how-many-days-until-december-20/": {
    "st": "cola",
@@ -36093,7 +36333,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 2.0572
+   "score": 2.0582
   },
   "/en/how-many-days-until-december-21/": {
    "st": "cola",
@@ -36102,7 +36342,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.9197
+   "score": 1.9205
   },
   "/en/how-many-days-until-december-22/": {
    "st": "cola",
@@ -36111,7 +36351,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.7822
+   "score": 1.7829
   },
   "/en/how-many-days-until-december-23/": {
    "st": "cola",
@@ -36120,7 +36360,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.6447
+   "score": 1.6453
   },
   "/en/how-many-days-until-december-24/": {
    "st": "cola",
@@ -36129,7 +36369,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.524
+   "score": 1.5245
   },
   "/en/how-many-days-until-december-25/": {
    "st": "cola",
@@ -36138,7 +36378,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.4763
+   "score": 1.4767
   },
   "/en/how-many-days-until-december-26/": {
    "st": "cola",
@@ -36147,7 +36387,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.4286
+   "score": 1.429
   },
   "/en/how-many-days-until-december-27/": {
    "st": "cola",
@@ -36156,7 +36396,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.4502
+   "score": 1.4505
   },
   "/en/how-many-days-until-december-28/": {
    "st": "cola",
@@ -36165,7 +36405,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.5212
+   "score": 1.5217
   },
   "/en/how-many-days-until-december-29/": {
    "st": "cola",
@@ -36174,7 +36414,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.5923
+   "score": 1.5928
   },
   "/en/how-many-days-until-december-30/": {
    "st": "cola",
@@ -36183,7 +36423,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.6634
+   "score": 1.664
   },
   "/en/how-many-days-until-december-31/": {
    "st": "cola",
@@ -36192,7 +36432,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.7345
+   "score": 1.7352
   },
   "/en/how-many-days-until/": {
    "st": "cola",
@@ -36810,6 +37050,20 @@
    "ms": 29904,
    "total": 2216,
    "queue": 1388
+  },
+  {
+   "id": "2026-12-16T08:49:24.550Z",
+   "start": "2026-12-16T08:49:24.550Z",
+   "demo": false,
+   "published": 120,
+   "rejected": 0,
+   "review": 0,
+   "queued": 0,
+   "levelUp": null,
+   "end": "2026-12-16T08:49:58.125Z",
+   "ms": 33581,
+   "total": 2336,
+   "queue": 1268
   }
  ],
  "idiomas": {}
