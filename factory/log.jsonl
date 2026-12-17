@@ -7998,3 +7998,29 @@
 {"t":"2026-12-17T00:18:03.468Z","p":"/gt/calendario-2026/julio/","cc":"gt","fam":"calendario-mes","st":"publicada","msg":"en el sitemap y avisada a los buscadores"}
 {"t":"2026-12-17T00:18:03.468Z","p":"/gt/calendario-2026/septiembre/","cc":"gt","fam":"calendario-mes","st":"publicada","msg":"en el sitemap y avisada a los buscadores"}
 {"t":"2026-12-17T00:18:03.468Z","p":"/gt/calendario-2026/octubre/","cc":"gt","fam":"calendario-mes","st":"publicada","msg":"en el sitemap y avisada a los buscadores"}
+{"t":"2026-12-17T12:47:55.420Z","p":"/cr/","cc":"cr","fam":"pais","st":"aprobada","msg":"aprobada (pais:cr); vuelve a la cola para publicarse en el próximo ciclo"}
+{"t":"2026-12-17T12:47:55.420Z","p":"/cr/feriados-2027/","cc":"cr","fam":"feriados-anio","st":"aprobada","msg":"aprobada (pais:cr); vuelve a la cola para publicarse en el próximo ciclo"}
+{"t":"2026-12-17T12:47:55.420Z","p":"/cr/fines-de-semana-largos-2027/","cc":"cr","fam":"puentes","st":"aprobada","msg":"aprobada (pais:cr); vuelve a la cola para publicarse en el próximo ciclo"}
+{"t":"2026-12-17T12:47:55.420Z","p":"/cr/proximo-feriado/","cc":"cr","fam":"proximo","st":"aprobada","msg":"aprobada (pais:cr); vuelve a la cola para publicarse en el próximo ciclo"}
+{"t":"2026-12-17T12:47:55.420Z","p":"/cr/navidad/","cc":"cr","fam":"feriado-detalle","st":"aprobada","msg":"aprobada (pais:cr); vuelve a la cola para publicarse en el próximo ciclo"}
+{"t":"2026-12-17T12:47:55.420Z","p":"/cr/calendario-lunar-2027/","cc":"cr","fam":"luna-pais","st":"aprobada","msg":"aprobada (pais:cr); vuelve a la cola para publicarse en el próximo ciclo"}
+{"t":"2026-12-17T12:47:55.466Z","p":"/uy/","cc":"uy","fam":"pais","st":"aprobada","msg":"aprobada (pais:uy); vuelve a la cola para publicarse en el próximo ciclo"}
+{"t":"2026-12-17T12:47:55.466Z","p":"/uy/feriados-2027/","cc":"uy","fam":"feriados-anio","st":"aprobada","msg":"aprobada (pais:uy); vuelve a la cola para publicarse en el próximo ciclo"}
+{"t":"2026-12-17T12:47:55.466Z","p":"/uy/fines-de-semana-largos-2027/","cc":"uy","fam":"puentes","st":"aprobada","msg":"aprobada (pais:uy); vuelve a la cola para publicarse en el próximo ciclo"}
+{"t":"2026-12-17T12:47:55.466Z","p":"/uy/proximo-feriado/","cc":"uy","fam":"proximo","st":"aprobada","msg":"aprobada (pais:uy); vuelve a la cola para publicarse en el próximo ciclo"}
+{"t":"2026-12-17T12:47:55.466Z","p":"/uy/navidad/","cc":"uy","fam":"feriado-detalle","st":"aprobada","msg":"aprobada (pais:uy); vuelve a la cola para publicarse en el próximo ciclo"}
+{"t":"2026-12-17T12:47:55.466Z","p":"/uy/calendario-lunar-2027/","cc":"uy","fam":"luna-pais","st":"aprobada","msg":"aprobada (pais:uy); vuelve a la cola para publicarse en el próximo ciclo"}
+{"t":"2026-12-17T12:47:55.512Z","p":"/pa/","cc":"pa","fam":"pais","st":"aprobada","msg":"aprobada (pais:pa); vuelve a la cola para publicarse en el próximo ciclo"}
+{"t":"2026-12-17T12:47:55.512Z","p":"/pa/feriados-2027/","cc":"pa","fam":"feriados-anio","st":"aprobada","msg":"aprobada (pais:pa); vuelve a la cola para publicarse en el próximo ciclo"}
+{"t":"2026-12-17T12:47:55.512Z","p":"/pa/puentes-2027/","cc":"pa","fam":"puentes","st":"aprobada","msg":"aprobada (pais:pa); vuelve a la cola para publicarse en el próximo ciclo"}
+{"t":"2026-12-17T12:47:55.512Z","p":"/pa/proximo-feriado/","cc":"pa","fam":"proximo","st":"aprobada","msg":"aprobada (pais:pa); vuelve a la cola para publicarse en el próximo ciclo"}
+{"t":"2026-12-17T12:47:55.512Z","p":"/pa/navidad/","cc":"pa","fam":"feriado-detalle","st":"aprobada","msg":"aprobada (pais:pa); vuelve a la cola para publicarse en el próximo ciclo"}
+{"t":"2026-12-17T12:47:55.512Z","p":"/pa/calendario-lunar-2027/","cc":"pa","fam":"luna-pais","st":"aprobada","msg":"aprobada (pais:pa); vuelve a la cola para publicarse en el próximo ciclo"}
+{"t":"2026-12-17T12:48:14.805Z","p":"/cuantos-dias-faltan-para-el-22-de-diciembre/","cc":null,"fam":"dias-hasta","st":"claude","msg":"título nuevo: \"Cuánto falta para el 22 de diciembre: martes de 2026\""}
+{"t":"2026-12-17T12:48:15.658Z","p":"/cuantos-dias-faltan-para-el-8-de-enero/","cc":null,"fam":"dias-hasta","st":"claude","msg":"título nuevo: \"Cuánto falta para el 8 de enero de 2027 (viernes)\""}
+{"t":"2026-12-17T12:48:16.546Z","p":"/cuantos-dias-faltan-para-el-2-de-enero/","cc":null,"fam":"dias-hasta","st":"claude","msg":"título nuevo: \"Cuánto falta para el 2 de enero de 2027 (sábado)\""}
+{"t":"2026-12-17T12:48:17.397Z","p":"/cuantos-dias-faltan-para-el-5-de-enero/","cc":null,"fam":"dias-hasta","st":"claude","msg":"título nuevo: \"Cuánto falta para el 5 de enero de 2027 (martes)\""}
+{"t":"2026-12-17T12:48:18.287Z","p":"/cuantos-dias-faltan-para-el-27-de-diciembre/","cc":null,"fam":"dias-hasta","st":"claude","msg":"título nuevo: \"Cuánto falta para el 27 de diciembre: domingo de 2026\""}
+{"t":"2026-12-17T12:48:19.170Z","p":"/cuantos-dias-faltan-para-el-11-de-enero/","cc":null,"fam":"dias-hasta","st":"claude","msg":"título nuevo: \"Cuánto falta para el 11 de enero de 2027 (lunes)\""}
+{"t":"2026-12-17T12:48:19.987Z","p":"/cuantos-dias-faltan-para-el-7-de-enero/","cc":null,"fam":"dias-hasta","st":"claude","msg":"título nuevo: \"Cuánto falta para el 7 de enero de 2027 (jueves)\""}
+{"t":"2026-12-17T12:48:35.434Z","p":"","st":"claude","msg":"Rutina: 48 revisadas (3 países aprobados: CR, UY, PA; CU, SV, NI, PY, PR esperan), 7 títulos nuevos, 0 notas; propuesta: ninguna (las búsquedas de zonas ya tienen página)"}
