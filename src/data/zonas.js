@@ -64,7 +64,8 @@ module.exports = [
   Ci('paris', 'París', 'en París', 'Europe/Paris', 'francia'),
   Ci('tokio', 'Tokio', 'en Tokio', 'Asia/Tokyo', 'japon'),
   // Nivel 2: la fábrica las activa cuando la familia funciona y la cola se vacía.
-  Ci('guadalajara', 'Guadalajara', 'en Guadalajara', 'America/Mexico_City', 'mexico', 2),
+  Ci('ciudad-de-mexico', 'Ciudad de México', 'en la Ciudad de México', 'America/Mexico_City', 'mexico', 2),
+  Ci('guadalajara','Guadalajara', 'en Guadalajara', 'America/Mexico_City', 'mexico', 2),
   Ci('monterrey', 'Monterrey', 'en Monterrey', 'America/Monterrey', 'mexico', 2),
   Ci('mazatlan', 'Mazatlán', 'en Mazatlán', 'America/Mazatlan', 'mexico', 2),
   Ci('hermosillo', 'Hermosillo', 'en Hermosillo', 'America/Hermosillo', 'mexico', 2),
