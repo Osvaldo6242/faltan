@@ -30265,16 +30265,16 @@
    "why": "muestra de un país nuevo (CU): verificar fechas con la fuente oficial y aprobar con \"aprobar pais:cu\""
   },
   "/sv/": {
-   "st": "revisando",
+   "st": "cola",
    "fam": "pais",
    "cc": "sv",
    "t": {
     "cola": "2026-12-16T06:48:03.336Z",
     "construyendo": "2026-12-16T06:48:03.396Z",
-    "revisando": "2026-12-16T06:48:18.165Z"
+    "revisando": "2026-12-16T06:48:18.165Z",
+    "aprobada": "2026-12-19T17:18:13.740Z"
    },
-   "score": 0.7324,
-   "why": "muestra de un país nuevo (SV): verificar fechas con la fuente oficial y aprobar con \"aprobar pais:sv\""
+   "score": 0.7324
   },
   "/ni/": {
    "st": "revisando",
@@ -30302,16 +30302,16 @@
    "score": 1.4023
   },
   "/py/": {
-   "st": "revisando",
+   "st": "cola",
    "fam": "pais",
    "cc": "py",
    "t": {
     "cola": "2026-12-16T06:48:03.336Z",
     "construyendo": "2026-12-16T06:48:03.396Z",
-    "revisando": "2026-12-16T06:48:18.165Z"
+    "revisando": "2026-12-16T06:48:18.165Z",
+    "aprobada": "2026-12-19T17:18:13.786Z"
    },
-   "score": 0.7579,
-   "why": "muestra de un país nuevo (PY): verificar fechas con la fuente oficial y aprobar con \"aprobar pais:py\""
+   "score": 0.7579
   },
   "/pr/": {
    "st": "revisando",
@@ -30393,16 +30393,16 @@
    "score": 0.2418
   },
   "/sv/asuetos-2027/": {
-   "st": "revisando",
+   "st": "cola",
    "fam": "feriados-anio",
    "cc": "sv",
    "t": {
     "cola": "2026-12-16T06:48:03.336Z",
     "construyendo": "2026-12-16T06:48:03.396Z",
-    "revisando": "2026-12-16T06:48:18.166Z"
+    "revisando": "2026-12-16T06:48:18.166Z",
+    "aprobada": "2026-12-19T17:18:13.740Z"
    },
-   "score": 0.8049,
-   "why": "muestra de un país nuevo (SV): verificar fechas con la fuente oficial y aprobar con \"aprobar pais:sv\""
+   "score": 0.8049
   },
   "/ni/feriados-2026/": {
    "st": "cola",
@@ -30459,16 +30459,16 @@
    "score": 0.2418
   },
   "/py/feriados-2027/": {
-   "st": "revisando",
+   "st": "cola",
    "fam": "feriados-anio",
    "cc": "py",
    "t": {
     "cola": "2026-12-16T06:48:03.336Z",
     "construyendo": "2026-12-16T06:48:03.396Z",
-    "revisando": "2026-12-16T06:48:18.166Z"
+    "revisando": "2026-12-16T06:48:18.166Z",
+    "aprobada": "2026-12-19T17:18:13.786Z"
    },
-   "score": 0.8329,
-   "why": "muestra de un país nuevo (PY): verificar fechas con la fuente oficial y aprobar con \"aprobar pais:py\""
+   "score": 0.8329
   },
   "/pr/dias-feriados-2026/": {
    "st": "cola",
@@ -30570,16 +30570,16 @@
    "score": 0.185
   },
   "/sv/fines-de-semana-largos-2027/": {
-   "st": "revisando",
+   "st": "cola",
    "fam": "puentes",
    "cc": "sv",
    "t": {
     "cola": "2026-12-16T06:48:03.336Z",
     "construyendo": "2026-12-16T06:48:03.396Z",
-    "revisando": "2026-12-16T06:48:18.166Z"
+    "revisando": "2026-12-16T06:48:18.166Z",
+    "aprobada": "2026-12-19T17:18:13.740Z"
    },
-   "score": 0.6648,
-   "why": "muestra de un país nuevo (SV): verificar fechas con la fuente oficial y aprobar con \"aprobar pais:sv\""
+   "score": 0.6648
   },
   "/ni/fines-de-semana-largos-2026/": {
    "st": "cola",
@@ -30636,16 +30636,16 @@
    "score": 0.185
   },
   "/py/fines-de-semana-largos-2027/": {
-   "st": "revisando",
+   "st": "cola",
    "fam": "puentes",
    "cc": "py",
    "t": {
     "cola": "2026-12-16T06:48:03.336Z",
     "construyendo": "2026-12-16T06:48:03.396Z",
-    "revisando": "2026-12-16T06:48:18.166Z"
+    "revisando": "2026-12-16T06:48:18.166Z",
+    "aprobada": "2026-12-19T17:18:13.786Z"
    },
-   "score": 0.688,
-   "why": "muestra de un país nuevo (PY): verificar fechas con la fuente oficial y aprobar con \"aprobar pais:py\""
+   "score": 0.688
   },
   "/pr/fines-de-semana-largos-2026/": {
    "st": "cola",
@@ -32746,16 +32746,16 @@
    "why": "muestra de un país nuevo (CU): verificar fechas con la fuente oficial y aprobar con \"aprobar pais:cu\""
   },
   "/sv/proximo-feriado/": {
-   "st": "revisando",
+   "st": "cola",
    "fam": "proximo",
    "cc": "sv",
    "t": {
     "cola": "2026-12-16T06:48:03.336Z",
     "construyendo": "2026-12-16T06:48:03.396Z",
-    "revisando": "2026-12-16T06:48:18.166Z"
+    "revisando": "2026-12-16T06:48:18.166Z",
+    "aprobada": "2026-12-19T17:18:13.740Z"
    },
-   "score": 0.6921,
-   "why": "muestra de un país nuevo (SV): verificar fechas con la fuente oficial y aprobar con \"aprobar pais:sv\""
+   "score": 0.6921
   },
   "/ni/proximo-feriado/": {
    "st": "revisando",
@@ -32783,16 +32783,16 @@
    "score": 1.3007
   },
   "/py/proximo-feriado/": {
-   "st": "revisando",
+   "st": "cola",
    "fam": "proximo",
    "cc": "py",
    "t": {
     "cola": "2026-12-16T06:48:03.336Z",
     "construyendo": "2026-12-16T06:48:03.396Z",
-    "revisando": "2026-12-16T06:48:18.166Z"
+    "revisando": "2026-12-16T06:48:18.166Z",
+    "aprobada": "2026-12-19T17:18:13.786Z"
    },
-   "score": 0.7162,
-   "why": "muestra de un país nuevo (PY): verificar fechas con la fuente oficial y aprobar con \"aprobar pais:py\""
+   "score": 0.7162
   },
   "/pr/proximo-feriado/": {
    "st": "revisando",
@@ -33119,16 +33119,16 @@
    "score": 0.3074
   },
   "/sv/navidad/": {
-   "st": "revisando",
+   "st": "cola",
    "fam": "feriado-detalle",
    "cc": "sv",
    "t": {
     "cola": "2026-12-16T06:48:03.336Z",
     "construyendo": "2026-12-16T06:48:03.396Z",
-    "revisando": "2026-12-16T06:48:18.165Z"
+    "revisando": "2026-12-16T06:48:18.165Z",
+    "aprobada": "2026-12-19T17:18:13.740Z"
    },
-   "score": 1.0224,
-   "why": "muestra de un país nuevo (SV): verificar fechas con la fuente oficial y aprobar con \"aprobar pais:sv\""
+   "score": 1.0224
   },
   "/ni/ano-nuevo/": {
    "st": "cola",
@@ -33493,16 +33493,16 @@
    "score": 0.3074
   },
   "/py/navidad/": {
-   "st": "revisando",
+   "st": "cola",
    "fam": "feriado-detalle",
    "cc": "py",
    "t": {
     "cola": "2026-12-16T06:48:03.336Z",
     "construyendo": "2026-12-16T06:48:03.396Z",
-    "revisando": "2026-12-16T06:48:18.165Z"
+    "revisando": "2026-12-16T06:48:18.165Z",
+    "aprobada": "2026-12-19T17:18:13.786Z"
    },
-   "score": 1.058,
-   "why": "muestra de un país nuevo (PY): verificar fechas con la fuente oficial y aprobar con \"aprobar pais:py\""
+   "score": 1.058
   },
   "/pr/ano-nuevo/": {
    "st": "cola",
@@ -34041,16 +34041,16 @@
    "score": 0.3719
   },
   "/sv/calendario-lunar-2027/": {
-   "st": "revisando",
+   "st": "cola",
    "fam": "luna-pais",
    "cc": "sv",
    "t": {
     "cola": "2026-12-16T06:48:03.336Z",
     "construyendo": "2026-12-16T06:48:03.396Z",
-    "revisando": "2026-12-16T06:48:18.165Z"
+    "revisando": "2026-12-16T06:48:18.165Z",
+    "aprobada": "2026-12-19T17:18:13.740Z"
    },
-   "score": 3.6695,
-   "why": "muestra de un país nuevo (SV): verificar fechas con la fuente oficial y aprobar con \"aprobar pais:sv\""
+   "score": 3.6695
   },
   "/ni/calendario-lunar-2026/": {
    "st": "cola",
@@ -34107,16 +34107,16 @@
    "score": 0.3719
   },
   "/py/calendario-lunar-2027/": {
-   "st": "revisando",
+   "st": "cola",
    "fam": "luna-pais",
    "cc": "py",
    "t": {
     "cola": "2026-12-16T06:48:03.336Z",
     "construyendo": "2026-12-16T06:48:03.396Z",
-    "revisando": "2026-12-16T06:48:18.165Z"
+    "revisando": "2026-12-16T06:48:18.165Z",
+    "aprobada": "2026-12-19T17:18:13.786Z"
    },
-   "score": 3.7973,
-   "why": "muestra de un país nuevo (PY): verificar fechas con la fuente oficial y aprobar con \"aprobar pais:py\""
+   "score": 3.7973
   },
   "/pr/calendario-lunar-2026/": {
    "st": "cola",
@@ -37793,7 +37793,9 @@
    "ec",
    "cr",
    "uy",
-   "pa"
+   "pa",
+   "sv",
+   "py"
   ],
   "families": [
    "pais",

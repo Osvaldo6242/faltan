@@ -7998,3 +7998,16 @@
 {"t":"2026-12-18T12:57:00.420Z","p":"","st":"claude","msg":"Rutina: 30 revisadas sin aprobar (no se pudieron verificar fuentes oficiales de CU/SV/NI/PY/PR), 1 título nuevo, 0 notas; propuesta: ninguna"}
 {"t":"2026-12-18T17:54:20.731Z","p":"","st":"claude","msg":"Rutina: 0 revisadas (sin fuente oficial accesible), 0 títulos nuevos, 0 notas; propuesta: Ciudad de México en zonas.js"}
 {"t":"2026-12-19T12:51:23.978Z","p":"","st":"claude","msg":"Rutina: 0 aprobadas (5 países nuevos sin verificar con fuente oficial; Gaceta de Cuba dio 403), 0 títulos (los 12 cambiaron hace menos de 28 días), 0 notas; sin propuesta"}
+{"t":"2026-12-19T17:18:13.740Z","p":"/sv/","cc":"sv","fam":"pais","st":"aprobada","msg":"aprobada (pais:sv); vuelve a la cola para publicarse en el próximo ciclo"}
+{"t":"2026-12-19T17:18:13.740Z","p":"/sv/asuetos-2027/","cc":"sv","fam":"feriados-anio","st":"aprobada","msg":"aprobada (pais:sv); vuelve a la cola para publicarse en el próximo ciclo"}
+{"t":"2026-12-19T17:18:13.740Z","p":"/sv/fines-de-semana-largos-2027/","cc":"sv","fam":"puentes","st":"aprobada","msg":"aprobada (pais:sv); vuelve a la cola para publicarse en el próximo ciclo"}
+{"t":"2026-12-19T17:18:13.740Z","p":"/sv/proximo-feriado/","cc":"sv","fam":"proximo","st":"aprobada","msg":"aprobada (pais:sv); vuelve a la cola para publicarse en el próximo ciclo"}
+{"t":"2026-12-19T17:18:13.740Z","p":"/sv/navidad/","cc":"sv","fam":"feriado-detalle","st":"aprobada","msg":"aprobada (pais:sv); vuelve a la cola para publicarse en el próximo ciclo"}
+{"t":"2026-12-19T17:18:13.740Z","p":"/sv/calendario-lunar-2027/","cc":"sv","fam":"luna-pais","st":"aprobada","msg":"aprobada (pais:sv); vuelve a la cola para publicarse en el próximo ciclo"}
+{"t":"2026-12-19T17:18:13.786Z","p":"/py/","cc":"py","fam":"pais","st":"aprobada","msg":"aprobada (pais:py); vuelve a la cola para publicarse en el próximo ciclo"}
+{"t":"2026-12-19T17:18:13.786Z","p":"/py/feriados-2027/","cc":"py","fam":"feriados-anio","st":"aprobada","msg":"aprobada (pais:py); vuelve a la cola para publicarse en el próximo ciclo"}
+{"t":"2026-12-19T17:18:13.786Z","p":"/py/fines-de-semana-largos-2027/","cc":"py","fam":"puentes","st":"aprobada","msg":"aprobada (pais:py); vuelve a la cola para publicarse en el próximo ciclo"}
+{"t":"2026-12-19T17:18:13.786Z","p":"/py/proximo-feriado/","cc":"py","fam":"proximo","st":"aprobada","msg":"aprobada (pais:py); vuelve a la cola para publicarse en el próximo ciclo"}
+{"t":"2026-12-19T17:18:13.786Z","p":"/py/navidad/","cc":"py","fam":"feriado-detalle","st":"aprobada","msg":"aprobada (pais:py); vuelve a la cola para publicarse en el próximo ciclo"}
+{"t":"2026-12-19T17:18:13.786Z","p":"/py/calendario-lunar-2027/","cc":"py","fam":"luna-pais","st":"aprobada","msg":"aprobada (pais:py); vuelve a la cola para publicarse en el próximo ciclo"}
+{"t":"2026-12-19T17:18:22.825Z","p":"","st":"claude","msg":"Rutina: 30 revisadas (aprobados SV y PY; CU, NI, PR en espera por falta de verificación oficial), 0 títulos nuevos (todos <28 días), 0 notas; sin propuesta"}
