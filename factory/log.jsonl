@@ -7998,3 +7998,4 @@
 {"t":"2026-12-20T12:45:01.440Z","p":"","st":"claude","msg":"Rutina: 0 de 18 muestras aprobadas (CU/NI/PR sin fuente oficial accesible), 0 títulos nuevos (12 en medición), 0 notas; propuesta: ninguna"}
 {"t":"2026-12-20T17:31:32.520Z","p":"","st":"claude","msg":"Rutina: 18 muestras (CU, NI, PR) leídas sin aprobar porque las fuentes oficiales no se pudieron abrir; 0 títulos nuevos (todos cambiados hace menos de 28 días), 0 notas; sin propuesta"}
 {"t":"2026-12-21T12:48:47.073Z","p":"","st":"claude","msg":"Rutina: 18 muestras revisadas (CU, NI, PR) sin aprobar por no poder verificar fuentes oficiales, 0 títulos nuevos (todos en experimento), 0 notas; propuesta: Ciudad de México en zonas.js"}
+{"t":"2026-12-21T21:18:44.146Z","p":"","st":"claude","msg":"Rutina: 18 revisadas (CU, NI y PR sin aprobar: fuentes oficiales ilegibles), 0 títulos nuevos (en medición), 0 notas; AR 2027 sigue sin resolución; sin propuesta"}
