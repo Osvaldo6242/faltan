@@ -30999,7 +30999,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.3437
+   "score": 0.3433
   },
   "/cu/calendario-2026/enero/": {
    "st": "cola",
@@ -31116,7 +31116,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.0311
+   "score": 1.0298
   },
   "/cu/calendario-2027/enero/": {
    "st": "cola",
@@ -31519,7 +31519,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.1725
+   "score": 0.1723
   },
   "/ni/calendario-2026/enero/": {
    "st": "cola",
@@ -31636,7 +31636,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.5175
+   "score": 0.5169
   },
   "/ni/calendario-2027/enero/": {
    "st": "cola",
@@ -32325,7 +32325,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.1725
+   "score": 0.1723
   },
   "/pr/calendario-2026/enero/": {
    "st": "cola",
@@ -32442,7 +32442,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.5175
+   "score": 0.5169
   },
   "/pr/calendario-2027/enero/": {
    "st": "cola",
@@ -34611,7 +34611,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.292
+   "score": 0.8075
   },
   "/en/us/": {
    "st": "cola",
@@ -34764,7 +34764,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 2.8294
+   "score": 2.8295
   },
   "/en/how-many-days-until-january-15/": {
    "st": "cola",
@@ -34773,7 +34773,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 2.6681
+   "score": 2.6682
   },
   "/en/how-many-days-until-january-16/": {
    "st": "cola",
@@ -34854,7 +34854,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 3.6407
+   "score": 3.6408
   },
   "/en/how-many-days-until-january-25/": {
    "st": "cola",
@@ -34917,7 +34917,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 2.3033
+   "score": 2.3034
   },
   "/en/how-many-days-until-february-1/": {
    "st": "cola",
@@ -34962,7 +34962,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.2024
+   "score": 1.5391
   },
   "/en/how-many-days-until-february-6/": {
    "st": "cola",
@@ -35646,7 +35646,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.962
+   "score": 1.2024
   },
   "/en/how-many-days-until-april-22/": {
    "st": "cola",
@@ -37788,7 +37788,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 2.4502
+   "score": 2.4503
   },
   "/en/how-many-days-until-december-16/": {
    "st": "cola",
@@ -37806,7 +37806,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 2.4502
+   "score": 2.4503
   },
   "/en/how-many-days-until-december-18/": {
    "st": "cola",
@@ -37842,7 +37842,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 3.8512
+   "score": 2.407
   },
   "/en/how-many-days-until-december-22/": {
    "st": "cola",
@@ -37896,7 +37896,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 3.3361
+   "score": 3.3362
   },
   "/en/how-many-days-until-december-28/": {
    "st": "cola",
@@ -40303,6 +40303,20 @@
    "levelUp": null,
    "end": "2026-12-21T23:52:22.860Z",
    "ms": 29068,
+   "total": 3101,
+   "queue": 533
+  },
+  {
+   "id": "2026-12-22T00:40:55.647Z",
+   "start": "2026-12-22T00:40:55.648Z",
+   "demo": false,
+   "published": 0,
+   "rejected": 0,
+   "review": 0,
+   "queued": 0,
+   "levelUp": null,
+   "end": "2026-12-22T00:41:18.721Z",
+   "ms": 23079,
    "total": 3101,
    "queue": 533
   }
