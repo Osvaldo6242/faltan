@@ -34971,7 +34971,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.2024
+   "score": 1.5391
   },
   "/en/how-many-days-until-february-7/": {
    "st": "cola",
@@ -35655,7 +35655,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.962
+   "score": 1.2024
   },
   "/en/how-many-days-until-april-23/": {
    "st": "cola",
@@ -37851,7 +37851,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 4.0824
+   "score": 2.5515
   },
   "/en/how-many-days-until-december-23/": {
    "st": "cola",
@@ -40625,6 +40625,20 @@
    "levelUp": null,
    "end": "2026-12-22T23:41:00.942Z",
    "ms": 29393,
+   "total": 3101,
+   "queue": 533
+  },
+  {
+   "id": "2026-12-23T00:52:00.822Z",
+   "start": "2026-12-23T00:52:00.822Z",
+   "demo": false,
+   "published": 0,
+   "rejected": 0,
+   "review": 0,
+   "queued": 0,
+   "levelUp": null,
+   "end": "2026-12-23T00:52:39.416Z",
+   "ms": 38602,
    "total": 3101,
    "queue": 533
   }
