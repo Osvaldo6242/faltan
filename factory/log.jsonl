@@ -7998,3 +7998,4 @@
 {"t":"2026-12-24T12:49:10.364Z","p":"","st":"claude","msg":"Rutina: 18 revisadas (CU, NI, PR sin aprobar: no pude abrir la fuente oficial), 0 títulos nuevos (12 en medición), 0 notas; propuesta: ninguna. Aviso: títulos propios con 2026 fijo en fechas ya pasadas"}
 {"t":"2026-12-24T19:15:56.645Z","p":"","st":"claude","msg":"Rutina: 18 revisadas (CU, NI y PR sin aprobar: fuentes oficiales inaccesibles), 0 títulos nuevos (en medición), 0 notas; propuesta: ninguna"}
 {"t":"2026-12-25T12:44:15.423Z","p":"","st":"claude","msg":"Rutina: 18 revisadas (CU, NI, PR) sin aprobar: no pude verificar con la fuente oficial; 0 títulos nuevos (todos cambiados hace menos de 28 días), 0 notas; sin propuesta: los lugares de hora ya existen"}
+{"t":"2026-12-25T19:01:38.972Z","p":"","st":"claude","msg":"Rutina: 18 revisadas (CU/NI/PR sin aprobar: fuentes oficiales inaccesibles), 0 títulos nuevos (todos <28 días), 0 notas; propuesta: hora en Ciudad de México en zonas.js"}
