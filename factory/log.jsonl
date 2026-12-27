@@ -7998,3 +7998,4 @@
 {"t":"2026-12-25T19:01:38.972Z","p":"","st":"claude","msg":"Rutina: 18 revisadas (CU/NI/PR sin aprobar: fuentes oficiales inaccesibles), 0 títulos nuevos (todos <28 días), 0 notas; propuesta: hora en Ciudad de México en zonas.js"}
 {"t":"2026-12-26T12:59:14.635Z","p":"","st":"claude","msg":"Rutina: 18 revisadas (CU, NI, PR) sin aprobar por no poder verificar fuentes oficiales; 0 títulos (todos en medición), 0 notas; sin propuesta"}
 {"t":"2026-12-26T17:52:08.705Z","p":"","st":"claude","msg":"Rutina: 0 revisadas (CU, NI y PR sin poder verificar la fuente oficial), 0 títulos nuevos (todos en experimento), 0 notas; propuesta: ninguna"}
+{"t":"2026-12-27T18:15:17.646Z","p":"","st":"claude","msg":"Rutina: 18 revisadas (0 aprobadas: CU/NI/PR sin verificar con fuente oficial), 0 títulos nuevos (cambiados hace menos de 28 días), 0 notas; propuesta: ninguna"}
