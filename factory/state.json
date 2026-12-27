@@ -30371,7 +30371,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.5647
+   "score": 0.5275
   },
   "/cu/dias-feriados-2027/": {
    "st": "revisando",
@@ -30416,7 +30416,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.2951
+   "score": 0.2757
   },
   "/ni/feriados-2027/": {
    "st": "revisando",
@@ -30485,7 +30485,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.2951
+   "score": 0.2757
   },
   "/pr/dias-feriados-2027/": {
    "st": "revisando",
@@ -30999,7 +30999,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.4053
+   "score": 0.3787
   },
   "/cu/calendario-2026/enero/": {
    "st": "cola",
@@ -31116,7 +31116,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.2158
+   "score": 1.1361
   },
   "/cu/calendario-2027/enero/": {
    "st": "cola",
@@ -31519,7 +31519,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.2118
+   "score": 0.1979
   },
   "/ni/calendario-2026/enero/": {
    "st": "cola",
@@ -31636,7 +31636,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.6354
+   "score": 0.5937
   },
   "/ni/calendario-2027/enero/": {
    "st": "cola",
@@ -32325,7 +32325,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.2118
+   "score": 0.1979
   },
   "/pr/calendario-2026/enero/": {
    "st": "cola",
@@ -32442,7 +32442,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.6354
+   "score": 0.5937
   },
   "/pr/calendario-2027/enero/": {
    "st": "cola",
@@ -33080,7 +33080,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.8756
+   "score": 0.7812
   },
   "/cu/feriado-2-de-enero/": {
    "st": "cola",
@@ -33089,7 +33089,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.8756
+   "score": 0.7812
   },
   "/cu/natalicio-de-jose-marti/": {
    "st": "cola",
@@ -33098,7 +33098,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.8756
+   "score": 0.7812
   },
   "/cu/viernes-santo/": {
    "st": "cola",
@@ -33107,7 +33107,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.8756
+   "score": 0.7812
   },
   "/cu/dia-de-los-trabajadores/": {
    "st": "cola",
@@ -33116,7 +33116,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.8756
+   "score": 0.7812
   },
   "/cu/dia-de-la-rebeldia-nacional/": {
    "st": "cola",
@@ -33125,7 +33125,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.8756
+   "score": 0.7812
   },
   "/cu/inicio-de-las-guerras-de-independencia/": {
    "st": "cola",
@@ -33134,7 +33134,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.8756
+   "score": 0.7812
   },
   "/cu/navidad/": {
    "st": "revisando",
@@ -33155,7 +33155,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.8756
+   "score": 0.7812
   },
   "/sv/ano-nuevo/": {
    "st": "publicada",
@@ -33276,7 +33276,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.4576
+   "score": 0.4083
   },
   "/ni/reconciliacion-y-paz/": {
    "st": "cola",
@@ -33285,7 +33285,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.4576
+   "score": 0.4083
   },
   "/ni/augusto-c-sandino/": {
    "st": "cola",
@@ -33294,7 +33294,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.4576
+   "score": 0.4083
   },
   "/ni/jueves-santo/": {
    "st": "cola",
@@ -33303,7 +33303,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.4576
+   "score": 0.4083
   },
   "/ni/viernes-santo/": {
    "st": "cola",
@@ -33312,7 +33312,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.4576
+   "score": 0.4083
   },
   "/ni/dia-del-trabajo/": {
    "st": "cola",
@@ -33321,7 +33321,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.4576
+   "score": 0.4083
   },
   "/ni/dia-de-las-madres/": {
    "st": "cola",
@@ -33330,7 +33330,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.4576
+   "score": 0.4083
   },
   "/ni/revolucion/": {
    "st": "cola",
@@ -33339,7 +33339,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.4576
+   "score": 0.4083
   },
   "/ni/batalla-de-san-jacinto/": {
    "st": "cola",
@@ -33348,7 +33348,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.4576
+   "score": 0.4083
   },
   "/ni/independencia/": {
    "st": "cola",
@@ -33357,7 +33357,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.4576
+   "score": 0.4083
   },
   "/ni/carlos-fonseca/": {
    "st": "cola",
@@ -33366,7 +33366,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.4576
+   "score": 0.4083
   },
   "/ni/purisima/": {
    "st": "cola",
@@ -33375,7 +33375,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.4576
+   "score": 0.4083
   },
   "/ni/navidad/": {
    "st": "revisando",
@@ -33396,7 +33396,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.4576
+   "score": 0.4083
   },
   "/pa/ano-nuevo/": {
    "st": "publicada",
@@ -33673,7 +33673,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.4576
+   "score": 0.4083
   },
   "/pr/dia-de-reyes/": {
    "st": "cola",
@@ -33682,7 +33682,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.4576
+   "score": 0.4083
   },
   "/pr/martin-luther-king/": {
    "st": "cola",
@@ -33691,7 +33691,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.4576
+   "score": 0.4083
   },
   "/pr/presidentes-y-proceres/": {
    "st": "cola",
@@ -33700,7 +33700,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.4576
+   "score": 0.4083
   },
   "/pr/ciudadania-americana/": {
    "st": "cola",
@@ -33709,7 +33709,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.4576
+   "score": 0.4083
   },
   "/pr/abolicion-de-la-esclavitud/": {
    "st": "cola",
@@ -33718,7 +33718,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.4576
+   "score": 0.4083
   },
   "/pr/viernes-santo/": {
    "st": "cola",
@@ -33727,7 +33727,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.4576
+   "score": 0.4083
   },
   "/pr/memorial-day/": {
    "st": "cola",
@@ -33736,7 +33736,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.4576
+   "score": 0.4083
   },
   "/pr/juneteenth/": {
    "st": "cola",
@@ -33745,7 +33745,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.4576
+   "score": 0.4083
   },
   "/pr/independencia-de-estados-unidos/": {
    "st": "cola",
@@ -33754,7 +33754,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.4576
+   "score": 0.4083
   },
   "/pr/constitucion/": {
    "st": "cola",
@@ -33763,7 +33763,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.4576
+   "score": 0.4083
   },
   "/pr/jose-celso-barbosa/": {
    "st": "cola",
@@ -33772,7 +33772,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.4576
+   "score": 0.4083
   },
   "/pr/dia-del-trabajo/": {
    "st": "cola",
@@ -33781,7 +33781,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.4576
+   "score": 0.4083
   },
   "/pr/dia-de-la-raza/": {
    "st": "cola",
@@ -33790,7 +33790,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.4576
+   "score": 0.4083
   },
   "/pr/dia-del-veterano/": {
    "st": "cola",
@@ -33799,7 +33799,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.4576
+   "score": 0.4083
   },
   "/pr/puertorriquenidad/": {
    "st": "cola",
@@ -33808,7 +33808,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.4576
+   "score": 0.4083
   },
   "/pr/accion-de-gracias/": {
    "st": "cola",
@@ -33817,7 +33817,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.4576
+   "score": 0.4083
   },
   "/pr/navidad/": {
    "st": "revisando",
@@ -33983,7 +33983,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.5468
+   "score": 0.5282
   },
   "/ni/cuanto-falta-para-el-dia-del-padre/": {
    "st": "cola",
@@ -33992,7 +33992,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.5468
+   "score": 0.5282
   },
   "/pr/cuanto-falta-para-el-dia-del-padre/": {
    "st": "cola",
@@ -34001,7 +34001,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.5468
+   "score": 0.5282
   },
   "/py/cuanto-falta-para-el-dia-del-nino/": {
    "st": "publicada",
@@ -34032,7 +34032,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.5468
+   "score": 0.5282
   },
   "/sv/cuanto-falta-para-el-dia-del-nino/": {
    "st": "publicada",
@@ -34074,7 +34074,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.5468
+   "score": 0.5282
   },
   "/uy/cuanto-falta-para-el-dia-del-maestro/": {
    "st": "publicada",
@@ -34116,7 +34116,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.5468
+   "score": 0.5282
   },
   "/pa/cuanto-falta-para-el-decimo-tercer-mes/": {
    "st": "publicada",
@@ -34147,7 +34147,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.5468
+   "score": 0.5282
   },
   "/uy/cuanto-falta-para-el-aguinaldo/": {
    "st": "publicada",
@@ -34191,7 +34191,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.7128
+   "score": 0.6699
   },
   "/cu/calendario-lunar-2027/": {
    "st": "revisando",
@@ -34236,7 +34236,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.3725
+   "score": 0.3501
   },
   "/ni/calendario-lunar-2027/": {
    "st": "revisando",
@@ -34305,7 +34305,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.3725
+   "score": 0.3501
   },
   "/pr/calendario-lunar-2027/": {
    "st": "revisando",
@@ -34350,7 +34350,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.9932
+   "score": 1.0665
   },
   "/en/days-until-new-year/": {
    "st": "cola",
@@ -34359,7 +34359,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.5892
+   "score": 1.7063
   },
   "/en/days-until-christmas-eve/": {
    "st": "cola",
@@ -34368,7 +34368,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.1135
+   "score": 1.1492
   },
   "/en/days-until-new-years-eve/": {
    "st": "cola",
@@ -34377,7 +34377,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.7816
+   "score": 1.8387
   },
   "/en/days-until-thanksgiving/": {
    "st": "cola",
@@ -34386,7 +34386,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.9932
+   "score": 1.0665
   },
   "/en/days-until-black-friday/": {
    "st": "cola",
@@ -34395,7 +34395,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.1135
+   "score": 1.1492
   },
   "/en/days-until-cyber-monday/": {
    "st": "cola",
@@ -34404,7 +34404,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.1135
+   "score": 1.1492
   },
   "/en/days-until-halloween/": {
    "st": "cola",
@@ -34413,7 +34413,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.1135
+   "score": 1.1492
   },
   "/en/days-until-day-of-the-dead/": {
    "st": "cola",
@@ -34422,7 +34422,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.1135
+   "score": 1.1492
   },
   "/en/days-until-valentines-day/": {
    "st": "cola",
@@ -34431,7 +34431,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.3919
+   "score": 1.4365
   },
   "/en/days-until-st-patricks-day/": {
    "st": "cola",
@@ -34440,7 +34440,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.3919
+   "score": 1.4365
   },
   "/en/days-until-easter/": {
    "st": "cola",
@@ -34449,7 +34449,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.3919
+   "score": 1.4365
   },
   "/en/days-until-mardi-gras/": {
    "st": "cola",
@@ -34458,7 +34458,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.7816
+   "score": 1.8387
   },
   "/en/days-until-mothers-day/": {
    "st": "cola",
@@ -34467,7 +34467,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.1135
+   "score": 1.1492
   },
   "/en/days-until-fathers-day/": {
    "st": "cola",
@@ -34476,7 +34476,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.1135
+   "score": 1.1492
   },
   "/en/days-until-cinco-de-mayo/": {
    "st": "cola",
@@ -34485,7 +34485,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.1135
+   "score": 1.1492
   },
   "/en/days-until-groundhog-day/": {
    "st": "cola",
@@ -34494,7 +34494,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.7816
+   "score": 1.8387
   },
   "/en/days-until-mlk-day/": {
    "st": "cola",
@@ -34503,7 +34503,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.5892
+   "score": 1.7063
   },
   "/en/days-until-presidents-day/": {
    "st": "cola",
@@ -34512,7 +34512,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.2416
+   "score": 1.3331
   },
   "/en/days-until-memorial-day/": {
    "st": "cola",
@@ -34521,7 +34521,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.9932
+   "score": 1.0665
   },
   "/en/days-until-juneteenth/": {
    "st": "cola",
@@ -34530,7 +34530,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.9932
+   "score": 1.0665
   },
   "/en/days-until-4th-of-july/": {
    "st": "cola",
@@ -34539,7 +34539,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.9932
+   "score": 1.0665
   },
   "/en/days-until-labor-day/": {
    "st": "cola",
@@ -34548,7 +34548,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.9932
+   "score": 1.0665
   },
   "/en/days-until-columbus-day/": {
    "st": "cola",
@@ -34557,7 +34557,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.9932
+   "score": 1.0665
   },
   "/en/days-until-veterans-day/": {
    "st": "cola",
@@ -34566,7 +34566,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.9932
+   "score": 1.0665
   },
   "/en/days-until-election-day/": {
    "st": "cola",
@@ -34575,7 +34575,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.1135
+   "score": 1.1492
   },
   "/en/days-until-spring/": {
    "st": "cola",
@@ -34584,7 +34584,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.3919
+   "score": 1.4365
   },
   "/en/days-until-summer/": {
    "st": "cola",
@@ -34593,7 +34593,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.1135
+   "score": 1.1492
   },
   "/en/days-until-fall/": {
    "st": "cola",
@@ -34602,7 +34602,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.1135
+   "score": 1.1492
   },
   "/en/days-until-winter/": {
    "st": "cola",
@@ -34611,7 +34611,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.1135
+   "score": 1.1492
   },
   "/en/us/": {
    "st": "cola",
@@ -34620,7 +34620,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.8389
+   "score": 0.834
   },
   "/en/us/federal-holidays-2026/": {
    "st": "cola",
@@ -34629,7 +34629,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.3218
+   "score": 0.3127
   },
   "/en/us/federal-holidays-2027/": {
    "st": "cola",
@@ -34638,7 +34638,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 0.9653
+   "score": 0.9381
   },
   "/en/how-many-days-until-january-1/": {
    "st": "cola",
@@ -35007,7 +35007,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 2.0625
+   "score": 2.64
   },
   "/en/how-many-days-until-february-11/": {
    "st": "cola",
@@ -35691,7 +35691,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.65
+   "score": 2.0625
   },
   "/en/how-many-days-until-april-27/": {
    "st": "cola",
@@ -37887,7 +37887,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 5.4425
+   "score": 3.4016
   },
   "/en/how-many-days-until-december-27/": {
    "st": "cola",
@@ -42039,6 +42039,20 @@
    "levelUp": null,
    "end": "2026-12-26T23:45:09.768Z",
    "ms": 25469,
+   "total": 3101,
+   "queue": 533
+  },
+  {
+   "id": "2026-12-27T00:40:31.600Z",
+   "start": "2026-12-27T00:40:31.600Z",
+   "demo": false,
+   "published": 0,
+   "rejected": 0,
+   "review": 0,
+   "queued": 0,
+   "levelUp": null,
+   "end": "2026-12-27T00:40:56.230Z",
+   "ms": 24636,
    "total": 3101,
    "queue": 533
   }
