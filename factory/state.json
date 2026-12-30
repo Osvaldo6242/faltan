@@ -43133,6 +43133,20 @@
    "ms": 25134,
    "total": 3101,
    "queue": 533
+  },
+  {
+   "id": "2026-12-30T11:40:35.097Z",
+   "start": "2026-12-30T11:40:35.097Z",
+   "demo": false,
+   "published": 0,
+   "rejected": 0,
+   "review": 0,
+   "queued": 0,
+   "levelUp": null,
+   "end": "2026-12-30T11:41:13.632Z",
+   "ms": 38544,
+   "total": 3101,
+   "queue": 533
   }
  ],
  "idiomas": {}
