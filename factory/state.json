@@ -34431,7 +34431,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.4609
+   "score": 1.87
   },
   "/en/days-until-st-patricks-day/": {
    "st": "cola",
@@ -35043,7 +35043,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 2.0625
+   "score": 2.64
   },
   "/en/how-many-days-until-february-15/": {
    "st": "cola",
@@ -35727,7 +35727,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.65
+   "score": 2.0625
   },
   "/en/how-many-days-until-may-1/": {
    "st": "cola",
@@ -37923,7 +37923,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 5.2145
+   "score": 3.2591
   },
   "/en/how-many-days-until-december-31/": {
    "st": "cola",
@@ -43313,6 +43313,20 @@
    "levelUp": null,
    "end": "2026-12-30T23:41:38.846Z",
    "ms": 25634,
+   "total": 3101,
+   "queue": 533
+  },
+  {
+   "id": "2026-12-31T00:30:22.338Z",
+   "start": "2026-12-31T00:30:22.338Z",
+   "demo": false,
+   "published": 0,
+   "rejected": 0,
+   "review": 0,
+   "queued": 0,
+   "levelUp": null,
+   "end": "2026-12-31T00:31:00.540Z",
+   "ms": 38210,
    "total": 3101,
    "queue": 533
   }
