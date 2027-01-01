@@ -58,6 +58,7 @@ module.exports = [
   Ci('madrid', 'Madrid', 'en Madrid', 'Europe/Madrid', 'espana'),
   Ci('barcelona', 'Barcelona', 'en Barcelona', 'Europe/Madrid', 'espana'),
   Ci('canarias', 'Canarias', 'en Canarias', 'Atlantic/Canary', 'espana'),
+  Ci('ciudad-de-mexico', 'Ciudad de México', 'en la Ciudad de México', 'America/Mexico_City', 'mexico'),
   Ci('cancun', 'Cancún', 'en Cancún', 'America/Cancun', 'mexico'),
   Ci('tijuana', 'Tijuana', 'en Tijuana', 'America/Tijuana', 'mexico'),
   Ci('londres', 'Londres', 'en Londres', 'Europe/London', 'reino-unido'),
