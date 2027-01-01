@@ -152,13 +152,14 @@
    "total": 3101
   },
   "2027-01-01": {
-   "publicadas": 120,
+   "publicadas": 240,
    "rechazadas": 0,
    "revision": 0,
    "horas": {
-    "00": 120
+    "00": 120,
+    "01": 120
    },
-   "total": 2867
+   "total": 2987
   }
  },
  "recordHour": {
