@@ -34281,7 +34281,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.71
+   "score": 1.0688
   },
   "/en/days-until-christmas-eve/": {
    "st": "cola",
@@ -34560,7 +34560,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 5.8584
+   "score": 3.6615
   },
   "/en/how-many-days-until-january-2/": {
    "st": "cola",
@@ -34974,7 +34974,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 2.0625
+   "score": 2.64
   },
   "/en/how-many-days-until-february-17/": {
    "st": "cola",
@@ -35658,7 +35658,7 @@
    "t": {
     "cola": "2026-12-16T06:48:03.336Z"
    },
-   "score": 1.65
+   "score": 2.0625
   },
   "/en/how-many-days-until-may-3/": {
    "st": "cola",
@@ -48289,6 +48289,20 @@
    "levelUp": null,
    "end": "2027-01-01T23:41:16.738Z",
    "ms": 43186,
+   "total": 3101,
+   "queue": 533
+  },
+  {
+   "id": "2027-01-02T00:40:35.083Z",
+   "start": "2027-01-02T00:40:35.084Z",
+   "demo": false,
+   "published": 0,
+   "rejected": 0,
+   "review": 0,
+   "queued": 0,
+   "levelUp": null,
+   "end": "2027-01-02T00:41:14.081Z",
+   "ms": 39006,
    "total": 3101,
    "queue": 533
   }
