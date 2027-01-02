@@ -48403,6 +48403,20 @@
    "ms": 30373,
    "total": 3101,
    "queue": 533
+  },
+  {
+   "id": "2027-01-02T08:41:16.202Z",
+   "start": "2027-01-02T08:41:16.203Z",
+   "demo": false,
+   "published": 0,
+   "rejected": 0,
+   "review": 0,
+   "queued": 0,
+   "levelUp": null,
+   "end": "2027-01-02T08:41:47.740Z",
+   "ms": 31544,
+   "total": 3101,
+   "queue": 533
   }
  ],
  "idiomas": {}
